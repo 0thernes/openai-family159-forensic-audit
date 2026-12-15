@@ -1,0 +1,19 @@
+name: Verify Frozen Audit Artifacts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify audit JSON, docs, and frozen artifacts
+        run: |
+          python3 -c "import json, pathlib; d=json.loads(pathlib.Path('audit_results.json').read_text()); print('OK', list(d.keys()))"
+          test -f dist/Donahue_2026_openai_family159_forensic_audit.pdf
+          test -f dist/arxiv_submission.tar.gz
+          test -f CHECKSUMS.sha256
