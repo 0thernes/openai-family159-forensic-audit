@@ -1,0 +1,28 @@
+{
+  "title": "Reproducible Line-Level Forensic Statement-Fidelity Audit of OpenAI Result Family 159 (4,774 Lean Files)",
+  "upload_type": "software",
+  "description": "Machine-checked research artifact for Erdos Problem #142 sub-frontier: Reproducible Line-Level Forensic Statement-Fidelity Audit of OpenAI Result Family 159 (4,774 Lean Files). Erdos Problem #142 itself remains open. See README.md, CLAIMS.md, LIMITATIONS.md, and CHECKSUMS.sha256 for complete verification boundaries.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "Erdos Problem 142",
+    "formal verification audit",
+    "statement fidelity",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/openai-family159-forensic-audit",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

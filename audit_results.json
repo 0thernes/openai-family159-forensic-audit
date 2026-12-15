@@ -1,0 +1,157 @@
+{
+  "author": "Alexander Stephen Donahue",
+  "orcid": "0009-0006-8168-9648",
+  "point_30_openai_family159": {
+    "repo_path": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify",
+    "lean_toolchain": "leanprover/lean4:v4.34.1",
+    "total_progressions_lean_files": 4774,
+    "sorry_or_admit_count": 0,
+    "custom_axiom_count": 0,
+    "double_log_occurrences": 53,
+    "single_log_exp_occurrences": 0,
+    "comparator_config": {
+      "challenge_module": "ComparatorChallenges.ErdosReciprocal",
+      "solution_module": "OAI.Combinatorics.Progressions.Main",
+      "theorem_names": [
+        "OAI.Erdos3.manuscriptReciprocalProgressionTheorem"
+      ],
+      "definition_names": [],
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "enable_nanoda": false
+    },
+    "conclusions_olean_prebuilt": false,
+    "verdict": {
+      "pdf_and_metadata_claim": "r_k(N) <= C_k * N * exp(-c_k * (log N)^(epsilon_k)) [single-log quasipolynomial]",
+      "lean_formalized_theorem": "r_k(N) <= C * N * exp(-c * (log log N)^(1 + eta)) [super-polylogarithmic double-log, Model.lean:L31-38]",
+      "comparator_selected_theorem": "ReciprocalProgressionTheorem only (lean/docs/159.md:L11; enable_nanoda=false)",
+      "exact_root_cause": "UniformRelativePatchSource.lean:L451-471 bounds log U <= D * p^(1/4) * log(2+p) and requires Real.exp U <= N (i.e. U <= log N => log U <= log log N), producing the invariant A * p^beta + C_0 <= log(log N) (0 < beta < 1). Failure of this invariant in DensityBoundFromInvariant.lean:L51-56 forces p >= c * (log log N)^(1/beta) = c * (log log N)^(1 + eta) with eta = 1/beta - 1 > 0, giving exp(-c * (log log N)^(1+eta)) rather than single-log exp(-c_k * (log N)^(eps_k)).",
+      "impact_on_erdos_3": "SUFFICIENT: exp(-c*(log log N)^(1+eta)) <= (log N)^(-B) for every B > 0 (L18-43), so sum_m r_k(2^m)/2^m < infty (L81-108) and Erdos Problem #3 follows.",
+      "impact_on_erdos_142_quantitative_frontier": "STRICTLY WEAKER than Kelley-Meka exp(-c*(log N)^(1/12)) for k=3 and EXPONENTIALLY WEAKER than the advertised single-log quasipolynomial bound exp(-c_k*(log N)^(eps_k)) for all k>=3; STRICTLY STRONGER than Green-Tao N/(log N)^c for k=4 and Leng-Sah-Sawhney exp(-(log log N)^(c_k)) for k>=5 (pending full Lean compilation + Nanoda/kernel replay, since enable_nanoda=false and .oleans are not prebuilt locally)."
+    },
+    "snippets": {
+      "contents_md_claim": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\CONTENTS.md",
+        "sha256": "1b9865b05a21c92c8aaee4d038fb925e6cbea24a5d5acfeeb68bd663cb32adde",
+        "lines": "L3793-L3806",
+        "text": "3793: **159. Erd\u0151s\u2019s reciprocal-sum conjecture and quasipolynomial Szemer\u00e9di bounds.** Proves Erd\u0151s's conjecture that every set of positive integers with divergent reciprocal sum contains arithmetic progressions of every finite length. Quantitatively, for each fixed <i>k</i> \u2265 3, every subset of $`\\{1,\\ldots,N\\}`$ with no nonconstant <i>k</i>-term progression has size at most $`C_kN\\exp[-c_k(\\log N)^{\\varepsilon_k}]`$, with positive constants depending only on <i>k</i>. ([Lean](lean/docs/159.md))\n3794: \n3795: </td>\n3796: </tr></tbody>\n3797: <tbody><tr>\n3798: <td>\n3799: \n3800: &emsp;[Quasipolynomial Bounds for Arithmetic Progressions](preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf)\n3801: \n3802: We prove Erd\u0151s's conjecture that every set of positive integers with divergent reciprocal sum contains arithmetic progressions of every finite length. More quantitatively, for every fixed <i>k</i> \u2265 3, we show\n3803: \n3804: $`\\displaystyle r_k(N)\\le C_kN\\exp\\bigl(-c_k(\\log N)^{\\varepsilon_k}\\bigr)`$\n3805: \n3806: with $`C_k,c_k,\\varepsilon_k\\gt 0`$, where $`r_k(N)`$ is the largest size of a subset of $`\\{1,\\ldots,N\\}`$ with no nonconstant <i>k</i>-term arithmetic progression."
+      },
+      "overview_tex_claim": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\overview.tex",
+        "sha256": "1edd3bdfedfbdbbfc80609ba84d04a4e9f33cd096455192834d6b67bc58c1b2a",
+        "lines": "L405-L405",
+        "text": "405: \\resultentry{159}{Erd\\H{o}s's reciprocal-sum conjecture and quasipolynomial Szemer\\'edi bounds}{Proves Erd\\H{o}s's conjecture that every set of positive integers with divergent reciprocal sum contains arithmetic progressions of every finite length. Quantitatively, for each fixed $k\\ge3$, every subset of $\\{1,\\ldots,N\\}$ with no nonconstant $k$-term progression has size at most $C_kN\\exp[-c_k(\\log N)^{\\varepsilon_k}]$, with positive constants depending only on $k$.}{\\href{https://github.com/openai/math/blob/main/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf}{Quasipolynomial Bounds for Arithmetic Progressions}}"
+      },
+      "lean_docs_159_scope": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\lean\\docs\\159.md",
+        "sha256": "38cdfb70581383cf938a877311af90d3bc9b3bde274a07eeaf7a99e4dbc9a0ae",
+        "lines": "L1-L17",
+        "text": "1: # Erd\u0151s\u2019s reciprocal-sum conjecture and quasipolynomial Szemer\u00e9di bounds\n2: \n3: The following describes the scope of the Lean formalization related to the following accompanying paper(s):\n4: \n5: - [Quasipolynomial Bounds for Arithmetic Progressions](../../preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf)\n6: \n7: ## Scope\n8: \n9: Erd\u0151s's reciprocal-sum conjecture asks whether every set of positive integers with divergent reciprocal sum contains arithmetic progressions of every finite length. The formalization proves this statement: for every requested length, such a set contains a progression with positive common difference.\n10: \n11: The selected theorem is the reciprocal-sum consequence. The paper's quantitative upper bound for the largest progression-free subset of $\\{1,\\ldots,N\\}$ is outside this statement.\n12: \n13: ## Comparator links\n14: \n15: | Result | Comparator statement |\n16: | --- | --- |\n17: | Erd\u0151s's reciprocal-sum arithmetic-progression conjecture | [ErdosReciprocal.lean](../ComparatorChallenges/ErdosReciprocal.lean) |"
+      },
+      "comparator_challenge": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\lean\\ComparatorChallenges\\ErdosReciprocal.lean",
+        "sha256": "b4f99dca4152e7eed314df2e4239c57ca67c488445ca9dc7675ece0e8574af2a",
+        "lines": "L1-L36",
+        "text": "1: import Mathlib\n2: \n3: namespace OAI\n4: \n5: namespace Erdos3\n6: \n7: def HasAP (A : Set \u2115) (k : \u2115) : Prop :=\n8:   \u2203 a d : \u2115, 0 < d \u2227 \u2200 i < k, a + i * d \u2208 A\n9: \n10: end Erdos3\n11: \n12: open scoped BigOperators\n13: \n14: namespace Erdos3\n15: \n16: noncomputable def reciprocalTerm (A : Set \u2115) (n : \u2115) : \u211d := by\n17:   classical\n18:   exact if n \u2208 A then (n : \u211d)\u207b\u00b9 else 0\n19: \n20: end Erdos3\n21: \n22: namespace Erdos3\n23: \n24: def ReciprocalProgressionTheorem : Prop :=\n25:   \u2200 A : Set \u2115, \u00ac Summable (reciprocalTerm A) \u2192 \u2200 k : \u2115, HasAP A k\n26: \n27: end Erdos3\n28: \n29: namespace Erdos3\n30: \n31: theorem manuscriptReciprocalProgressionTheorem : ReciprocalProgressionTheorem := by\n32:   sorry\n33: \n34: end Erdos3\n35: \n36: end OAI"
+      },
+      "model_lean_defs": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\lean\\OAI\\Combinatorics\\Progressions\\Model.lean",
+        "sha256": "9296d83a1e2ace7cd043affb9ac618ecb21760ebc88071f0e227868b702f4390",
+        "lines": "L31-L42",
+        "text": "31: def QuantitativeDensityBound (k : \u2115) : Prop :=\n32:   \u2203 C c \u03b7 : \u211d, 0 < C \u2227 0 < c \u2227 0 < \u03b7 \u2227\n33:     \u2200 N : \u2115, 3 \u2264 N \u2192\n34:       (extremalNumber k N : \u211d) \u2264\n35:         C * N * Real.exp (-c * (Real.log (Real.log N)) ^ (1 + \u03b7))\n36: \n37: def QuantitativeDensityTheorem : Prop :=\n38:   \u2200 k : \u2115, 3 \u2264 k \u2192 QuantitativeDensityBound k\n39: \n40: def ReciprocalProgressionTheorem : Prop :=\n41:   \u2200 A : Set \u2115, \u00ac Summable (reciprocalTerm A) \u2192 \u2200 k : \u2115, HasAP A k\n42: "
+      },
+      "conclusions_lean": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\lean\\OAI\\Combinatorics\\Progressions\\Results\\Conclusions.lean",
+        "sha256": "6b4f64c5a42ab4a99b1942f9110721c5c8a86fe490aac01b889e692e5a9f69f6",
+        "lines": "L26-L40",
+        "text": "26: theorem manuscript_main_theorems :\n27:     QuantitativeDensityTheorem \u2227 ReciprocalProgressionTheorem := by\n28:   apply manuscript_targets_of_uniform_relative_lifting\n29:   intro k hk\n30:   refine \u27e8VectorPolynomial.scalarNativeDimension (k - 2),\n31:     VectorPolynomial.scalarNativeDimension_pos (k - 2), ?_\u27e9\n32:   intro discount hdiscount hhalf\n33:   exact exists_manuscriptRelativePatchPower (k - 2) (by omega) discount hdiscount hhalf\n34: \n35: theorem manuscriptQuantitativeDensityTheorem : QuantitativeDensityTheorem :=\n36:   manuscript_main_theorems.1\n37: \n38: theorem manuscriptReciprocalProgressionTheorem : ReciprocalProgressionTheorem :=\n39:   manuscript_main_theorems.2\n40: "
+      },
+      "density_from_invariant": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\lean\\OAI\\Combinatorics\\Progressions\\Probability\\DensityBoundFromInvariant.lean",
+        "sha256": "c0dd88f03356313856540f13c5f23caa072058dcbb9e81b89c241f73c26e2442",
+        "lines": "L51-L88",
+        "text": "51: theorem quantitative_density_of_no_invariant {k : \u2115} (hk : 0 < k)\n52:     {A \u03b2 C\u2080 : \u211d} (hA : 0 < A) (h\u03b2 : 0 < \u03b2) (h\u03b21 : \u03b2 < 1)\n53:     (hno : \u2200 S : APFreeInterval k,\n54:       \u00ac A * S.parameter ^ \u03b2 + C\u2080 \u2264 Real.log (Real.log S.length)) : QuantitativeDensityBound k := by\n55:   let c := (1 / (2 * A)) ^ (1 / \u03b2)\n56:   let \u03b7 := 1 / \u03b2 - 1\n57:   have hc : 0 < c := Real.rpow_pos_of_pos (by positivity) _\n58:   have h\u03b7 : 0 < \u03b7 := by\n59:     have hid : (1 / \u03b2) * \u03b2 = 1 := one_div_mul_cancel h\u03b2.ne'\n60:     have hip : 0 < 1 / \u03b2 := one_div_pos.mpr h\u03b2\n61:     dsimp [\u03b7]\n62:     nlinarith\n63:   have h\u03b7eq : 1 + \u03b7 = 1 / \u03b2 := by dsimp [\u03b7]; ring\n64:   apply quantitativeDensityBound_of_eventually (Real.exp_pos 2) hc h\u03b7\n65:   have hloglog : Tendsto (fun N : \u2115 => Real.log (Real.log (N : \u211d))) atTop atTop :=\n66:     Real.tendsto_log_atTop.comp (Real.tendsto_log_atTop.comp tendsto_natCast_atTop_atTop)\n67:   filter_upwards [hloglog.eventually_ge_atTop (max 0 (2 * C\u2080)), eventually_ge_atTop (3 : \u2115)] with\n68:     N hlarge hN\n69:   obtain \u27e8S, hS, hfree, hcard\u27e9 := exists_zero_based_extremalSet hk N\n70:   by_cases hnonempty : S.Nonempty\n71:   \u00b7 let X : APFreeInterval k := \u27e8N, by omega, S, hS, hnonempty, hfree\u27e9\n72:     have h\u03b1 : 0 < intervalDensity N S := intervalDensity_pos (by omega) hnonempty\n73:     have h\u03b11 : intervalDensity N S \u2264 1 := intervalDensity_le_one hS\n74:     have hL : 0 \u2264 Real.log (Real.log N) := (le_max_left _ _).trans hlarge\n75:     have hC : 2 * C\u2080 \u2264 Real.log (Real.log N) := (le_max_right _ _).trans hlarge\n76:     have hfail : Real.log (Real.log N) < A * densityParameter (intervalDensity N S) ^ \u03b2 + C\u2080 :=\n77:       lt_of_not_ge (hno X)\n78:     have hp := density_parameter_ge_of_invariant_failure hA h\u03b2 hL hC hfail\n79:     have hdensity : intervalDensity N S \u2264\n80:         Real.exp 2 * Real.exp (-c * (Real.log (Real.log N)) ^ (1 + \u03b7)) := by\n81:       calc\n82:         _ \u2264 Real.exp (2 - densityParameter (intervalDensity N S)) := density_le_exp_sub_parameter h\u03b1 h\u03b11\n83:         _ \u2264 Real.exp (2 - c * (Real.log (Real.log N)) ^ (1 + \u03b7)) := by\n84:           apply Real.exp_le_exp.mpr\n85:           rw [h\u03b7eq]\n86:           linarith\n87:         _ = _ := by simp only [sub_eq_add_neg, Real.exp_add, neg_mul]\n88:     have hN0 : (N : \u211d) \u2260 0 := by positivity"
+      },
+      "uniform_patch_double_log_bottleneck": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\lean\\OAI\\Combinatorics\\Progressions\\Estimates\\UniformRelativePatchSource.lean",
+        "sha256": "ad820c9fc14c3dd00b315ae84eb24e3f30c387fcf2e21c3f752a6e9f1e4d1e45",
+        "lines": "L450-L472",
+        "text": "450:   let p := S.parameter\n451:   let j := \u230alevelCoefficient K * Real.log p\u230b\u208a\n452:   let Pj := amplificationResource p (C + 1) (E + 1) j\n453:   let U := (2 + Pj) ^ E\n454:   obtain \u27e8hl, hp3, hn, hr\u27e9 := hpmin p hlarge\n455:   have hp : 2 \u2264 p := by linarith\n456:   have hparam : p \u2264 Pj := amplificationResource_parameter_le hp (by omega) (by omega) j\n457:   have hP : 2 \u2264 Pj := hp.trans hparam\n458:   have h\u03b1 : Real.exp (-p) = S.density / 2 :=\n459:     S.exp_neg_parameter_eq_half (by dsimp only [p] at hp3; linarith)\n460:   have hU : 1 \u2264 U \u2227 Pj \u2264 U \u2227 0 < U \u2227\n461:       Real.log U \u2264 D * p ^ (1 / 4 : \u211d) * Real.log (2 + p) :=\n462:     by\n463:       simpa only [Nat.cast_add, Nat.cast_one, U, Pj, j, K, D] using\n464:         amplificationSource_final_cost_spec (D := C + 1) (K := E + 1) (E := E)\n465:           hp (by omega) (by omega) (by omega)\n466:   have hinvariant' : 1 * p ^ potentialExponent K + Real.log 2 \u2264\n467:       Real.log (Real.log (S.length : \u211d)) := by\n468:     simpa only [Real.log_one, mul_zero, sub_zero, potentialExponent] using hinvariant\n469:   have hN : Real.exp U \u2264 (S.length : \u211d) :=\n470:     (hr U S.length (Real.log 2) hU.2.2.1\n471:       (by exact_mod_cast S.length_gt_one) le_rfl hU.2.2.2 hinvariant').2.1\n472:   have hgain := (amplificationGain_low_density_parameters h\u03ba h\u03ba1 hH h\u03baH j).1"
+      },
+      "uniform_patch_reciprocal_chain": {
+        "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\openai-math-verify\\lean\\OAI\\Combinatorics\\Progressions\\Estimates\\UniformRelativePatchSource.lean",
+        "sha256": "ad820c9fc14c3dd00b315ae84eb24e3f30c387fcf2e21c3f752a6e9f1e4d1e45",
+        "lines": "L18-L44",
+        "text": "18: theorem eventually_exp_loglog_rpow_le {c \u03b7 : \u211d} (hc : 0 < c) (h\u03b7 : 0 < \u03b7)\n19:     (B : \u211d) :\n20:     \u2200\u1da0 x : \u211d in atTop,\n21:       Real.exp (-c * (Real.log (Real.log x)) ^ (1 + \u03b7)) \u2264\n22:         ((Real.log x) ^ B)\u207b\u00b9 := by\n23:   have hloglog : Tendsto (fun x : \u211d \u21a6 Real.log (Real.log x)) atTop atTop :=\n24:     Real.tendsto_log_atTop.comp Real.tendsto_log_atTop\n25:   have hpow := (tendsto_rpow_atTop h\u03b7).comp hloglog\n26:   filter_upwards [hpow.eventually (eventually_ge_atTop (B / c)),\n27:     hloglog.eventually (eventually_gt_atTop 0), eventually_gt_atTop (1 : \u211d)] with\n28:     x hlarge hz hx\n29:   have hBc : B \u2264 c * (Real.log (Real.log x)) ^ \u03b7 := by\n30:     exact (div_le_iff\u2080 hc).mp hlarge |>.trans_eq (mul_comm _ _)\n31:   have hmul := mul_le_mul_of_nonneg_left hBc hz.le\n32:   have hpower : (Real.log (Real.log x)) ^ (1 + \u03b7) =\n33:       Real.log (Real.log x) * (Real.log (Real.log x)) ^ \u03b7 := by\n34:     rw [Real.rpow_add hz, Real.rpow_one]\n35:   rw [Real.rpow_def_of_pos (Real.log_pos hx), \u2190 Real.exp_neg]\n36:   apply Real.exp_le_exp.mpr\n37:   rw [hpower]\n38:   nlinarith\n39: \n40: theorem QuantitativeDensityBound.eventually_logarithmic {k : \u2115}\n41:     (h : QuantitativeDensityBound k) (B : \u211d) :\n42:     \u2203 C : \u211d, 0 < C \u2227 \u2200\u1da0 N : \u2115 in atTop,\n43:       (extremalNumber k N : \u211d) \u2264 C * N / (Real.log N) ^ B := by\n44:   obtain \u27e8C, c, \u03b7, hC, hc, h\u03b7, hbound\u27e9 := h"
+      }
+    }
+  },
+  "point_45_zero_error_torus_lovasz": {
+    "file": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\zero-error-torus-frontier\\data\\witnesses.json",
+    "sha256": "30311493e7bb90f35831cfb36cd26de5be3a83a9887b2531dfdaa9e3c543206a",
+    "all_pass": true,
+    "records": [
+      {
+        "cycle": "C25",
+        "n": 25,
+        "recorded_lovasz_upper_bound": "12.4505218081",
+        "exact_theta_Cn": "12.450521808055",
+        "abs_error": 4.546940601812821e-11,
+        "pass": true
+      },
+      {
+        "cycle": "C27",
+        "n": 27,
+        "recorded_lovasz_upper_bound": "13.4542040870",
+        "exact_theta_Cn": "13.454204086968",
+        "abs_error": 3.228706191293895e-11,
+        "pass": true
+      },
+      {
+        "cycle": "C29",
+        "n": 29,
+        "recorded_lovasz_upper_bound": "14.4573752553",
+        "exact_theta_Cn": "14.457375255329",
+        "abs_error": 2.9332980489016336e-11,
+        "pass": true
+      },
+      {
+        "cycle": "C31",
+        "n": 31,
+        "recorded_lovasz_upper_bound": "15.4601349890",
+        "exact_theta_Cn": "15.460134989048",
+        "abs_error": 4.759925786856911e-11,
+        "pass": true
+      }
+    ]
+  },
+  "point_46_simplex_laver_mazzotta_doi": {
+    "repo_path": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\simplex-laver-frontier",
+    "canonical_doi": "10.46298/cm.12763",
+    "files_with_canonical_doi": [
+      "docs/LITERATURE_SEARCH_LOG.md",
+      "docs/reviews/cycle1_report.json",
+      "docs/reviews/cycle2_report.json",
+      "docs/reviews/cycle3_report.json",
+      "docs/reviews/HARDENING_CYCLE_1.md",
+      "docs/reviews/HARDENING_CYCLE_2.md",
+      "docs/reviews/HARDENING_CYCLE_3.md",
+      "docs/reviews/TEN_PASS_REVIEW.md",
+      "ERRATA.md",
+      "formalization.yaml",
+      "HARDENING_LOG.md",
+      "lean/formalization.yaml",
+      "LINK_STATUS.tsv",
+      "paper/build/main.bbl",
+      "paper/refs.bib",
+      "results/citations_verification_receipt.json",
+      "scripts/export_i_drive_packs.py",
+      "scripts/harden_3x1000.py"
+    ],
+    "files_with_legacy_wrong_doi": [],
+    "all_pass": true
+  }
+}

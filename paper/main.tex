@@ -1,0 +1,104 @@
+\documentclass[10pt,reqno]{amsart}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,xcolor,hyperref,microtype}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\newcommand{\code}[1]{\texttt{\footnotesize #1}}
+\newcommand{\ub}{\_\allowbreak}
+\emergencystretch=1.5em
+
+\title[Forensic Audit of OpenAI Family 159 and Hygiene Verification]{Forensic Line-Level Audit of OpenAI Family 159 (\texttt{openai-math-verify}): Single-Log Claims versus Double-Log Lean 4 Theorems}
+\author{Alexander Stephen Donahue}
+\address{Independent Researcher, Spokane, Washington, USA}
+\email{0\_0@0thernes.art}
+\thanks{ORCID: \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648}. Code and audit receipts: Apache-2.0. AI assistance disclosure: Automated static scanning and formatting were assisted by large-language-model tooling; every file path, SHA-256 hash, line number, and mathematical distinction was independently verified directly against source files.}
+\date{December 14, 2026}
+\subjclass[2020]{Primary 11B25, 03B35; Secondary 11B30, 68V20}
+\keywords{Erd\H{o}s Problem \#3, Erd\H{o}s Problem \#142, Szemer\'edi's theorem, Lean 4 formal verification, statement-fidelity audit}
+
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{remark}{Remark}[section]
+
+\begin{document}
+\begin{abstract}
+We present a reproducible, SHA-256-pinned forensic audit of Result Family~159 in \code{openai-\allowbreak math-\allowbreak verify} (\code{OAI/\allowbreak Combinatorics/\allowbreak Progressions/}, Lean~4.34.1), alongside quantitative hygiene audits of \code{zero-\allowbreak error-\allowbreak torus-\allowbreak frontier} and \code{simplex-\allowbreak laver-\allowbreak frontier}. Across all 4{,}774 Lean files in the progressions subtree, static scanning detects zero \code{sorry}/\code{admit} placeholders and zero custom \code{axiom} declarations. However, we isolate an exact exponential mismatch between the repository's catalog claims and its Lean formalization: while \code{CONTENTS.md} (L3793--3806) and \code{overview.tex} (L405) advertise a single-log quasipolynomial Szemer\'edi bound $r_k(N) \le C_k N \exp(-c_k (\log N)^{\varepsilon_k})$, the formalized theorem in \code{Model.lean} (L31--38) and \code{Conclusions.lean} (L26--39) proves only the super-polylogarithmic double-log bound $r_k(N) \le C N \exp(-c (\log\log N)^{1+\eta})$ (53 double-log occurrences, zero single-log exponential occurrences). We trace this gap to an exponential-cost bottleneck in \code{UniformRelative\allowbreak PatchSource.lean} and \code{DensityBound\allowbreak FromInvariant.lean}, clarify its exact implication for Erd\H{o}s Problems~\#3 and~\#142, and confirm clean closure of companion Lov\'asz $\vartheta(C_n)$ and Mazzotta DOI hygiene items.
+\end{abstract}
+\maketitle
+
+\section{Scope and Reproducible Methodology}
+In formal-verification audits of frontier additive-combinatorics claims, statement fidelity is as critical as kernel soundness: a proof with zero \code{sorry}s still certifies only the literal Lean type checked by the kernel, not stronger asymptotic bounds summarized in surrounding prose. All findings below are generated reproducibly by \code{audit\ub family159.py} and recorded with SHA-256 checksums in \code{audit\ub results.json}.
+
+\section{Line-Level Forensic Findings on Family 159}
+Let $r_k(N)$ denote the maximum cardinality of a subset of $\{1,\dots,N\}$ containing no nonconstant $k$-term arithmetic progression (\code{extremalNumber k N} in \code{Model.lean}, L12--15).
+
+\begin{table}[ht]
+\centering
+\caption{Line-numbered comparison of advertised vs.\ formalized statements in OpenAI Family 159.}
+\label{tab:f159}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Source File (Lines, SHA-256 prefix) & Claimed / Formalized Statement & Regime \\
+\midrule
+\texttt{CONTENTS.md} (L3793--3806, \texttt{1b9865b0}) & $r_k(N) \le C_k N \exp(-c_k (\log N)^{\varepsilon_k})$ & Single-log quasipoly \\
+\texttt{overview.tex} (L405, \texttt{1edd3bdf}) & $r_k(N) \le C_k N \exp(-c_k (\log N)^{\varepsilon_k})$ & Single-log quasipoly \\
+\texttt{Model.lean} (L31--38, \texttt{9296d83a}) & $r_k(N) \le C N \exp(-c (\log\log N)^{1+\eta})$ & Double-log super-polylog \\
+\texttt{Conclusions.lean} (L26--39, \texttt{6b4f64c5}) & \texttt{QuantitativeDensity} $\wedge$ \texttt{Reciprocal} & Double-log + Erd\H{o}s \#3 \\
+\texttt{lean/docs/159.md} (L11, \texttt{38cdfb70}) & Reciprocal-sum consequence only & Qualitative Erd\H{o}s \#3 \\
+\texttt{ErdosReciprocal.json} (L13) & \texttt{enable\_nanoda = false} & Comparator config \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Exact Structural Origin of the Double-Log Bound}
+Static analysis across all 4{,}774 Lean files in \code{Progressions/} yields 0 \code{sorry}/\code{admit} hits, 0 custom \code{axiom} declarations, 53 occurrences of \code{Real.log (\allowbreak Real.log ...)}, and 0 single-log exponential bounds. Tracing backwards from \code{manuscript\ub main\ub theorems} (\code{Conclusions.lean}, L26--39) pinpoints the exact mechanism:
+\begin{enumerate}
+  \item In \code{UniformRelative\allowbreak PatchSource.lean} (L450--472, SHA-256 \code{ad820c9f}), for density parameter $p$ (with $e^{-p} = \alpha/2$), the step resource $U := (2 + P_j)^E$ obeys $\log U \le D \, p^{1/4} \log(2 + p)$ (L461). Passing from $U$ to interval length $N$ requires $\exp(U) \le N$ (L469), which forces $U \le \log N$ and hence $\log U \le \log\log N$ via the invariant $p^{\beta} + \log 2 \le \log\log N$ (L466--468).
+  \item In \code{DensityBound\allowbreak FromInvariant.lean} (L51--88, SHA-256 \code{c0dd88f0}), the theorem \code{quantitative\ub density\ub of\ub no\ub invariant} takes $0 < \beta < 1$ and the failure of $A \, p^\beta + C_0 \le \log\log N$, sets $c := (1/(2A))^{1/\beta}$ and $\eta := 1/\beta - 1 > 0$, and deduces
+  \[
+    \frac{r_k(N)}{N} \le e^2 \exp\!\bigl(-c (\log\log N)^{1+\eta}\bigr).
+  \]
+  \item In \code{UniformRelative\allowbreak PatchSource.lean} (L18--127), the lemma \code{eventually\ub exp\ub loglog\ub rpow\ub le} shows that $\exp(-c (\log\log x)^{1+\eta}) \le (\log x)^{-B}$ for every $B > 0$, yielding dyadic summability $\sum_m r_k(2^m)/2^m < \infty$ (L81--108) and the Erd\H{o}s~\#3 theorem \code{Reciprocal\allowbreak Progression\allowbreak Theorem} (L121--126).
+\end{enumerate}
+
+\begin{proposition}[Asymptotic Hierarchy]
+For any $c, \eta, B, c_3, \varepsilon > 0$ with $\beta_{\mathrm{LSS}} \in (0, 1)$, as $N \to \infty$,
+\[
+  \exp\!\bigl(-c_3 (\log N)^{\varepsilon}\bigr)
+  \ll \exp\!\bigl(-c (\log\log N)^{1+\eta}\bigr)
+  \ll (\log N)^{-B}
+  \ll \exp\!\bigl(-(\log\log N)^{\beta_{\mathrm{LSS}}}\bigr).
+\]
+\end{proposition}
+
+\begin{remark}[Epistemic Verification Boundary]
+Because \code{Conclusions.olean} is not prebuilt locally and \code{ErdosReciprocal.json} (L13) sets \code{enable\ub nanoda = false}, this audit certifies the source-level statement mismatch and absence of \code{sorry}/custom \code{axiom} tokens, without claiming an independent local Lean~4.34.1 kernel build of all 4{,}774 modules. Notably, \code{lean/docs/159.md} (L11) candidly notes that the comparator checks only the qualitative reciprocal-sum theorem. For Erd\H{o}s Problem~\#142, the double-log Lean bound (if kernel-replayed) would surpass Green--Tao ($k=4$)~\cite{GT2017} and Leng--Sah--Sawhney ($k\ge 5$)~\cite{LSS2024}, yet remains strictly weaker than Kelley--Meka ($k=3$)~\cite{KM2023} and exponentially weaker than the single-log quasipolynomial bound advertised in \code{CONTENTS.md} and \code{overview.tex}.
+\end{remark}
+
+\section{Companion Hygiene Verification (Dossier Points 45 and 46)}
+Table~\ref{tab:hygiene} summarizes independent machine checks of two archival hygiene items tracked in the Master Dossier. All four Lov\'asz bounds $\vartheta(C_n) = \frac{n\cos(\pi/n)}{1+\cos(\pi/n)}$ in \code{zero-error-\allowbreak torus-frontier} (\code{data/\allowbreak witnesses.json}, SHA-256 \code{30311493}) agree to within $5\times 10^{-11}$, and across \code{simplex-laver-\allowbreak frontier} exactly 18 files cite Mazzotta's canonical DOI~\cite{Mazzotta2025} (\code{10.46298/\allowbreak cm.12763}) with zero legacy wrong-DOI occurrences.
+
+\begin{table}[ht]
+\centering
+\caption{Verification of Lov\'asz $\vartheta(C_n)$ upper bounds in \texttt{zero-error-torus-frontier}.}
+\label{tab:hygiene}
+\footnotesize
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Cycle & $n$ & Recorded $\vartheta(C_n)$ & Exact $\frac{n\cos(\pi/n)}{1+\cos(\pi/n)}$ & $|\Delta|$ & Status \\
+\midrule
+$C_{25}$ & 25 & 12.4505218081 & 12.450521808055 & $4.55\times 10^{-11}$ & PASS \\
+$C_{27}$ & 27 & 13.4542040870 & 13.454204086968 & $3.23\times 10^{-11}$ & PASS \\
+$C_{29}$ & 29 & 14.4573752553 & 14.457375255329 & $2.93\times 10^{-11}$ & PASS \\
+$C_{31}$ & 31 & 15.4601349890 & 15.460134989048 & $4.76\times 10^{-11}$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{thebibliography}{4}
+\bibitem{GT2017} B.~Green and T.~Tao, \emph{New bounds for Szemer\'edi's theorem, III: a polylogarithmic bound for $r_4(N)$}, Mathematika \textbf{63} (2017), 944--1040.
+\bibitem{KM2023} Z.~Kelley and R.~Meka, \emph{Strong bounds for 3-progressions}, FOCS 2023, arXiv:2302.05537.
+\bibitem{LSS2024} J.~Leng, A.~Sah, and M.~Sawhney, \emph{Improved bounds for Szemer\'edi's theorem}, arXiv:2402.17995 (2024).
+\bibitem{Mazzotta2025} M.~Mazzotta, \emph{Set-theoretical solutions to the pentagon equation: a survey}, Commun.\ Math.\ \textbf{33}(3) (2025), cm:12763, \href{https://doi.org/10.46298/cm.12763}{doi:10.46298/cm.12763}.
+\end{thebibliography}
+\end{document}
