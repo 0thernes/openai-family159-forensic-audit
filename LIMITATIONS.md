@@ -1,5 +1,13 @@
-# Limitations (Pillar 6)
+# Scope and corrections
 
-1. **Static Source Scan vs. Full Local Replay:** `audit_family159.py` performs an exhaustive deterministic static analysis across all 4,774 `.lean` files in the local mirror of `openai-math-verify` (`OAI/Combinatorics/Progressions/`). Because compiling 4,774 Mathlib-dependent Lean 4.34.1 files from scratch exceeds single-workstation turnaround and `Conclusions.olean` is absent locally, kernel replay of OpenAI's codebase is outside the scope of this audit.
-2. **External Repository Snapshot:** All hashes and line numbers reflect the exact local checkout recorded in `audit_results.json` as of December 14, 2026; upstream updates to `openai-math-verify` may later align `CONTENTS.md` / `overview.tex` with `Model.lean` or strengthen the formalization.
-3. **Erdős #142 Status:** Erdős Problem #142 remains OPEN.
+## Source coverage
+
+The December 2026 [receipt](audit_results.json) records paths, nine excerpts, selected whole-file hashes, four numerical inputs and a list of DOI matches. Neither the three complete source trees nor their Git revisions are included. The excerpts alone cannot reconstruct the whole-file hashes. The recorded toolchain is Lean 4.34.1. The local build artifact was absent and the comparator configuration disabled Nanoda. These facts describe the historical environment only.
+
+The [original scanner](audit_family159.py) strips text following a line comment delimiter and tests individual lines with regular expressions. In particular its single-log pattern can miss a closing parenthesis before an exponent, as in `(Real.log N) ^ ε`. Multiline expressions, aliases, strings and block comments can change the counts. Zero hits cannot establish absence of a theorem or certify an axiom inventory. The separate challenge file includes a `sorry` stub. No conclusion about the solution module's dependencies follows from that stub.
+
+## Reproduction boundary
+
+The [original manifest](https://github.com/0thernes/openai-family159-forensic-audit/blob/999d7cacdd06f273f1a35ceeb26d5d72b969e52f/CHECKSUMS.sha256) recorded a CRLF hash for the JSON. Converting the tracked LF bytes to CRLF reproduces that digest. The current manifest uses the tracked LF file unchanged. Its integrity depends on obtaining a trusted revision. Matching the two PDF copies establishes byte equality only.
+
+The offline checks make no network requests. A new survey needs independently identified source revisions, a separate output location and a review of the scanner's hard-coded interpretations. A fresh Lean verification would also require the pinned dependencies, builds and inspection of the exact declarations and their axioms.
