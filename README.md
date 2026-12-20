@@ -29,6 +29,18 @@ python -B -m unittest -v test_verify_frozen
 
 The verifier checks all tracked files except the manifest against [CHECKSUMS.sha256](CHECKSUMS.sha256), pins the historical JSON bytes, checks nine snippet ranges, recomputes four cycle values and checks the recorded DOI hit list. It compares the two PDF copies and the archived TeX with the source after normalizing CRLF line endings. It does not compile TeX or Lean.
 
+## Replay the external source comparison
+
+A follow-up checked [openai/math at 3344da5](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Progressions) and the [witness file at 4b45e52](https://github.com/0thernes/zero-error-torus-frontier/blob/4b45e52d9c60cf30a43bb4f3d1a542acb256e8cc/data/witnesses.json). These revisions reproduce the selected observations. They do not identify the exact historical checkout of every input.
+
+Use local source checkouts of those two revisions. Run the [read-only comparison](replay_sources.py) from this repository with Python 3.12 or newer.
+
+~~~sh
+python -I -B replay_sources.py --family ../math --torus ../zero-error-torus-frontier
+~~~
+
+The comparison checks the nine excerpts and the complete files they came from, the Lean toolchain string, comparator settings, four cycle inputs and pattern counts for 4,774 progression files. It checks the SHA-256 of the complete list of relative Lean paths and their normalized content digests. CRLF and LF checkouts are both supported. The archived scanner's line patterns are retained for comparability. The [limitations](LIMITATIONS.md) explain why they cannot certify a Lean proof. The command runs no external source code, writes no report and leaves the original JSON untouched.
+
 ## Historical material
 
-The [report](OPENAI_FAMILY159_AUDIT.md), [paper](paper/main.pdf), [TeX](paper/main.tex), [submission bundle](dist/arxiv_submission.tar.gz), [original scanner](audit_family159.py) and [receipt](audit_results.json) preserve the [original release tree](https://github.com/0thernes/openai-family159-forensic-audit/tree/999d7cacdd06f273f1a35ceeb26d5d72b969e52f). Read claims about exclusivity or a unique root cause subject to the limitations below. The scanner requires three external working directories and overwrites the receipt when run directly.
+The [report](OPENAI_FAMILY159_AUDIT.md), [paper](paper/main.pdf), [TeX](paper/main.tex), [submission bundle](dist/arxiv_submission.tar.gz), [original scanner](audit_family159.py) and [receipt](audit_results.json) preserve the [original release tree](https://github.com/0thernes/openai-family159-forensic-audit/tree/999d7cacdd06f273f1a35ceeb26d5d72b969e52f). Read claims about exclusivity or a unique root cause subject to the [documented limitations](LIMITATIONS.md). The scanner requires three external working directories and overwrites the receipt when run directly.

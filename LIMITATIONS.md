@@ -2,7 +2,7 @@
 
 ## Source coverage
 
-The December 2026 [receipt](audit_results.json) records paths, nine excerpts, selected whole-file hashes, four numerical inputs and a list of DOI matches. Neither the three complete source trees nor their Git revisions are included. The excerpts alone cannot reconstruct the whole-file hashes. The recorded toolchain is Lean 4.34.1. The local build artifact was absent and the comparator configuration disabled Nanoda. These facts describe the historical environment only.
+The December 2026 [receipt](audit_results.json) records paths, nine excerpts, selected whole-file hashes, four numerical inputs and a list of DOI matches. The original receipt omits Git revisions. The [follow-up comparison](README.md#replay-the-external-source-comparison) identifies two matching source revisions and records a new digest covering all progression files. The excerpts alone cannot reconstruct the whole-file hashes. The recorded toolchain is Lean 4.34.1. The local build artifact was absent and the comparator configuration disabled Nanoda. These facts describe the historical environment only.
 
 The [original scanner](audit_family159.py) strips text following a line comment delimiter and tests individual lines with regular expressions. In particular its single-log pattern can miss a closing parenthesis before an exponent, as in `(Real.log N) ^ ε`. Multiline expressions, aliases, strings and block comments can change the counts. Zero hits cannot establish absence of a theorem or certify an axiom inventory. The separate challenge file includes a `sorry` stub. No conclusion about the solution module's dependencies follows from that stub.
 
