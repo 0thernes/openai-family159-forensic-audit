@@ -1,0 +1,217 @@
+{
+  "conditional-generator-instantiation": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "bd2fb7edb0b4cf1ddd26d3fc1047dbcb2d70771236544237738c9e67313ab2be",
+        "sha256": "c65458dfcdbcf491fcac877cf6bef5d267af2ec8aa922d725fd7db1ad0926d03"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "c17ba330d6d4fb6e5335de519bec40f7ee354941212abfa41f031b5759c46849",
+        "sha256": "b697c2498aa242e5bbba8c8d1f46cafa4e9aec725af69e2ad2b2abce77cee658"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "derived arithmetic-only replay, replaces pinned Git source lookup with recorded object metadata; no source check in offline mode"
+        ],
+        "original_sha256": "70242f5b8d5d82d197eda3caf17b9d559310d0d6fc7732baf807d4d77586b697",
+        "sha256": "7bebd771ea4fc7c9f2a872b3deb4a0b035069c5f50b80d1ed444420fd480aa34"
+      },
+      "verify.py": {
+        "changes": [
+          "explicit source checkout parameter instead of private path",
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "70242f5b8d5d82d197eda3caf17b9d559310d0d6fc7732baf807d4d77586b697",
+        "sha256": "280280a7890c8c243b73ee4d06d38e7be51461c6c36c500bd5adce7a380d5528"
+      }
+    },
+    "manifest_sha256": "a10d285f6957b8b7a928fdb64ab1baab7406c779fb3f0f72e7791073b448294a",
+    "original_members": {
+      "README.md": "bd2fb7edb0b4cf1ddd26d3fc1047dbcb2d70771236544237738c9e67313ab2be",
+      "result.json": "c17ba330d6d4fb6e5335de519bec40f7ee354941212abfa41f031b5759c46849",
+      "verify.py": "70242f5b8d5d82d197eda3caf17b9d559310d0d6fc7732baf807d4d77586b697"
+    }
+  },
+  "joint-chart-coarea-uniformity": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "002f4348084a168800cf881290677c4a9cf37762bef1f81bd3ad34d329887492",
+        "sha256": "0cd280b58f96cf0e91b9ec04519ef9d1012691a3daac6b8643081da823a28203"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "07db2795cfb752c1320c37578f3ea5dfc8c4615f5741c5f9600e7e03fc311397",
+        "sha256": "eb597057f4e764d7eab6d83f399c89c4d86801fb8e096d772ba5a01ef2ef8057"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "derived arithmetic-only replay, replaces pinned Git source lookup with recorded object metadata; no source check in offline mode"
+        ],
+        "original_sha256": "fa693a96f79f9c19410e8ff105fa5d53519b2af17ab834e114d4e1fb2b1798ce",
+        "sha256": "c4d5a7952dc6bbcd2d6ad8a109c7ff7ae39c81ba236d01bec92c07ec5b5a3ffc"
+      },
+      "verify.py": {
+        "changes": [
+          "explicit source checkout parameter instead of private path",
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "fa693a96f79f9c19410e8ff105fa5d53519b2af17ab834e114d4e1fb2b1798ce",
+        "sha256": "3400870cf131eaa036d0d710860b1117cc6a387fc7b7b691a1d5f7de9b0caf9b"
+      }
+    },
+    "manifest_sha256": "1eee31318cafe508d093517ddac5ec4712287b33a6411d354c72c60721c6b7fa",
+    "original_members": {
+      "README.md": "002f4348084a168800cf881290677c4a9cf37762bef1f81bd3ad34d329887492",
+      "result.json": "07db2795cfb752c1320c37578f3ea5dfc8c4615f5741c5f9600e7e03fc311397",
+      "verify.py": "fa693a96f79f9c19410e8ff105fa5d53519b2af17ab834e114d4e1fb2b1798ce"
+    }
+  },
+  "joint-coarea-generator-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "b11ef1edea955770af770744b4e9fd71ef7eda0fa23770810e9f6c34ac83d5ab",
+        "sha256": "b11ef1edea955770af770744b4e9fd71ef7eda0fa23770810e9f6c34ac83d5ab"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "c0121d7395446a824e472cdac89965ed62a41b41ddf1fee3bc63b6a7aa4546c2",
+        "sha256": "c0121d7395446a824e472cdac89965ed62a41b41ddf1fee3bc63b6a7aa4546c2"
+      }
+    },
+    "manifest_sha256": "6cc973414e2a00412c02bef9ffb2a4c79dbe0fa5cc6d399722c5c74a4181fe3a",
+    "original_members": {
+      "README.md": "b11ef1edea955770af770744b4e9fd71ef7eda0fa23770810e9f6c34ac83d5ab",
+      "result.json": "c0121d7395446a824e472cdac89965ed62a41b41ddf1fee3bc63b6a7aa4546c2"
+    }
+  },
+  "late-ambient-transfer-warm-count": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "93b1633dee3bd987c510ce9280793f2444fb7df81a6db6473ecbc4efa28980df",
+        "sha256": "d17ba630f95983486d2697a34bc6546d17752730d0f7037246c7c22f42cfe57b"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "2faf13e2a86a2026dd6d750ac5b00a2af1511b91ce4b93d4de86277ea26a763c",
+        "sha256": "5d59ad3c07504e8a3c479bfd3d0f2fc64b048b0af5e567b3d994026baccfeb87"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "derived arithmetic-only replay, replaces pinned Git source lookup with recorded object metadata; no source check in offline mode"
+        ],
+        "original_sha256": "7040d9b6c015a45b6c04c2381f9c8920ca1526bc6908377d14febf6c3ba3ab9d",
+        "sha256": "78613f5c5471a62f44699a4dfaf25e3bf2d5798725a29447b19e31b0ab69a9f7"
+      },
+      "verify.py": {
+        "changes": [
+          "explicit source checkout parameter instead of private path",
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "7040d9b6c015a45b6c04c2381f9c8920ca1526bc6908377d14febf6c3ba3ab9d",
+        "sha256": "3932ac3f85116b64ea3851362fda220a9e0eef97f0f9877aa904ee718315dae8"
+      }
+    },
+    "manifest_sha256": "2161577a67ad9b32bca79b9a08addbb7965c955e4797b624313660e0200e2376",
+    "original_members": {
+      "README.md": "93b1633dee3bd987c510ce9280793f2444fb7df81a6db6473ecbc4efa28980df",
+      "result.json": "2faf13e2a86a2026dd6d750ac5b00a2af1511b91ce4b93d4de86277ea26a763c",
+      "verify.py": "7040d9b6c015a45b6c04c2381f9c8920ca1526bc6908377d14febf6c3ba3ab9d"
+    }
+  },
+  "late-ambient-transfer-warm-count-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "trim trailing horizontal whitespace; no mathematical changes"
+        ],
+        "original_sha256": "ec3be1e81d840b27d561b079cf111b894031a88893d278a47f3c2f29c838fc83",
+        "sha256": "bffcdf93b57bced969e8f800b8529fd6590c28d81785c8ac30484700e078421a"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "5404726d2f505062fb171f7c0b2b78ac2d89d52107562afe28e40f26a2fea672",
+        "sha256": "5404726d2f505062fb171f7c0b2b78ac2d89d52107562afe28e40f26a2fea672"
+      }
+    },
+    "manifest_sha256": "f2d470ff18f34a071dd9e2fedce64750c0cad67e64bcdb649a3c6f82823baf26",
+    "original_members": {
+      "README.md": "ec3be1e81d840b27d561b079cf111b894031a88893d278a47f3c2f29c838fc83",
+      "result.json": "5404726d2f505062fb171f7c0b2b78ac2d89d52107562afe28e40f26a2fea672"
+    }
+  },
+  "warm-detector-integrated": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "abf8fbfead40a40e01ffddf9c64a6fc6b613fc7e6949d14655e067e9462e1572",
+        "sha256": "3390c602479fcbd058feb19e14d32f86118a09f9c1326a7a90c109eae61aa05c"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "2f5eead250a876e655ecf6d94eae213e1c13123c73cf583109b20cb0f4f8cb38",
+        "sha256": "2af86ca825dac16284c07e9bf364fcb54245731654abc4c2c00809739e88d222"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "derived arithmetic-only replay, replaces pinned Git source lookup with recorded object metadata; no source check in offline mode"
+        ],
+        "original_sha256": "8023b4e0eced78b69d4cf8c2db0b79a93498bc4f01d84172cfbc96cf0867b123",
+        "sha256": "c7ef41c92f3ddc627250702b97a7f490dc7121924d05b653c8e8188d6a80161a"
+      },
+      "verify.py": {
+        "changes": [
+          "explicit source checkout parameter instead of private path",
+          "UTF-8 LF / remove redundant terminal newlines if needed"
+        ],
+        "original_sha256": "8023b4e0eced78b69d4cf8c2db0b79a93498bc4f01d84172cfbc96cf0867b123",
+        "sha256": "05de5edbdb38516389aea3a09771b13a1011a188be5a2a770d450387b4376942"
+      }
+    },
+    "manifest_sha256": "4267a66b6f055e8f31e73d24dda68f5a73f596da280347982dfdbdefb68d0f40",
+    "original_members": {
+      "README.md": "abf8fbfead40a40e01ffddf9c64a6fc6b613fc7e6949d14655e067e9462e1572",
+      "result.json": "2f5eead250a876e655ecf6d94eae213e1c13123c73cf583109b20cb0f4f8cb38",
+      "verify.py": "8023b4e0eced78b69d4cf8c2db0b79a93498bc4f01d84172cfbc96cf0867b123"
+    }
+  },
+  "warm-detector-integrated-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "6a96b1573d58a060b3924e853cfe6558bdb11cb1bb0320300c240a4c39fae1c6",
+        "sha256": "6a96b1573d58a060b3924e853cfe6558bdb11cb1bb0320300c240a4c39fae1c6"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "1388f64ac1d68d5363236a487c8f1e362f57c6fbdb5898a4158f162a2fc692ce",
+        "sha256": "1388f64ac1d68d5363236a487c8f1e362f57c6fbdb5898a4158f162a2fc692ce"
+      }
+    },
+    "manifest_sha256": "d2baedfe998e30e736bf21b677c6601e99310135739369841b522fa3d4235891",
+    "original_members": {
+      "README.md": "6a96b1573d58a060b3924e853cfe6558bdb11cb1bb0320300c240a4c39fae1c6",
+      "result.json": "1388f64ac1d68d5363236a487c8f1e362f57c6fbdb5898a4158f162a2fc692ce"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source_objects": {
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-cube.tex": {
+      "git_blob": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+      "sha256": "0ffb36c5cb61dc766d7550b26facbdcbe9c11afd7df4b34b97698fd54297c8b6"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-normalized-cube.tex": {
+      "git_blob": "6857985cae7fa0859a2148bfb1e30d5c9d793aa7",
+      "sha256": "1be796bc33d47a0d1be506a43e7d20447d7c026ec5d06d04e787d7dc948cdb5f"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/02-paths.tex": {
+      "git_blob": "3d9b2e88db125082789f8a8f89bab1ef0858b0f1",
+      "sha256": "40fa2a7c7add31d275f50b421f76424bd7a1f8bd81f2041c674cea0d3354def2"
+    }
+  },
+  "checks": {
+    "restricted_projection": 500,
+    "finite_kernel": 735,
+    "box_domination": 99,
+    "ambient_error": 200,
+    "boolean_derivative": 4941,
+    "boolean_inversion": 127,
+    "warm_volume": 300,
+    "relative_cap": 300,
+    "negative": 1
+  },
+  "total": 7203,
+  "scope": "exact finite Fourier factoring, majorant algebra, Boolean minor and relative cap controls; not proof of full integrated source or Lean"
+}

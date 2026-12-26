@@ -1,0 +1,11 @@
+{
+  "primary": "2161577a67ad9b32bca79b9a08addbb7965c955e4797b624313660e0200e2376",
+  "members": 3,
+  "source_blobs": 3,
+  "original_controls": 7203,
+  "independent_finite_cover_modes": 294,
+  "factoring": 20,
+  "nonfactoring": 274,
+  "independent_cube_counts": 42,
+  "scope": "analytic late transfer and normalized warm chart count conditional on preceding primitives, not complete Family159"
+}

@@ -1,0 +1,9 @@
+{
+  "primary": "4267a66b6f055e8f31e73d24dda68f5a73f596da280347982dfdbdefb68d0f40",
+  "members": 3,
+  "source_blobs": 5,
+  "original_controls": 10171,
+  "independent_clone_labels": 54976,
+  "independent_relative_cutoff": 300,
+  "scope": "warm detector and finite weighted modeling analytic component, prior source primitives and external inverse remain; no full rate proof or Lean"
+}

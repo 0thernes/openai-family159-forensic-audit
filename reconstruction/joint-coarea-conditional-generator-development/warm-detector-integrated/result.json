@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source_objects": {
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/03-relative-detection.tex": {
+      "git_blob": "ca82af70203a4d9d18371266741b8b7210e658d9",
+      "sha256": "8d2e3250c411cd0350aa7d276a2ce7861971c5c885c34482dcb84c00c2caed33"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/02-paths.tex": {
+      "git_blob": "3d9b2e88db125082789f8a8f89bab1ef0858b0f1",
+      "sha256": "40fa2a7c7add31d275f50b421f76424bd7a1f8bd81f2041c674cea0d3354def2"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-cube.tex": {
+      "git_blob": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+      "sha256": "0ffb36c5cb61dc766d7550b26facbdcbe9c11afd7df4b34b97698fd54297c8b6"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/06-active.tex": {
+      "git_blob": "ebbab61c2e3b662beafa0045aaa840e9316d8980",
+      "sha256": "fb5c99351c800dbb4c8bb47a7fd29afcfefddedff98481ef6a5f7673a2d90c65"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/08-iteration.tex": {
+      "git_blob": "80e5e9e979e8ead009a575db351e38776b81adcd",
+      "sha256": "5d87d44a617bf5c7d527fab108cfbeb788cf4d3cee8c971360fbf07fddea3623"
+    }
+  },
+  "checks": {
+    "tensor_isolation": 7272,
+    "wrap": 177,
+    "clone_distinct": 1932,
+    "grid_error_schedule": 6,
+    "relative_identity": 300,
+    "menu_markov": 300,
+    "envelope": 84,
+    "degree_negative": 100
+  },
+  "total": 10171,
+  "scope": "finite arithmetic controls for tensor/clone/schedule/Markov and envelope; analytic proof and external inverse separate"
+}

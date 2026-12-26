@@ -22,3 +22,4 @@ jobs:
           python3 -B -m unittest -v test_verify_frozen
           python3 -B reconstruction/stronger-contract-development/verify.py
           python3 -B reconstruction/general-stepdrop-square-development/verify.py
+          python3 -B reconstruction/joint-coarea-conditional-generator-development/verify.py

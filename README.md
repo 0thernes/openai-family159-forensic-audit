@@ -63,3 +63,11 @@ The [development addendum](reconstruction/stronger-contract-development/README.m
 Run `python -B reconstruction/stronger-contract-development/verify.py` for the development evidence checks.
 
 A separate [reviewed square/step-drop uniformity development](reconstruction/general-stepdrop-square-development/README.md) strengthens the conditional general structural setup with actual square lattices, quotient metric, character and fixed-degree resource estimates. This narrows the general uniformity gap but is not a completed independent C1-C8 integration.
+
+## Joint-coarea and conditional generator development
+
+The [reviewed continuation](reconstruction/joint-coarea-conditional-generator-development/README.md) supplies exact aggregate coarea/image-index cancellation, shared conditional generator comparison, individual cover and parameter-order arguments in actual source chart interfaces. They are conditional on the described pivot, mask, reference-law and source rank hypotheses; they do not show independence of arbitrary actual tilted laws or close the integrated stronger manuscript single-log theorem. Distinct upstream named double-log statement and selected reciprocal-sum comparator remain unchanged. No new Lean or external acceptance.
+
+### Late ambient transfer and warm detector continuation
+
+The same [reviewed development index](reconstruction/joint-coarea-conditional-generator-development/README.md#reviewed-late-ambient-transfer-and-warm-detector-continuation) now records restricted Fourier factoring, nonnegative absolute error transfer with no arbitrary site-insertion assertion, warm chart normalization/support counts, bounded-grid isolation in the valid degree range, weighted-CS/dual inverse and original-ensemble fixed-menu approximation. These interfaces require the stated source rank and conditional chart hypotheses and external ordinary bounded inverse/converse; exact signed score restoration, backward rankcut recovery, absolute gain and full single-log theorem assembly remain separate. An exact finite comparison is not a fresh Lean replay or a new density theorem.
