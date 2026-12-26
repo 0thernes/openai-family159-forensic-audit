@@ -1,0 +1,15 @@
+# Adaptive atom-prime support for actual Family159 conditioned transfer
+
+[Paper (TeX)](paper.tex) · [PDF](paper.pdf) · [independent mathematical review](INDEPENDENT-REVIEW.md) · [source provenance](SOURCE-PROVENANCE.json).
+
+Source-conditioned local refinement: flatten the actual allowed finite site-twist components and take their common LCM M_A. The original uniformly enlarged residual seminorm and good-path event include every finite prime collection and every path satisfying its own bad-product condition; hence selecting actual atom moduli late restricts the already controlled family. All q_j divide the original N_Q, each actual conditional integer polynomial output marginal modulo q_j remains unchanged when replacing N_Q by M_A, and retained character orders/individual common moduli are subsets of the source's existing uniform comparisons. This does not assert equality of the unapproximated ambient atom integrals nor unconditional independence across primes; same shared inactive parameter, real principal argument, and actual integer residues remain mandatory.
+
+The original positive score rho/2 and existing discounted target remain; proportional pruning then [positive conductor-depth marginals](../conductor-depth-positive-marginal-development/README.md) give a final late modulus dividing M_A and unchanged weighted slot count. Choose s0<=min(S0,1); score remains >=S0/2 before spatial freezing and >=S0/4 before cell splitting. Log M_A <= sum_j log q_j and <=log N_Q. Saturation is algebraically possible if allowed components cover every maximal tested prime power; no universal strict improvement. This does not remove earlier Q testing or establish the integrated stronger manuscript density theorem, a new exponent, Lean, new release, DOI or external acceptance.
+
+## Replay
+
+- Offline: `python -B verify.py` verifies packaged bytes, original portable exact controls and alternate independent controls. Private predecessor manifest IDs and source pins metadata only, not new source re-read.
+- Optional exact source: `python -B verify.py --upstream path/to/openai/math` reads only the pinned immutable Git source and checks blob/SHA, no upstream execution or Lean. Original result receipts preserve source-checked counts; offline normalizes only source-check flag to reflect actual read.
+- Original and independent private seal/member fingerprints, and normalized public artifact digests, in SOURCE-PROVENANCE.json. No raw upstream source, private paths, binaries other than own compiled PDF, or logs are redistributed. Source authors/licenses unchanged.
+
+Original [OpenAI source 06-transfer](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-transfer.tex), especially lines 583--594 (uniform family), 622--630 (residual), 649--715 (actual comparable atoms), 717--745 (score), and 775--836 (slot recovery). Author Alexander Stephen Donahue, with AI-assisted proof reconstruction and independent internal review; not external peer review.

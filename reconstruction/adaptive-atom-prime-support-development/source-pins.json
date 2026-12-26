@@ -1,0 +1,28 @@
+{
+  "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-transfer.tex",
+  "blob": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+  "sha256": "80204e0d8b6fa5354b820ab51a6724936c02e2a2fff40891256122f3588c41a5",
+  "predecessors": {
+    "conditioned-transfer-assembly": {
+      "manifest": "cf80596f05c2e2ae40add37d4131b70ee0ff523604b9564efd462832022def8d",
+      "members": 3
+    },
+    "modular-cap-spare-smoothing": {
+      "manifest": "49b7bebbfbef78cf0d84d8ec56b44651db55efdae90a477827b647f0c14ab120",
+      "members": 3
+    },
+    "integrated-contract-map-v2": {
+      "manifest": "8f184d48804593500c5c05e2a4ca694b27fc82374171962e5430bcf059c4adc3",
+      "members": 3
+    },
+    "conditional-generator-instantiation": {
+      "manifest": "a10d285f6957b8b7a928fdb64ab1baab7406c779fb3f0f72e7791073b448294a",
+      "members": 3
+    },
+    "conductor-depth-positive-marginal": {
+      "manifest": "dc95418d36e50a398735e60f16d807d5b9e93b2a4fd0312108a26ddf11008f0d",
+      "members": 8
+    }
+  }
+}

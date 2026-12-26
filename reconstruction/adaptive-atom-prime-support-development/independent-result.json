@@ -1,0 +1,29 @@
+{
+  "adaptive_bad_depth_controls": 6000,
+  "independent_atom_expectations": 864,
+  "independent_conditional_crt_points": 59776,
+  "independent_polynomial_cases": 480,
+  "independent_projected_mass_points": 67252,
+  "independent_signed_mixture_checks": 480,
+  "original_replay": {
+    "character_factorization_checks": 5754,
+    "exact_budget_checks": 3000,
+    "flattened_component_checks": 1104,
+    "negative_controls": 2,
+    "polynomial_conditional_cases": 456,
+    "polynomial_marginal_points": 11220,
+    "prime_fiber_checks": 8610,
+    "saturated_atom_support": 769,
+    "scope": "adaptive conditioned modulus support, no complete source theorem",
+    "signed_score_checks": 1368,
+    "source_pin_checked": true,
+    "strict_atom_support_savings": 2231
+  },
+  "saturated_adaptive_support_controls": 995,
+  "scope": "Independent adaptive support and source-conditioned transfer review; no integrated theorem.",
+  "source_blob": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+  "source_manifest": "fb7dce96c8b183d25b54aa5e131450d71b5809c3b35a5d321183636784cdcb75",
+  "source_score_budget_controls": 108,
+  "source_sha256": "80204e0d8b6fa5354b820ab51a6724936c02e2a2fff40891256122f3588c41a5",
+  "strict_adaptive_support_controls": 5005
+}

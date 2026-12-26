@@ -1,0 +1,77 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\title{Adaptive atom-prime support in conditioned arithmetic-progression transfer}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\ORCID 0009-0006-8168-9648\thanks{AI-assisted mathematical reconstruction and independent internal review.}}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The source conditioned transfer comparison may use only the least common multiple of moduli occurring in its actual approximation atoms, instead of all tested prime powers. Its uniform residual seminorm permits this choice after the atoms are known. We prove the exact conditional projection, preserve the positive score and the weighted slot count, and combine it with positive conductor-depth compression. This refines one late logarithmic cost, not the full quantitative density theorem.
+\end{abstract}
+\section{Source and assumptions}
+The source is the September 23, 2026 manuscript at revision
+\begin{center}
+\texttt{3344da59991ed94f9ba711217b29c1d760badfa6}.
+\end{center}
+The relevant file is \texttt{foundations/06-transfer.tex}. We use the actual forecast weight (lines 121--160), modular bound and uniformly enlarged residual seminorm (539--594), preparation (599--621), approximation (622--630), path selection and comparison (631--726), prime pruning and recovery (727--836). We assume the prescribed source model comparison bounds and good path condition; we do not independently establish the complete source sampling theorem here. MSC2020: 11B25, 11B30, 05D10.
+
+\section{Adaptive modulus theorem}
+Write the approximation as
+\[
+h=(f-\lambda)T_* = \sum_i c_iJ_i+r.
+\]
+Flatten each allowed finite combination of site twists within a model atom to the components
+\[
+J_j(u)=F_j(u/H,y(u))R_j(u,\beta(u)\bmod q_j).
+\]
+Use the total coefficient mass bound after flattening, as prescribed in lines 654--655; denote it by $M_0$ for this proof. Component moduli satisfy the fixed pre complexity restriction so all divide $N_Q=\prod_{p\le Q}p^{\lfloor\log_p Q\rfloor}$. The original source error budget is chosen for the permitted flattened mass. Components with zero coefficient can be omitted. Define
+\[
+M_A=\mathop{\mathrm{lcm}}_j q_j,\qquad A_p=v_p(M_A).
+\]
+The empty least common multiple is one. On a good path, for each actual inactive parameter $t_I$, let $d_M$ be the density of the true integer polynomial output $b(t_\parallel,t_I)$ modulo $M$, where the long parameter is uniform on its allowed congruence classes modulo $M$. The prescribed congruences are truncated at their exponents in $M$. The forecast $K_M$ is exactly the source forecast with $d_M$ in place of $d_{N_Q}$, leaving all other factors and the same $t_I$ unchanged.
+
+\textbf{Claim.} Under the source assumptions one may replace $K_{N_Q}$ by $K_{M_A}$ in source lines 635--726 with the identical score lower bound $\rho/2$ and no new choice of sampler or tolerance.
+
+\paragraph{Conditional projection.}
+For any $q\mid M$, reduction modulo $q$ maps the allowed long-parameter residue set onto the corresponding allowed set modulo $q$, with constant fiber cardinality. Indeed, at prime $p$, the allowed coordinate class modulo $p^{\min(e,a)}$ inside $p^a$ maps onto its class modulo $p^{\min(e,b)}$ inside $p^b$ ($b\le a$), with fiber size $p^{\max(a-e,0)-\max(b-e,0)}$. Products over coordinates and CRT prove the claim. Integer polynomial evaluation commutes with reduction, so its pushforward density reduces by conditional expectation:
+\[
+ d_q(x;t_I)=\frac{1}{(M/q)^{m_{\rm out}}}
+ \sum_{v\bmod M:\,v\equiv x\bmod q}d_M(v;t_I).
+\]
+Both sides are conditional on the SAME actual $t_I$; this is not a law averaged over the inactive parameter, nor does omitting small real terms alter integer residues.
+
+\paragraph{Uniform comparison.}
+The source proof lines 659--689 first bounds the uniform Fourier tail, then compares each retained character and atom using their individual common modulus. At $M_A\mid N_Q$ the available characters are precisely those factoring through the smaller quotient, with coefficients unchanged by the conditional projection above. Their orders and common moduli form subsets of the original allowed tests. The same error bounds apply, including the same real principal smooth arguments, joint inactive equality, active grid normalization, exact spatial residues and buffered extension. After this Haar/grid replacement, each $R_j$ uses only the conditional $q_j$ marginal, and this law is unchanged since $q_j\mid M_A$. Lines 691--715 therefore produce the same atom comparison with $K_{M_A}$, uniformly in the actual permissible $t_I$ and fixed path. We do not assert equality of the two unapproximated ambient atom integrals; the source equidistribution errors are retained.
+
+\paragraph{Residual and choices.}
+The enlarged seminorm in lines 583--586 and 627--630 bounds the residual against every weight in the forecast family, including every finite prime collection and every good path. Hence after choosing the actual atoms, their $M_A$, and the productive path outside the two discarded sets, $|\mathbb E_U rK_{M_A}|\le\eta$. The source bad-product test through $Q$ controls all divisors of $N_Q$: smaller tested prime depths cannot create an untested failure. Replace the old exceptional exponent by its minimum with the new tested exponent, and omit absent primes. The exceptional product can only decrease; the source Fourier hypothesis at the remaining depths is a restriction of the old one. The same productive fraction $\tau$, two discarded probabilities at most $\tau/4$, and approximation accuracy apply, with total model comparison error at most $M_0\rho/[8(1+M_0)]$. Comparing the atom sum on the selected productive slice yields
+\[
+\mathbb E_U hK_{M_A}\ge\rho-\rho/8-\rho/8-\eta\ge\rho/2=:S .
+\]
+This proves the claim without a new post-selection accuracy request. The original forecast quantifier is essential; a bound only for one pre-selected modulus would not establish it.
+
+\section{Positive retained conductor and cost}
+Prune primes of $M_A$ outside the original exceptional, divisor, and fixed small-prime sets exactly as in source lines 727--746. With the same proportional discount $\lambda'=(1-\epsilon)\lambda$, the remaining positive score is at least $S_0=S/(1+\delta)$. If no primes remain, the modulus is one. Otherwise apply the previous positive conductor marginal refinement on the retained set $\mathcal P_A$: put $k=|\mathcal P_A|$, $d=P-m\ge2$, $E=\lceil P_1\rceil$, $c=\lceil E/d\rceil$, $C_*=2^k(D_0D)^E$, let $B$ be the pre no-modular weight bound and $0<s_0\le\min(S_0,1)$, and choose $Z=4kC_*B/s_0$. Each retained depth is
+\[
+r_p=\min(A_p,c(b_p+e_p)+\lceil\log_p Z\rceil).
+\]
+Use genuine positive conditional expectation onto each conductor, not signed Fourier truncation. The previous uniform telescoping error is at most $s_0/(2B)$ and gives score at least $S_0/2$. Spatial freezing at loss at most $S_0/4$ gives positive score $S_0/4$ before the cell split. The final $M=\prod_{p\in\mathcal P_A}p^{r_p}$ divides $M_A$ and
+\[
+\log M\le\sum_{p\in\mathcal P_A}\min\{A_p\log p,\,
+ c(b_p+e_p)\log p+\log(pZ)\}.
+\]
+Also $\log M\le \log M_A\le \min(\log N_Q,\sum_j\log q_j)$. The last sum is pre-bounded by the flattened count and maximal component modulus complexity. These estimates may be strictly smaller when the actual atoms occupy sparse prime/depth support, but algebraic saturation $M_A=N_Q$ is possible if permitted atom components cover every largest tested prime power. This is not a claim that every chosen source cutoff can be saturated. No uniform improvement of an asymptotic exponent is established.
+
+Fixing the same ambient residue slices and smooth mesh using this $M$, source lines 775--836 apply verbatim: the count of new determining slots is exactly $\sum_h\dim W_h$, and the logarithmic cell-count bound is $C\sum_h r_h^{\rm dim}(1+\log M+\log b_h)$, with the original late orientation-height costs. This does not change the weighted degree or triangular order. It does not remove the original testing cutoff $Q$ or its role in the structural choices and bad-prime event.
+
+\section{Why one common modulus is still necessary}
+On $\mathbb Z/2\times\mathbb Z/3$, let $g_j$ equal $1$ at zero and $-1$ elsewhere in its own coordinate; put $h=-2/5+(g_1+g_2)/4$. Then $|h|\le1$. A point mass at the common zero has score $1/10$. Retaining only one prime while averaging the other uniformly gives scores at most $-3/20$, since the uniform means are $0$ and $-1/3$. Thus positivity for the joined score cannot in general be recovered by selecting only one atom's modulus. This is an exact finite obstruction to that simplification, not a counterexample to the actual source transfer. The verification script also checks the necessity of the shared inactive parameter and the exact projected law.
+
+\section{Verification and scope}
+All finite checks use exact integer or rational arithmetic, including nontrivial constrained polynomial outputs, projections and signed weights. The source hash and predecessor manifests bind the actual interfaces. There is no full independent verification of the C1--C8 source theorem, no new global density rate and no Lean declaration here.
+\begin{thebibliography}{9}
+\bibitem{source} OpenAI, \emph{Quasipolynomial bounds for arithmetic progressions}, preprint source, September 23, 2026, pinned revision specified above.
+\bibitem{marginal} A. S. Donahue, \emph{Positive conductor-depth compression for actual conditioned transfer}, independent local proof packet, December 2026.
+\end{thebibliography}
+\end{document}

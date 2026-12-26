@@ -1,0 +1,14 @@
+{
+  "source_pin_checked": true,
+  "prime_fiber_checks": 8610,
+  "polynomial_conditional_cases": 456,
+  "polynomial_marginal_points": 11220,
+  "flattened_component_checks": 1104,
+  "signed_score_checks": 1368,
+  "character_factorization_checks": 5754,
+  "exact_budget_checks": 3000,
+  "strict_atom_support_savings": 2231,
+  "saturated_atom_support": 769,
+  "negative_controls": 2,
+  "scope": "adaptive conditioned modulus support, no complete source theorem"
+}

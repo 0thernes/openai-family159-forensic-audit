@@ -1,0 +1,73 @@
+{
+  "adaptive-atom-prime-support": {
+    "included": {
+      "original-result.json": {
+        "change": "LF normalization; original source-checked result",
+        "original_name": "result.json",
+        "original_sha256": "1813132737e1c0b68308e65aea03469d988cf3af66dd868006dd8cd7ae121fd9",
+        "sha256": "1813132737e1c0b68308e65aea03469d988cf3af66dd868006dd8cd7ae121fd9"
+      },
+      "paper.pdf": {
+        "change": "recompiled clarified edition TeX with tectonic",
+        "original_name": "paper.pdf",
+        "original_sha256": "74b7f81cfd5209d446959f8ea483309d80efc793fc0f5965a4065bf2d01881a4",
+        "sha256": "43a68c85b94038d6975d870819f3da33745d4c0de522d7f6524e1396b4438860"
+      },
+      "paper.tex": {
+        "change": "LF normalization; s0 normalized <=min(S0,1), algebraic saturation language, AI contribution disclosure",
+        "original_name": "paper.tex",
+        "original_sha256": "6bfa3bc3bc8140e76a0a7127683d59e81bdafce0be8a6b79be2983e753633e2b",
+        "sha256": "ce0f7d997392f1309ba9eb66987507287e27ce2a92c9a135c8ce677b90872897"
+      },
+      "source-pins.json": {
+        "change": "LF normalization; source and predecessor seal IDs metadata only",
+        "original_name": "source-pins.json",
+        "original_sha256": "a721d2cbdf432ba66eb73b60734fec107718a01fef32e2dc87d92925da8235ee",
+        "sha256": "a721d2cbdf432ba66eb73b60734fec107718a01fef32e2dc87d92925da8235ee"
+      },
+      "verify-primary.py": {
+        "change": "portable predecessor IDs metadata; original arithmetic unchanged; optional exact source object read",
+        "original_name": "verify.py",
+        "original_sha256": "dc514fbc0110cf124437447cc0f89c65f0c697ad285e1cc8fe37a74dbabe55f7",
+        "sha256": "615ecfcf62cc6182ff263dbeea2323fd50d02d84a05eb4aced120865715b3590"
+      }
+    },
+    "manifest_sha256": "fb7dce96c8b183d25b54aa5e131450d71b5809c3b35a5d321183636784cdcb75",
+    "original_members": {
+      "README.md": "63b0d7d3e287b4fedf2d8c419b493aea6b0ff6ba8ed99d0b7880f43920572bba",
+      "paper.pdf": "74b7f81cfd5209d446959f8ea483309d80efc793fc0f5965a4065bf2d01881a4",
+      "paper.tex": "6bfa3bc3bc8140e76a0a7127683d59e81bdafce0be8a6b79be2983e753633e2b",
+      "result.json": "1813132737e1c0b68308e65aea03469d988cf3af66dd868006dd8cd7ae121fd9",
+      "source-pins.json": "a721d2cbdf432ba66eb73b60734fec107718a01fef32e2dc87d92925da8235ee",
+      "verify.py": "dc514fbc0110cf124437447cc0f89c65f0c697ad285e1cc8fe37a74dbabe55f7"
+    }
+  },
+  "adaptive-atom-prime-support-independent-review": {
+    "included": {
+      "INDEPENDENT-REVIEW.md": {
+        "change": "LF normalization; source permalink; note clarified public edition",
+        "original_name": "README.md",
+        "original_sha256": "7b7caba023fa9b68a6e4847c058fb472d07abe1e22cff0e1b46f07269bbeb7cf",
+        "sha256": "a294c7544e7a5e093079236bf168c455341d36c165100236d6fddd0fe13483a6"
+      },
+      "independent-result.json": {
+        "change": "LF normalization; original exact source-checked result",
+        "original_name": "RESULT.json",
+        "original_sha256": "cda436b2e6463d6a7a040adf797b22be1e6acd8e9e874155e5e7ebe865220d5c",
+        "sha256": "32b4b12d1ad64a09e8ed30cfd8feda91f7b5e7468962404b9f5e27e5f9379d8a"
+      },
+      "verify-independent.py": {
+        "change": "portable original exact test loops, optional source Git object read; no private predecessor paths",
+        "original_name": "verify-independent.py",
+        "original_sha256": "b78e1169edb5fc56141cff4be499c5a17fb12e93a8051caa99d5b80b8b15a54e",
+        "sha256": "41e7a850cb0e9148434f7d369c082b0baeb342cf9ee74abc25625663abcf9685"
+      }
+    },
+    "manifest_sha256": "043357c842abdb1ef3df5e5d04a14a7944febfeadfbb75bf243c8c3410825db8",
+    "original_members": {
+      "README.md": "7b7caba023fa9b68a6e4847c058fb472d07abe1e22cff0e1b46f07269bbeb7cf",
+      "RESULT.json": "cda436b2e6463d6a7a040adf797b22be1e6acd8e9e874155e5e7ebe865220d5c",
+      "verify-independent.py": "b78e1169edb5fc56141cff4be499c5a17fb12e93a8051caa99d5b80b8b15a54e"
+    }
+  }
+}

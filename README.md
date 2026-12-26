@@ -88,3 +88,7 @@ The [four independently reviewed developments](reconstruction/fresh-rank-rationa
 ## Positive conductor-depth marginal development
 
 The [independently reviewed marginal refinement](reconstruction/conductor-depth-positive-marginal-development/README.md) uses genuine positive lower-conductor marginals after the actual source model comparison and its existing positive score. The late CRT modulus is bounded through charge, cap and score budgets rather than directly through largest tested depths. This is only a source-conditioned local improvement; the earlier model comparison still uses Q under its source hypotheses. No universal cost reduction, new Lean, integrated stronger density theorem, DOI or release.
+
+## Adaptive atom-prime support development
+
+The [independently reviewed adaptive support refinement](reconstruction/adaptive-atom-prime-support-development/README.md) restricts the actual source model comparison to the LCM of used atom-component moduli, using the pre-existing uniform residual and good-path family. It preserves same shared inactive conditioning, original score and rank, and combines with positive conductor-depth marginals. Earlier Q testing and source comparison hypotheses remain necessary; no universal cost saving, integrated stronger theorem, new rate, Lean, DOI or release.
