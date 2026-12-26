@@ -1,0 +1,66 @@
+{
+  "filtration-normal-cover": {
+    "included": {
+      "original-result.json": {
+        "change": "LF/BOM normalization only",
+        "original_name": "result.json",
+        "original_sha256": "27d9b0c781d0d7f46720ff9c36a143048d53ab3e5989e89985a21c210ab79cfe",
+        "sha256": "cd38aac02cbd46b92101b937d1be5c7dbc23ccd513406981dd488e0808825ee8"
+      },
+      "paper.pdf": {
+        "change": "Exact PDF bytes",
+        "original_name": "paper.pdf",
+        "original_sha256": "92548e700c1c26e6c49c207c55ed4a797fa4f4bada9234e43a30b24936b35c2f",
+        "sha256": "92548e700c1c26e6c49c207c55ed4a797fa4f4bada9234e43a30b24936b35c2f"
+      },
+      "paper.tex": {
+        "change": "LF/BOM normalization only",
+        "original_name": "paper.tex",
+        "original_sha256": "3126760db053e8d1c8c35cd21fdac58cf121d249057b73ce854311edd29f1660",
+        "sha256": "3f259ffb3d07856b07a5735c41435d4c6699e700e9ba2c0c5bea5188d9adea9c"
+      },
+      "verify-primary.py": {
+        "change": "Portable exact arithmetic unchanged; optional public Git source check and no live private predecessor member checks",
+        "original_name": "verify.py",
+        "original_sha256": "ad2a958c12ce03e683866b9176256d854ebf943fce8d144a5e944dfbd1ddd089",
+        "sha256": "d37ab2328ac0ce6f2143ad33c0628c08632ec2e4d9dd11c5fc320aa447dc8b0c"
+      }
+    },
+    "manifest_sha256": "0dc18e89288125e30b805bca99f7963931848e406e5f8b714a979763c6b798a6",
+    "original_members": {
+      "README.md": "cb307bff88a33428c03dd4ef9ee60e068836b9f9ea6ecd0f621da9cd851d66a6",
+      "paper.pdf": "92548e700c1c26e6c49c207c55ed4a797fa4f4bada9234e43a30b24936b35c2f",
+      "paper.tex": "3126760db053e8d1c8c35cd21fdac58cf121d249057b73ce854311edd29f1660",
+      "result.json": "27d9b0c781d0d7f46720ff9c36a143048d53ab3e5989e89985a21c210ab79cfe",
+      "verify.py": "ad2a958c12ce03e683866b9176256d854ebf943fce8d144a5e944dfbd1ddd089"
+    }
+  },
+  "filtration-normal-cover-independent-review": {
+    "included": {
+      "INDEPENDENT-REVIEW.md": {
+        "change": "LF/BOM normalization and public scope paragraph",
+        "original_name": "README.md",
+        "original_sha256": "c17889c3eb547c7ed1dafccf2990fb0da7ff3f3e9db364de1f83696580ec499f",
+        "sha256": "75843013ee6e79b8a568739c7869797ed7ca1b14ab6ba85ebfe996b9eb117f2a"
+      },
+      "independent-result.json": {
+        "change": "LF/BOM normalization only",
+        "original_name": "result.json",
+        "original_sha256": "ece85b8858913d7f99382fb29abe63ee208ca376700fc0082537b6dc169216a1",
+        "sha256": "2cb838f13ce6c1c658618b6a732d2ead64be0a38293aa4538f77186bbf5f360c"
+      },
+      "verify-independent.py": {
+        "change": "Portable independent arithmetic unchanged; optional exact source check, no live private primary/predecessor checks",
+        "original_name": "verify.py",
+        "original_sha256": "dec37a476bef035e7f606d5df97894eeaf19c066c9eeb43fad882ed9f5963800",
+        "sha256": "b24b96dc63ba0a33acb65f6d7a2e1d4703dd9ea8c1b721f78a7ad6a16eae4ad7"
+      }
+    },
+    "manifest_sha256": "78c1f3aaddf499525ea595280231bd4662b11d0549cf5ec9dacffc2616238896",
+    "original_members": {
+      "README.md": "c17889c3eb547c7ed1dafccf2990fb0da7ff3f3e9db364de1f83696580ec499f",
+      "result.json": "ece85b8858913d7f99382fb29abe63ee208ca376700fc0082537b6dc169216a1",
+      "verify.py": "dec37a476bef035e7f606d5df97894eeaf19c066c9eeb43fad882ed9f5963800"
+    }
+  }
+}

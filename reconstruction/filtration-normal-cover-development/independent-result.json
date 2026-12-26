@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "primary": "0dc18e89288125e30b805bca99f7963931848e406e5f8b714a979763c6b798a6",
+  "primary_members": 5,
+  "sources": {
+    "02-symbols.tex": {
+      "blob": "b0ea107a7cd6a88f173fde51296a0da61323f626",
+      "sha256": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2"
+    },
+    "07-lifting.tex": {
+      "blob": "481d05ad8a9f7d255c59d6125e1ba4b758295556",
+      "sha256": "17ae6215031100dff4831cca4bcf179be5801eb490cf5eb7f24bd3a9f2c0b2a4"
+    },
+    "03-shift.tex": {
+      "blob": "cf323f16b8c15b541fc5636854d1368b79bfa885",
+      "sha256": "abd728db0b1a07e808eb53cf8c11c427070c7de53ad5bc248aa6eb47655c6294"
+    }
+  },
+  "controls": {
+    "floors": 15000,
+    "graded": 29400,
+    "uniform": 29400,
+    "ut_mixed": 420,
+    "ut_sharp": 125
+  },
+  "scope": "Independent exact arithmetic and mathematical review; no Lean, no full sampler or stronger theorem."
+}

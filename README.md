@@ -96,3 +96,7 @@ The [independently reviewed adaptive support refinement](reconstruction/adaptive
 ## Modular tag-depth envelope development
 
 The [independently reviewed modular tag-depth envelope](reconstruction/modular-tag-depth-envelope-development/README.md) optimizes the actual source tag-depth Fourier implication and improves a sufficient dedicated modular-exception block count and retained-conductor budget under the same source rank and CRT law. The earlier model comparison and complete stronger density theorem remain distinct; no new Lean or release.
+
+## Filtration-sensitive rational normal cover development
+
+The [independently reviewed filtration-sensitive normal cover](reconstruction/filtration-normal-cover-development/README.md) strengthens denominator-only rational freezing to simultaneous invariance, a graded index bound and common two-sided period; the universal matrix-entry UT subgroup and period are sharp. Source-local lattice arithmetic only, not the joined sampler, full stronger theorem or new Lean.
