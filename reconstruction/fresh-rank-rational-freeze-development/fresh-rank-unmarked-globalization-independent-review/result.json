@@ -1,0 +1,19 @@
+{
+  "primary": "7fdb1b69071ccc0fec756e2bc057398910b034c4120d9837871ca525f47cd522",
+  "members": 3,
+  "source_sha256": "17ae6215031100dff4831cca4bcf179be5801eb490cf5eb7f24bd3a9f2c0b2a4",
+  "extra_source_blobs": {
+    "foundations/02-symbols.tex": "b0ea107a7cd6a88f173fde51296a0da61323f626"
+  },
+  "primary_controls": 5000,
+  "private_replay_byte_identical": true,
+  "independent_checks": {
+    "noncentral_graded_update": 500,
+    "product_exact_kernel_correction": 500,
+    "multivariate_residue_scaling": 1000,
+    "constant_twist_cell": 500
+  },
+  "independent_total": 2500,
+  "same_grade_partner_counterexample": true,
+  "status": "PASS corrected conditional algebra; Section 2 partner degree may equal r; genuine ordinary nonabelian stepdrop remains a premise"
+}

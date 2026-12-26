@@ -1,0 +1,234 @@
+{
+  "compatible-intersection-explicit": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "eb63a287ff131769ad62f5da8ef89fa479fd6400170c02b07f589321acc4db43",
+        "sha256": "eb63a287ff131769ad62f5da8ef89fa479fd6400170c02b07f589321acc4db43",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "9fb2e3465e0ad2b9d34685407c6302cd6baa20784e63c2a2c3fbd7dece415e28",
+        "sha256": "9fb2e3465e0ad2b9d34685407c6302cd6baa20784e63c2a2c3fbd7dece415e28",
+        "source_file": "result.json"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "Portable arithmetic, immutable original source hashes retained as archived metadata without accessing source checkout"
+        ],
+        "original_sha256": "fd9cfea9f3c831a912ba78e06dd107a529f178b0641d4c9c0320f6cfdf8121a4",
+        "sha256": "ac0c14e572fa626c05286ba0fca57ca4007f34b5933ed9fb950b1f22e4c866bc",
+        "source_file": "verify.py"
+      },
+      "verify.py": {
+        "changes": [
+          "Explicit user-supplied upstream directory through environment; immutable Git object assertions unchanged"
+        ],
+        "original_sha256": "fd9cfea9f3c831a912ba78e06dd107a529f178b0641d4c9c0320f6cfdf8121a4",
+        "sha256": "4a9e9f4fa7539afbec5f1dcb6bcf793222cd77248d5394e02a72646ea21795b4",
+        "source_file": "verify.py"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "de07fec43ee06a43dcaebc26b46729c61dd66932613ad374035a94a1e25c7d82"
+  },
+  "compatible-intersection-explicit-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "ce28ffd666a7226f8138a999bda871f8b78da9720b0fb38d5866704e0bb6425c",
+        "sha256": "ce28ffd666a7226f8138a999bda871f8b78da9720b0fb38d5866704e0bb6425c",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "330b422f83f74db135ac83debf78f04a8d73aaa054b3ace4d36d3be863ddd1ab",
+        "sha256": "330b422f83f74db135ac83debf78f04a8d73aaa054b3ace4d36d3be863ddd1ab",
+        "source_file": "result.json"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "1f551a15dc1f971e4e061017ca8c5454a9bcc53f171b434d9820e2357c0534bd"
+  },
+  "fresh-rank-unconstrained-direct": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "437b44a3f5c2b5eb9bdfbaf6cc2e9408376399f856882a01e9c86190c3f51135",
+        "sha256": "c9cf939f614a3fc739cb58c84699a267c7cdf713721a8320be50a9d3ac378d11",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "ce65dfdeed6753e6651f847e38c489d91841cf77345ea514ba8b93317186b75e",
+        "sha256": "3e43983f8e573e69c410497db47724bd598378ac536f790ef6bbe2ad5c6d6156",
+        "source_file": "result.json"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "Portable arithmetic, immutable original source hashes retained as archived metadata without accessing source checkout"
+        ],
+        "original_sha256": "cd62dc1fd84cc6f8a344806e8ba263daebc332cabc352d6ab987cec3cd30c217",
+        "sha256": "3e2bb202cbfbc19d321cfa46b8ba2912c3d8e28b02566c2eef7dacbf33642870",
+        "source_file": "verify.py"
+      },
+      "verify.py": {
+        "changes": [
+          "Explicit user-supplied upstream directory through environment; immutable Git object assertions unchanged"
+        ],
+        "original_sha256": "cd62dc1fd84cc6f8a344806e8ba263daebc332cabc352d6ab987cec3cd30c217",
+        "sha256": "633ea2753306a04d5186843a645fdd7e6afdd92cc29eb3eb7c68433ee3593c83",
+        "source_file": "verify.py"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "30c11f97adead3afcf267cdc42b52c08eab8239aaa20c49292bdaaa8b1c81f03"
+  },
+  "fresh-rank-unconstrained-direct-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "890b5a6ad261c2cf7bd8283a2b5d2a7612dec87c785ff2ac3835ac74b0312560",
+        "sha256": "25f96c57c83b26e40c792cc94388e2be4e3f1b4e995d2ec877ea3917c63307db",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "dc605c8711f90baebc19ffaf9689e53f83eff7cbbc173411162145402ff3fc33",
+        "sha256": "08cff1e0a0b094035e7b19ee7aedad8809386083ac4f08683e3d5a0146496394",
+        "source_file": "result.json"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "03415fb339a9217b5ce71ba83952267803944553c1d979a58c68d1fdeca35bd2"
+  },
+  "fresh-rank-unmarked-globalization": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "80bf94024cc1a554e94c8c8d4202862e634235c72d0c952ff3cdc21356230873",
+        "sha256": "80bf94024cc1a554e94c8c8d4202862e634235c72d0c952ff3cdc21356230873",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "28ba91a43362a5ee1dddfc8a7bda3b0332e96e044af310f4b870cee4e163ae3b",
+        "sha256": "28ba91a43362a5ee1dddfc8a7bda3b0332e96e044af310f4b870cee4e163ae3b",
+        "source_file": "result.json"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "Portable arithmetic, immutable original source hashes retained as archived metadata without accessing source checkout"
+        ],
+        "original_sha256": "661fae91a426904e1ef7ae7c9e4e87846d5646ccf9ddd08fec34cd230d80a193",
+        "sha256": "9b00d02ce92a34717345fcc265dbc50509f164e9d936d29d87ae0e63a12fd6b7",
+        "source_file": "verify.py"
+      },
+      "verify.py": {
+        "changes": [
+          "Explicit user-supplied upstream directory through environment; immutable Git object assertions unchanged"
+        ],
+        "original_sha256": "661fae91a426904e1ef7ae7c9e4e87846d5646ccf9ddd08fec34cd230d80a193",
+        "sha256": "d3ee664c72858a1bc83015a7af95813b876a128684f6cdc51a15f15202ed99cc",
+        "source_file": "verify.py"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "7fdb1b69071ccc0fec756e2bc057398910b034c4120d9837871ca525f47cd522"
+  },
+  "fresh-rank-unmarked-globalization-corrigendum": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "fc0e3d79e73a5f9c0e5cd538c02a082ce4ea63449add72ff5daee55c4e5f5489",
+        "sha256": "fc0e3d79e73a5f9c0e5cd538c02a082ce4ea63449add72ff5daee55c4e5f5489",
+        "source_file": "README.md"
+      }
+    },
+    "private_verified_member_count": 1,
+    "source_manifest_sha256": "b0a35e9aa426d9266ff637e6abe9f21a5ddcb5382369f0ff1705a27dd9499fd4"
+  },
+  "fresh-rank-unmarked-globalization-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "8d7739d40a486a458cd2c66800a2dd127808ec729649d87c9f8d147318059559",
+        "sha256": "c0df2cad07cccbe2a79af2c4379c95425a8709a6e858cc6da450b9d6623c6305",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "f09c792ca21d2f01ca1f435985431375dff754922b416157263030b29020055b",
+        "sha256": "14017af631ef5c6fc9654e1c267e6ad4c859470a2cba99995f2cbc308912c3e3",
+        "source_file": "result.json"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "c017e316f3ba5aa0ed02d86fdbe9b2e13f4918a4bb03f2257862b0e887a0307a"
+  },
+  "nonabelian-rational-freeze-explicit": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "5d8a3a46d5c7bca4bcbd9b244665f5ca6fcf255cd5a571759fba6d4308fc4cfe",
+        "sha256": "5d8a3a46d5c7bca4bcbd9b244665f5ca6fcf255cd5a571759fba6d4308fc4cfe",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "8dd4431ce503ab5c7920ee479b8b8a90e8663dd47b723833859c0e5dc1385986",
+        "sha256": "8dd4431ce503ab5c7920ee479b8b8a90e8663dd47b723833859c0e5dc1385986",
+        "source_file": "result.json"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "Portable arithmetic, immutable original source hashes retained as archived metadata without accessing source checkout"
+        ],
+        "original_sha256": "4538611e7375d7dd6101a7baa41b17a6cf0d826a2fd50d3e25a764a9635526ea",
+        "sha256": "5d4a883be9fa69da485a0a6238e7f5ababa149d63957a78990c06183dbb59660",
+        "source_file": "verify.py"
+      },
+      "verify.py": {
+        "changes": [
+          "Explicit user-supplied upstream directory through environment; immutable Git object assertions unchanged"
+        ],
+        "original_sha256": "4538611e7375d7dd6101a7baa41b17a6cf0d826a2fd50d3e25a764a9635526ea",
+        "sha256": "981f5226445d5f00608c7078f792137c05ea1137ca444dff56c762fdce7b95b0",
+        "source_file": "verify.py"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "2dce6c342c250e29f1c8b06a2cd0d7071d847fa1743111ff4fd1584d7bebf481"
+  },
+  "nonabelian-rational-freeze-explicit-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "614c4f7a04e3d2e96afcd274d4c0dc7fa2a2d3870d38bcdc4fe1577ed783c6c9",
+        "sha256": "614c4f7a04e3d2e96afcd274d4c0dc7fa2a2d3870d38bcdc4fe1577ed783c6c9",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "6d7699c0897d64b75972f03dc5c174bc27227290307a581d833bbad62028d99d",
+        "sha256": "6d7699c0897d64b75972f03dc5c174bc27227290307a581d833bbad62028d99d",
+        "source_file": "result.json"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "a83b7f45cd10f78923b20f5fae8c13ff4f81bc7f0f9a94de79a775c16fc9e6e4"
+  }
+}

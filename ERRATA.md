@@ -76,3 +76,7 @@ The rational-quotient metric development note's phrase "full rank use empty P" h
 
 ## Selected-plane and active/partner scope clarification
 Normalized source selected-plane counting includes full-column-rank V only. The linear kernel-minor estimate does not replace the independent integer cokernel or nonlinear block estimates. Joint graded fast image after quotient is (U+L0)/L0, not U/L0 under an unproved inclusion. Field meshes apply to the fixed short source path-index menu, not arbitrary simultaneous adaptive labels. Prior released claims remain unchanged.
+
+## Unmarked globalization partner degree correction
+
+The source reconstruction under fresh-rank unmarked globalization Section 2 originally called the selected ambient partner lower-degree. Actual source uses degree at most current r, possibly equal r. Joint fast annihilation needs zero marked/partner projection; counterexample (1,1)·(1,-1)=0 does not imply original coordinate zero. The original archived text is retained alongside the separately sealed corrigendum and independent review. Ordinary-major degree d-1 detector in Section 1 is a different invocation; ordinary nonabelian stepdrop remains a premise. Prior frozen materials unchanged.

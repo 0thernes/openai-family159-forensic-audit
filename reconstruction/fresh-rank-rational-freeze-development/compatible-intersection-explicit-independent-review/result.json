@@ -1,0 +1,17 @@
+{
+  "independent_adjugate_controls": 1265,
+  "independent_huge_numerator_cases": 168,
+  "independent_nonimage_checks": 88,
+  "independent_zero_rank_cases": 12,
+  "original_replay": {
+    "exact_checks": 1910,
+    "scope": "graded intersection quantitative linear coefficient controls, conditional analytic",
+    "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "source_sha256": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2"
+  },
+  "primary_manifest": "de07fec43ee06a43dcaebc26b46729c61dd66932613ad374035a94a1e25c7d82",
+  "primary_members": 3,
+  "scope": "conditional analytic graded simultaneous splitting with controlled early sizes and positive-degree cutoff",
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source_sha256": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2"
+}

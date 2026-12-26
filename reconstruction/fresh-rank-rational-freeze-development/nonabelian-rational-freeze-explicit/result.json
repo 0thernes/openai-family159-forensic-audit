@@ -1,0 +1,10 @@
+{
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source_blobs": {
+    "02-symbols.tex": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2",
+    "03-shift.tex": "abd728db0b1a07e808eb53cf8c11c427070c7de53ad5bc248aa6eb47655c6294",
+    "07-lifting.tex": "17ae6215031100dff4831cca4bcf179be5801eb490cf5eb7f24bd3a9f2c0b2a4"
+  },
+  "checks": 3500,
+  "scope": "exact nonabelian class-three controls for uniform conjugation grid and both residue periods; analytic lemma, no Lean"
+}

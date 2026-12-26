@@ -1,0 +1,19 @@
+{
+  "primary": "30c11f97adead3afcf267cdc42b52c08eab8239aaa20c49292bdaaa8b1c81f03",
+  "members": 3,
+  "primary_controls": 24340,
+  "source_blobs_primary": 5,
+  "extra_source_blob": "foundations/06-cube.tex",
+  "extra_source_blob_sha1": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+  "private_replay_byte_identical": true,
+  "independent_controls": {
+    "smith_root_difference": 898,
+    "normalized_kernel_covol_squared": 898,
+    "stride_character_count": 6000,
+    "finite_slice_product": 100,
+    "gain_slack": 500
+  },
+  "independent_total": 8396,
+  "joint_postselection_counterexample": true,
+  "status": "PASS scoped actual unconditioned sampler algebra and conditional fresh-rank base; no Lean or full constrained theorem"
+}

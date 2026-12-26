@@ -1,0 +1,9 @@
+# Corrigendum: ordinary unmarked globalization partner grade
+
+This additive correction preserves original packet SHA256SUMS 7fdb1b69071ccc0fec756e2bc057398910b034c4120d9837871ca525f47cd522 and adopts independent review c017e316f3ba5aa0ed02d86fdbe9b2e13f4918a4bb03f2257862b0e887a0307a.
+
+In §2 of README, replace “source selects one lower-degree partner per pivot” with “source selects one ambient degree-at-most-r partner per pivot,” where r is the current globalization degree. Source 07-lifting.tex:493–506 applies degree-r detection, 530–539 truncates the partner top and applies joint step-drop, and 549–566 uses joint top constraints. Such a partner CAN have grade r. For the joint fast algebra, only the vector with zero projected marked/partner coordinates has its original top coordinate annihilated by every pivot, hence zero in G^0/L. It is not valid to infer the original coordinate alone vanishes without the zero partner projection hypothesis. Example joint character (1,1) annihilates (1,−1), yet original coordinate 1 is nonzero; projection to partner coordinate is injective on that one-dimensional fast graph.
+
+The §1 ordinary-major detector is distinct: after canceling lower-degree local phase, detection is invoked at degree d−1 (source 291–308); the ambient partner has zero grade d, so scalar top annihilation holds exactly (source 381–390). The two uses must not be confused.
+
+The original §2 proof uses the full partner product and joint intersection, so its argument survives without alteration to these steps. All partner maps Q_l(u) remain ordinary in unconstrained sampler. The lower-degree induction happens only AFTER refiltration and exact fiber reconstruction (source 777–788), not by presuming partners lower degree. No new source assumptions removed by this wording correction. Conditional analytic, no Lean or full single-log claim.

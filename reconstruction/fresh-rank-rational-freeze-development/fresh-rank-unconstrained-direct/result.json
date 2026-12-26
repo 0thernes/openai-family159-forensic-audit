@@ -1,0 +1,11 @@
+{
+  "checks": 24340,
+  "source_blobs": {
+    "sections/01-setup.tex": "9d6af736019f72b0504b97381a9037450e53b5b0",
+    "foundations/05-constrained.tex": "fe92f7a4d7314aa72a89c2df67fcb805828333e5",
+    "foundations/06-transfer.tex": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+    "foundations/07-lifting.tex": "481d05ad8a9f7d255c59d6125e1ba4b758295556",
+    "foundations/05-sampling.tex": "349ce4df8f73ef04e8ea500733e77416df897231"
+  },
+  "status": "PASS finite unconditioned sampling/algebra controls, no Lean"
+}
