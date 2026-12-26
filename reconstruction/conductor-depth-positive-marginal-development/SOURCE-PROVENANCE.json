@@ -1,0 +1,75 @@
+{
+  "conductor-depth-positive-marginal": {
+    "included": {
+      "original-result.json": {
+        "change": "LF normalization; original source-checked result",
+        "original_name": "result.json",
+        "original_sha256": "462b0f879f67ed6696249973e38755b4f4ec7d7e6f93cf2c926c02f0cb5dff32",
+        "sha256": "462b0f879f67ed6696249973e38755b4f4ec7d7e6f93cf2c926c02f0cb5dff32"
+      },
+      "paper.pdf": {
+        "change": "recompiled from clarified edition TeX with tectonic",
+        "original_name": "paper.pdf",
+        "original_sha256": "b88bfdd141511352b5e420e13798eb463957bbe263748c7f6e95405b2b5696c9",
+        "sha256": "b5899538878d2769b2820ece4688b1c7927d35ef389bf6cfc538313109c157f1"
+      },
+      "paper.tex": {
+        "change": "LF normalization and exact source support radius terminology; same math; abstract before maketitle, no AMS warning",
+        "original_name": "paper.tex",
+        "original_sha256": "c2a4feae6e70653e5d5a6e64ea4cb49e7283bbded9be07607bc48c4827a8f2dd",
+        "sha256": "14871eb41bc4171fc172b8846fd4201e2efa1c8e1ac223d15d69437e4b4aac41"
+      },
+      "source-pins.json": {
+        "change": "LF normalization; source and predecessor seal IDs metadata only",
+        "original_name": "source-pins.json",
+        "original_sha256": "8fcea7f8246aabd337842931b438b73d815b5ad82e85b893f7b17f9158deb41d",
+        "sha256": "8fcea7f8246aabd337842931b438b73d815b5ad82e85b893f7b17f9158deb41d"
+      },
+      "verify-primary.py": {
+        "change": "portable predecessor IDs metadata; offline/optional exact source read, original arithmetic unchanged",
+        "original_name": "verify.py",
+        "original_sha256": "1ec0f0b0d2defc82643f76ed8de644597ee057977b52b05c31f6654719457e74",
+        "sha256": "16b40f2b7705e24bf68e49085612fceb9e020e66ce9ebdd22e963387ddb919f0"
+      }
+    },
+    "manifest_sha256": "dc95418d36e50a398735e60f16d807d5b9e93b2a4fd0312108a26ddf11008f0d",
+    "original_members": {
+      "README.md": "ed6f00610e3c334cb197fc810ffda0cd996d54e8f6ec4f072eb2e506f9a5bc8b",
+      "paper.log": "4b204051fcb3c3d3eceadea53aed490a43331feaa893e3e78be82d34f1628af7",
+      "paper.pdf": "b88bfdd141511352b5e420e13798eb463957bbe263748c7f6e95405b2b5696c9",
+      "paper.tex": "c2a4feae6e70653e5d5a6e64ea4cb49e7283bbded9be07607bc48c4827a8f2dd",
+      "result.json": "462b0f879f67ed6696249973e38755b4f4ec7d7e6f93cf2c926c02f0cb5dff32",
+      "source-pins.json": "8fcea7f8246aabd337842931b438b73d815b5ad82e85b893f7b17f9158deb41d",
+      "tex-build.log": "adef7de8e0a93dc12ed07ad90e0493257c11ffaf20c87ed820b60b9c9f49d2eb",
+      "verify.py": "1ec0f0b0d2defc82643f76ed8de644597ee057977b52b05c31f6654719457e74"
+    }
+  },
+  "conductor-depth-positive-marginal-independent-review": {
+    "included": {
+      "INDEPENDENT-REVIEW.md": {
+        "change": "LF normalization; source permalink; radius terminology corrected in edition",
+        "original_name": "README.md",
+        "original_sha256": "65f0407e756b183b5a384353213d0a5090b64ec0ec696b1bfd7242d51b4500c5",
+        "sha256": "b743e84e109d748a8a5a5a832059226af2d1e028b839332db1c282bf5549f3df"
+      },
+      "independent-result.json": {
+        "change": "LF normalization; original full source-checked result",
+        "original_name": "RESULT.json",
+        "original_sha256": "d6cb31fee88c01f3293403469ee8fdefea61a3f4a9beb19f554d072a0b798908",
+        "sha256": "d02088fd70b2baafcebd045d6e013976e67a7d87e07a0c858f138f18b6a10a69"
+      },
+      "verify-independent.py": {
+        "change": "remove private original packet path dependence, preserve exact test loops; optional exact Git source read",
+        "original_name": "verify-independent.py",
+        "original_sha256": "5cfc67aa4e3a6eeaec9fd8e6e05105baf198d625fff5ac881dd9425c6a278050",
+        "sha256": "e651411382417b027bc2266f3018034e80095492064f74e9c7afa67b65d15779"
+      }
+    },
+    "manifest_sha256": "3742b7a94b23153de4ec3371a093d6bb4b40fe27cd7aae9dee89cd85011b8d5d",
+    "original_members": {
+      "README.md": "65f0407e756b183b5a384353213d0a5090b64ec0ec696b1bfd7242d51b4500c5",
+      "RESULT.json": "d6cb31fee88c01f3293403469ee8fdefea61a3f4a9beb19f554d072a0b798908",
+      "verify-independent.py": "5cfc67aa4e3a6eeaec9fd8e6e05105baf198d625fff5ac881dd9425c6a278050"
+    }
+  }
+}

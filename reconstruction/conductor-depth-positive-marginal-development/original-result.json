@@ -1,0 +1,12 @@
+{
+  "conductor_budget_controls": 2592,
+  "crt_conditional_comparisons": 24762,
+  "exact_marginal_fibers": 1202,
+  "local_density_points": 10502,
+  "negative_controls": 2,
+  "scenarios": 5,
+  "scope": "source-conditioned local retained modulus refinement, no integrated theorem",
+  "score_comparisons": 12381,
+  "source_checked": true,
+  "strict_depth_compressions": 5
+}

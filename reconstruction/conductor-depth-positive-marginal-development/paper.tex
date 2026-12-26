@@ -1,0 +1,87 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=0.9in}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{Positive conductor-depth compression in the Family159 conditioned transfer}
+\author{Alexander Stephen Donahue}\address{Independent Researcher, Spokane, Washington, USA}\thanks{ORCID: 0009-0006-8168-9648. AI-assisted research and exact arithmetic checking.}\subjclass[2020]{11B25, 11L99, 43A25, 60B15}
+\date{26 December 2026}
+\begin{document}
+\begin{abstract}
+The pinned source retains all tested depths at each charged prime after deleting uncharged large prime factors. An exact conditional expectation onto a smaller conductor preserves positivity and the true lower-modulus output law. Using the source's individual character bound, we derive an additive loss small compared with the already retained score and a logarithmic modulus budget independent of the largest tested depths. The source's late slot recovery then uses this smaller modulus without changing rank. This is a local quantitative refinement conditional on the same actual source comparison; not a completed proof of its stronger headline theorem.
+\end{abstract}\maketitle
+\section{Actual source interface}
+At OpenAI source commit \texttt{3344da59991ed94f9ba7}\allowbreak\texttt{11217b29c1d760badfa6} (pinned source),\\ \texttt{foundations/06-transfer.tex}, use Lemma \texttt{cube:modular-decay}, specifically lines 225--239, the model comparison at line 646, the retained-modulus budget at lines 750--760, and slot recovery at line 794. Retain all source hypotheses: true polynomial integer output law, independent prime residue samplers conditioned on the same actual inactive parameters $z$, prescribed stride charges $e_p$, actual bad-depth charges $b_p$, and source Fourier estimate. No independence across coordinates within a single prime is assumed.
+
+For any retained finite prime set $\mathcal P$, with tested exponent $A_p$, let $d_{p,z}\ge0$ be the probability density on $(\mathbb Z/p^{A_p}\mathbb Z)^m$ relative to uniform measure. Its integral is one. For characters of exact order $p^a$, $a\ge1$, the source local estimate is
+\[
+ |\widehat d_{p,z}(\chi)|\le p^{P_1(b_p+e_p)}p^{-Pa},\qquad P\ge m+2.
+\tag{1}
+\]
+It is uniform in the actual inactive parameters $z$ and prescribed residues. Here $m$ is the output dimension, not the sampling dimension; parameters $P,P_1$ are the source's. Let $D_0,D$ be upper charge products, so $\prod_{p\in\mathcal P}p^{b_p+e_p}\le D_0D$. Write $k=|\mathcal P|$. The retained set consists only of bad primes, stride divisors and fixed small primes after the source proportional pruning. If $k=0$, the product density is one and no further compression is needed.
+
+After the source model comparison and proportional pruning, use its actual positive weight
+\[
+ \widetilde K(u)=\kappa G(u)\mathbb E_z\left[ W(u,z)\prod_{p\in\mathcal P}d_{p,z}(b(u))\right],
+\tag{2}
+\]
+where $W$ is the exact inactive counting factor, including its constraints, $G$ and $W$ nonnegative. All source chart cutoffs remain. Set $K_0=\kappa G\mathbb E_z W$ (without any modular factor). The source's normalized chart and inactive factor cap provide a pre-bounded number $B\ge\max(1,\mathbb E_U K_0)$, irrespective of tested depths. Use only the stated positive score hypothesis
+\[
+ \mathbb E_U (f-\lambda')T_*\widetilde K\ge S_0>0,
+ \qquad |(f-\lambda')T_*|\le1,
+\tag{3}
+\]
+where $\lambda'=(1-\varepsilon)\lambda$ is the source's discounted target. For example source $S=\rho/2$ before pruning gives $S_0=S/(1+\delta)$, with $\delta$ its fixed proportional allowance. We do not request a smaller proportional allowance or reselect the sampler; choose any pre-forecast lower bound $0<s_0\le\min(S_0,1)$.
+
+\section{Nonnegative exact marginal}
+For $0\le r\le A_p$, let $\pi_r$ be reduction modulo $p^r$ (the trivial group for $r=0$). Define $d^{[r]}_{p,z}(b)$ as the average of $d_{p,z}$ over fibers of $\pi_r$, viewed as a function on the larger group. This is the genuine density of the pushforward to the smaller group relative to its uniform measure; in particular nonnegative with integral one. Fourier character orthogonality shows that the operation keeps exactly characters of order dividing $p^r$. Thus it depends on the lower conductor only; there is no signed Fourier approximation. This remains true for the actual integer polynomial law conditional on $z$, since reduction commutes with integer polynomial evaluation, and uniform allowed parameter residues push forward to uniform allowed residues with stride truncated to the lower depth. It is not obtained by resampling a different $z$.
+
+Put $d=P-m\ge2$ and $E=\lceil P_1\rceil$. The number of characters of order $p^a$ is at most $p^{am}$. From (1),
+\begin{align*}
+ \|d_{p,z}\|_\infty,\ \|d^{[r]}_{p,z}\|_\infty&\le 2p^{E(b_p+e_p)},\\
+ \|d_{p,z}-d^{[r]}_{p,z}\|_\infty&\le 2p^{P_1(b_p+e_p)-d(r+1)}\quad (r<A_p).
+\end{align*}
+The second bound is zero for $r=A_p$. Both follow from geometric series, since $p^{-d}\le1/4$; the first also uses $b_p+e_p\ge0$. The second inequality stays valid with $P_1$ replaced by $E$. Set
+\[
+ C_* = 2^k(D_0D)^E,\quad
+ a_* =\lceil E/d\rceil,\quad
+ Z=4k C_* B/s_0.
+\]
+For each retained prime choose the integer $j_p=\min\{j\ge0:p^j\ge Z\}$ and
+\[
+ r_p=\min\{A_p,\ a_*(b_p+e_p)+j_p\}.
+\tag{4}
+\]
+When $r_p<A_p$, its local error is at most $2p^{-d(j_p+1)}\le 2/Z$ because $d\ge2$, $Z\ge1$. The product of all local caps is at most $C_*$. Telescoping the product one factor at a time, bounding the other factors by their caps (each cap at least one), gives uniformly in $u,z$
+\[
+ \left|\prod_p d_{p,z}-\prod_p d^{[r_p]}_{p,z}\right|
+ \le kC_*\frac{2}{Z}=\frac{s_0}{2B}.
+\tag{5}
+\]
+No bound on $A_p$ or on their product has entered this estimate.
+
+\begin{theorem}
+Replace each retained density in (2) by its exact lower-conductor marginal as in (4), forming $K^\sharp\ge0$. Then
+\[
+ \mathbb E_U(f-\lambda')T_*K^\sharp\ge S_0-s_0/2\ge S_0/2.
+\tag{6}
+\]
+Its discrete modular dependence uses only $M^\sharp=\prod_{p\in\mathcal P}p^{r_p}$, with
+\[
+ \log M^\sharp\le a_*\log(D_0D)+k\log Z+\sum_{p\in\mathcal P}\log p.
+\tag{7}
+\]
+\end{theorem}
+\begin{proof}
+Equation (5) under the same actual averaging in (2) gives $|K^\sharp-\widetilde K|\le K_0s_0/(2B)$. Therefore the absolute score difference is at most $s_0/2$, proving (6). CRT identifies the product of the genuine local marginals with the genuine joint lower-modulus conditional output law. Sum (4), using $j_p\log p\le\log Z+\log p$ and the charge product bound, to get (7).
+\end{proof}
+
+In source use $\sum_{p\in\mathcal P}\log p\le\log(D_0D)+P_\varepsilon\log\max(2,P_\varepsilon)$ and $k\le\log(D_0D)/\log2+P_\varepsilon$. Thus (7) is polynomial in the pre logarithmic charge and cap/score budgets, with fixed-degree exponents already prescribed in the source, and has \emph{no direct dependence on $\log Q$ or largest tested depths}. This replaces the source's coarse retained budget $C(\log D_0+\log D+P_\varepsilon)\log Q$ by an alternate score-sensitive bound; either may be smaller on a particular instance. It is not a strict asymptotic improvement of every parameter choice. A uniform forecast may use upper bounds for $k,D_0,D,B,E$ and the lower score $s_0$; actual $b_p$ are used only in final selected-path contraction. All choices occur after the existing positive score and no new equidistribution/cube accuracy is requested. There is no circular dependence on the output-slot partition count.
+
+\section{Source slot interface and limits}
+As in \texttt{cube:slot-recovery}, partition normalized spatial coordinates and physical residues modulo $M^\sharp$, freeze the smooth argument of $G$, and allocate at most another quarter of the old $S_0$ to that approximation. By (6) a slice can retain positive score at least $S_0/4$; the precise partition, inactive projection and positivity hypotheses of the source remain unchanged. With integral lattice basis $B_h$ of $W_h\cap\mathbb Z^{d_h}$, use the source local lifted support radius $1/\lceil16M^\sharp\max(1,\|B_h\|_{\infty\to\infty})\rceil$. On each contributing cell the integer offset of $\beta_h$ is unique by the original diameter argument; the residues modulo $M^\sharp$ and exact inactive projections fixed there, with the same rank $d_*+\sum_h\dim W_h$. No new slot, numerator restriction, or hidden extra modulus is required. Only the permitted late basis heights remain.
+
+The order-by-order Fourier truncation used to estimate the model need not be a positive density and is not the present operation. For instance the uniform reference density of a point mass on $\mathbb Z/6\mathbb Z$ is nonnegative, but retaining character orders at most three gives at residue one the value $1-1-1=-1$. Conditional expectation instead always remains a density. Also relative multiplicative approximation to a density with zeros may fail even for a true marginal (on $\mathbb Z/4$, point mass at zero versus its mod-two marginal at residue two). The additive score tolerance in (5)-(6), rather than another proportional error assertion, resolves that issue. We use no improvement of the original good-prime proportional pruning or its target discount.
+
+This closes only a local source-specific modulus compression/slot input after the actual model comparison has already supplied (3). It does not prove that comparison uniformly for the actual coupled sampler, eliminate any source inverse theorem, eliminate the need for $Q$ in the forecasting of that comparison, or discharge C1--C8 jointly. No complete stronger manuscript theorem or Lean proof claimed.
+\end{document}

@@ -1,0 +1,24 @@
+{
+  "original_replay": {
+    "conductor_budget_controls": 2592,
+    "crt_conditional_comparisons": 24762,
+    "exact_marginal_fibers": 1202,
+    "local_density_points": 10502,
+    "negative_controls": 2,
+    "scenarios": 5,
+    "scope": "source-conditioned local retained modulus refinement, no integrated theorem",
+    "score_comparisons": 12381,
+    "source_checked": true,
+    "strict_depth_compressions": 5
+  },
+  "own_conditioned_crt_checks": 864,
+  "own_conductor_controls": 3240,
+  "own_dimension2_spectral_checks": 96,
+  "own_marginal_density_checks": 333984,
+  "own_noncapped_conductor_controls": 1278,
+  "own_polynomial_pushforward_marginals": 624,
+  "scope": "Independent exact source/replay and proof audit; not integrated theorem.",
+  "source_blob": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+  "source_manifest": "dc95418d36e50a398735e60f16d807d5b9e93b2a4fd0312108a26ddf11008f0d",
+  "source_sha256": "80204e0d8b6fa5354b820ab51a6724936c02e2a2fff40891256122f3588c41a5"
+}
