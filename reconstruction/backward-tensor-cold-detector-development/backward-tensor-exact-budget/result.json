@@ -1,0 +1,9 @@
+{
+  "checks": 12000,
+  "source_blobs": {
+    "sections/03-major.tex": "f5fb1f0fc428675386472cd4372e07c0e2acc50a",
+    "foundations/02-symbols.tex": "b0ea107a7cd6a88f173fde51296a0da61323f626",
+    "sections/02-paths.tex": "3d9b2e88db125082789f8a8f89bab1ef0858b0f1"
+  },
+  "status": "PASS finite tensor and exact budget controls, no Lean"
+}

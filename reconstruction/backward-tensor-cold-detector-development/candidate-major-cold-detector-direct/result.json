@@ -1,0 +1,9 @@
+{
+  "checks": 11229,
+  "source_blobs": {
+    "foundations/07-lifting.tex": "481d05ad8a9f7d255c59d6125e1ba4b758295556",
+    "foundations/06-cube.tex": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+    "sections/03-major.tex": "f5fb1f0fc428675386472cd4372e07c0e2acc50a"
+  },
+  "status": "PASS finite phase and cube controls, no Lean"
+}

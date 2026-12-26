@@ -1,0 +1,114 @@
+{
+  "backward-tensor-exact-budget": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "47e78fdff922c3e723e02dcf0c53fc7e7b0a494bc49c70bb429df19f2ed9e5fd",
+        "sha256": "241a474ea2ab16c67530fd8732ba1b55a0723afe0fdc00eb641338e4185f44bf",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "b575652efa5f0b66f58eceb2b7ce3efea8a87c96bed2811b403932298b70e27b",
+        "sha256": "8004ece3710718ac1cb19159a7a1c4110c2c17aa5c681d056ef1b0050783324b",
+        "source_file": "result.json"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "portable finite controls only; exact object IDs retained as metadata, no source access"
+        ],
+        "original_sha256": "1d2c94f588e7e4d76a1250ac6b348fdfd30797596dc5b555db437f84c1259e67",
+        "sha256": "79b0289964b9d3d09eec35c0d4e6fab3f940eec2fb017d090c8c29c9b05fe075",
+        "source_file": "verify.py"
+      },
+      "verify.py": {
+        "changes": [
+          "authorized explicit upstream path environment; source Git IDs unchanged"
+        ],
+        "original_sha256": "1d2c94f588e7e4d76a1250ac6b348fdfd30797596dc5b555db437f84c1259e67",
+        "sha256": "a568cf3b1b51bb370f604fad3d938f1cff8cc7c3e860718f347f549ef51d7adb",
+        "source_file": "verify.py"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "093589085c0a8ad822bfc50a6415efce155bdf2ef650b10787cd64ea6d4954ae"
+  },
+  "backward-tensor-exact-budget-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "42355fe4f15ff831f0ae556c8badf0ebd7e79eee6be9a46bec93288f61e85405",
+        "sha256": "42355fe4f15ff831f0ae556c8badf0ebd7e79eee6be9a46bec93288f61e85405",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "6a52cccb5f5d8407868123809595c3c70b2056a089976cca7ad1de325a2f6423",
+        "sha256": "6a52cccb5f5d8407868123809595c3c70b2056a089976cca7ad1de325a2f6423",
+        "source_file": "result.json"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "48aa70ff3c9be937050ba26c45e9ede462e3b3d0b7fa28a513d50933bf257358"
+  },
+  "candidate-major-cold-detector-direct": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "9b7c97fedddfb3d982d9a24647c5c0eeafe8b0999936353ae9e196f01060183f",
+        "sha256": "0756dd69684e073dfede165e52c35bb66d63f2be758fc865b927dc41aebc253a",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF whitespace normalization"
+        ],
+        "original_sha256": "e9fa73caf2d72bcfb5e02c66f4d43d90a9fe8e16cce6c7635917f94749875ee4",
+        "sha256": "e6cc019811f56b2ede4a1fa4b866aedc5d298a7794538e93ecd96186f357a2d5",
+        "source_file": "result.json"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "portable finite controls only; exact object IDs retained as metadata, no source access"
+        ],
+        "original_sha256": "19ca014df8d1a483e385ca4ec52d18ad5f47a4401e3db8a2b2585bb690f34d5a",
+        "sha256": "e3efa617545448daeed93f7443f0223057cac87f68d8475d987e8d72a9ddc438",
+        "source_file": "verify.py"
+      },
+      "verify.py": {
+        "changes": [
+          "authorized explicit upstream path environment; source Git IDs unchanged"
+        ],
+        "original_sha256": "19ca014df8d1a483e385ca4ec52d18ad5f47a4401e3db8a2b2585bb690f34d5a",
+        "sha256": "4c1fbb09b3d1a20077a195d7b1db78e3f89b2385628a3be6eac60b671cc7026e",
+        "source_file": "verify.py"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "dee4702898c01ee167b60dd465517241fa7d7bdb8f82c41ec4aa2e78bb9945e8"
+  },
+  "candidate-major-cold-detector-direct-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "64f31a9036a56fb1c6918d2f61ca7db2d87b493cff98ec327e6ed1fef2d55e7e",
+        "sha256": "64f31a9036a56fb1c6918d2f61ca7db2d87b493cff98ec327e6ed1fef2d55e7e",
+        "source_file": "README.md"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "31806039e240081d0d3537a62c7078e2a1ca8a2436f61e24b5557ad098e70376",
+        "sha256": "31806039e240081d0d3537a62c7078e2a1ca8a2436f61e24b5557ad098e70376",
+        "source_file": "result.json"
+      }
+    },
+    "private_verified_member_count": 3,
+    "source_manifest_sha256": "b67781d29f0b7b227e62d3637db243b0378b7e41f3ad6ea8e63cca977b297482"
+  }
+}

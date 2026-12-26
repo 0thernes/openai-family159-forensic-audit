@@ -1,0 +1,8 @@
+{
+  "primary": "dee4702898c01ee167b60dd465517241fa7d7bdb8f82c41ec4aa2e78bb9945e8",
+  "members": 3,
+  "source_blobs": 3,
+  "exact_controls": 11229,
+  "replay_equal": true,
+  "status": "PASS conditional cold detector"
+}
