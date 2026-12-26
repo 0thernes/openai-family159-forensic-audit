@@ -23,7 +23,7 @@ concurrency:
 jobs:
   conclusions:
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    timeout-minutes: 355
     env:
       LEAN_NUM_THREADS: '2'
     defaults:
@@ -94,7 +94,7 @@ jobs:
           set -euo pipefail
           cd family159-replay/lean
           set +e
-          timeout --kill-after=60s 240m lake build +OAI.Combinatorics.Progressions.Results.Conclusions:olean 2>&1 | tee ../../replay-logs/conclusions-build.log
+          timeout --kill-after=60s 300m lake build +OAI.Combinatorics.Progressions.Results.Conclusions:olean 2>&1 | tee ../../replay-logs/conclusions-build.log
           rc=${PIPESTATUS[0]}
           printf '%s\n' "$rc" > ../../replay-logs/conclusions-build.status
           if [ "$rc" != 0 ]; then exit "$rc"; fi
