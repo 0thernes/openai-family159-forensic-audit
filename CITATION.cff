@@ -1,20 +1,43 @@
 cff-version: 1.2.0
-message: "If you cite this forensic audit package, please use the metadata below."
-title: "Forensic Line-Level Audit of OpenAI Family 159 (openai-math-verify) and Companion Hygiene Verification"
-type: dataset
+message: "If you cite this independent forensic audit, cite its version-specific release. The upstream theorem and manuscript are authored by OpenAI."
+title: "OpenAI Result Family 159 (Erdős Problem #3): Source-Complete Reproducibility and Statement-Fidelity Audit"
+type: software
 authors:
   - family-names: Donahue
     given-names: Alexander Stephen
     orcid: "https://orcid.org/0009-0006-8168-9648"
     affiliation: "Independent Researcher, Spokane, Washington, USA"
     email: "0_0@0thernes.art"
-date-released: "2026-12-14"
-version: "1.0.0"
+version: "0.4.0"
 license: Apache-2.0
 repository-code: "https://github.com/0thernes/openai-family159-forensic-audit"
+abstract: "Independent forensic statement-fidelity and source reproducibility audit. Exact upstream lexical closure and manuscript source identity are verified; independent end-to-end kernel replay and equivalence to the stronger manuscript rate are not established. No independent new solution of Erdős #3 or #142 is claimed."
 keywords:
-  - Erdos Problem 142
-  - Erdos Problem 3
-  - Szemeredi theorem
+  - Erdős Problem 3
+  - Erdős Problem 142 cross-reference
+  - arithmetic progressions
+  - Szemerédi theorem
   - Lean 4
   - statement fidelity audit
+  - source reproducibility
+  - MSC2020 11B25
+  - MSC2020 11B30
+  - MSC2020 03B35
+references:
+  - type: software
+    title: "OpenAI Family 159: Source-Complete Reproducibility Projection and Forensic Audit for Erdős Problem #3"
+    version: "0.3.0"
+    authors:
+      - family-names: Donahue
+        given-names: Alexander Stephen
+    doi: "10.5281/zenodo.25644987"
+    url: "https://doi.org/10.5281/zenodo.25644987"
+    identifiers:
+      - type: url
+        value: "https://archive.softwareheritage.org/swh:1:dir:ac232679727c6d891ebea8fa366d994198a44efd/"
+        description: "Resolved v0.3.0 archived source directory, exact pinned Git tree"
+  - type: software
+    title: "OpenAI Math Release"
+    authors:
+      - name: OpenAI
+    url: "https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6"

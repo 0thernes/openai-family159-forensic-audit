@@ -3,3 +3,4 @@
 *.png -text
 *.gz -text
 *.zip binary
+ARCHIVE-RECEIPT-v0.3.json -text whitespace=cr-at-eol

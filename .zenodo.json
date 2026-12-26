@@ -1,7 +1,7 @@
 {
-  "title": "Reproducible Line-Level Forensic Statement-Fidelity Audit of OpenAI Result Family 159 (4,774 Lean Files)",
+  "title": "OpenAI Result Family 159 (Erdős Problem #3): Source-Complete Reproducibility and Statement-Fidelity Audit",
   "upload_type": "software",
-  "description": "Machine-checked research artifact for Erdos Problem #142 sub-frontier: Reproducible Line-Level Forensic Statement-Fidelity Audit of OpenAI Result Family 159 (4,774 Lean Files). Erdos Problem #142 itself remains open. See README.md, CLAIMS.md, LIMITATIONS.md, and CHECKSUMS.sha256 for complete verification boundaries.",
+  "description": "Independent source-level reproducibility and statement-fidelity audit by Alexander Stephen Donahue of OpenAI's Result Family 159, directly concerning Erdős Problem #3. Includes the historical 4,774-file scan and the exact 4,775-module upstream Lean lexical closure (Main, Conclusions and comparator challenge), all 30 manuscript objects, source identity receipts, original Apache-2.0 attribution, and portable replay tools. Source verification is complete for the included closure; an independent end-to-end upstream kernel replay and equivalence of the named Lean double-logarithmic density bound to the stronger manuscript rate are not established by this package. No independent new solution of Erdős #3 or #142 is claimed. See README.md, CLAIMS.md, ERRATA.md, LIMITATIONS.md and CHECKSUMS.sha256.",
   "creators": [
     {
       "name": "Donahue, Alexander Stephen",
@@ -11,17 +11,39 @@
   ],
   "license": "Apache-2.0",
   "access_right": "open",
-  "version": "1.0.0",
+  "version": "0.4.0",
   "keywords": [
-    "Erdos Problem 142",
+    "Erdős Problem 3",
+    "Erdős Problem 142 cross-reference",
+    "arithmetic progressions",
+    "Szemerédi theorem",
+    "Lean 4",
     "formal verification audit",
     "statement fidelity",
-    "Lean 4"
+    "source reproducibility",
+    "MSC2020 11B25",
+    "MSC2020 11B30",
+    "MSC2020 03B35"
   ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/0thernes/openai-family159-forensic-audit",
       "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25644987",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://archive.softwareheritage.org/swh:1:dir:ac232679727c6d891ebea8fa366d994198a44efd/",
+      "relation": "references",
       "scheme": "url"
     }
   ]

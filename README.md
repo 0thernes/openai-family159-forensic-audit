@@ -12,6 +12,8 @@ The [v2 recurrence companion](reconstruction/2026-12-26-v2/README.md) adds a sco
 
 The [v3 source-complete upstream projection](reconstruction/2026-12-26-v3-source-complete/README.md) supplies all 4,775 exact public Lean closure modules and all 30 manuscript objects in a reproducible 16.4 MB ZIP, with original OpenAI attribution and Apache-2.0 licenses. It includes a portable manual-dispatch Conclusions replay workflow, not an assertion of a completed replay or a stronger theorem.
 
+The [v0.4.0 metadata and evidence-status errata](ERRATA.md) distinguish the archived Zenodo v0.3.0 DOI, its now-corrected historical metadata, and the next-release citation, and record the current source-complete versus incomplete kernel-replay evidence. MSC2020: 11B25, 11B30, 03B35.
+
 ## What Family 159 selects
 
 For fixed $k\ge3$, write $r_k(N)$ for the largest size of a subset of $\{1,\dots,N\}$ containing no $k$-term arithmetic progression of positive common difference. The receipt distinguishes three statements.

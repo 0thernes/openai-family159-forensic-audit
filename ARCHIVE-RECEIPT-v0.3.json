@@ -1,0 +1,17 @@
+{
+  "doi": "10.5281/zenodo.25644987",
+  "version": "0.3.0",
+  "github_commit": "85511f570f1c2ef7bf73915be6e260048ec65f59",
+  "git_tree": "ac232679727c6d891ebea8fa366d994198a44efd",
+  "archive_sha256": "426f74386857fe9f39004d0baadae25990781b04e1e5b6022497998bedd72223",
+  "archive_md5": "1b960a0c06db9cf5e4be95346707e60c",
+  "archive_files": 71,
+  "git_blob_matches": 71,
+  "archive_prefix": "0thernes-openai-family159-forensic-audit-85511f5/",
+  "zenodo_linked_swhid": "swh:1:dir:55dc3e8f0c8f7b3062a7ac7bb4a028f83864ffc8",
+  "swhid_scope": "Zenodo-linked archived extracted directory; not asserted identical to Git tree",
+  "exact_archived_directory_swhid": "swh:1:dir:ac232679727c6d891ebea8fa366d994198a44efd",
+  "exact_swhid_scope": "Software Heritage publicly resolved archived nested directory and displayed its exact SWHID, identical to pinned Git tree",
+  "swh_archive_snapshot": "swh:1:snp:79b9bab368b4726e0a1e265263649c2e3246cf1b",
+  "verified_utc": "2026-12-26T02:07:13.9872426Z"
+}

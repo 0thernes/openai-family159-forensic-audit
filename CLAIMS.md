@@ -11,3 +11,15 @@ All line references refer to the nine excerpts in [audit_results.json](audit_res
 | C6.5 | The receipt lists 18 distinct paths for `10.46298/cm.12763` and no matches for its legacy patterns. | The file contents and DOI registry were outside the offline check. |
 
 The package makes no independent claim to solve Erdős #3 or #142.
+
+## Source-complete companion and evidence-status correction
+
+| ID | Evidence | Boundary |
+|---|---|---|
+| C7.1 | The v3 ZIP contains the 4,775-module exact lexical import closure of Main, Conclusions and the separate comparator challenge, plus all 30 manuscript files. Its 4,810 upstream Git blobs, internal manifest and deterministic archive bytes were verified. | Source identity and lexical closure are not a kernel certificate. The comparator placeholder remains deliberately unchanged. |
+| C7.2 | The named upstream Lean density statement has a double-logarithmic rate; the paper states a stronger quasipolynomial rate. | Source fidelity does not prove their equivalence. The independent local build was incomplete due to a filesystem write failure in a Mathlib dependency; shortened-path retry launched and incomplete; hosted Conclusions run 51879793597 was in progress at the errata checkpoint. |
+| C7.3 | The historical DOI 10.5281/zenodo.25644987 is linked to reconstruction-v0.3.0, initially with inherited version 1.0.0 and 4,774-file title; corrected live Zenodo metadata to 0.3.0 and source-complete title without changing the archived file. | See ERRATA.md. All 71 v0.3.0 archived Git blobs match the pinned public commit; the resolved Software Heritage nested directory is exactly its Git tree. The corrected next-release metadata is 0.4.0; no new DOI or SWHID is asserted. |
+| C7.4 | Primary target is Erdős #3; #142 is a research cross-reference. | Neither this source archive nor the audit independently solves #3 or #142. |
+
+See [ERRATA.md](ERRATA.md) for the dated source, build-status and attribution
+crosswalk. Original research and formalization are by OpenAI.
