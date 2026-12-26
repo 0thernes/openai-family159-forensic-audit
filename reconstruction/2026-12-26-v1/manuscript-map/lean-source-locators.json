@@ -1,0 +1,656 @@
+[
+  {
+    "path": "lean/ComparatorChallenges/ErdosReciprocal.lean",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      {
+        "name": "HasAP",
+        "line": 7
+      },
+      {
+        "name": "reciprocalTerm",
+        "line": 16
+      },
+      {
+        "name": "ReciprocalProgressionTheorem",
+        "line": 24
+      },
+      {
+        "name": "manuscriptReciprocalProgressionTheorem",
+        "line": 31
+      }
+    ],
+    "lexical_sorry_occurrences": 1
+  },
+  {
+    "path": "lean/OAI/Combinatorics/Progressions/Main.lean",
+    "imports": [
+      "OAI.Combinatorics.Progressions.Dynamics.ActualPathBufferedLocalMajorPacket",
+      "OAI.Combinatorics.Progressions.Dynamics.CanonicalScalarDimensionBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.CanonicalScalarLogBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.GradedTranslationPotential",
+      "OAI.Combinatorics.Progressions.Dynamics.PreparedFiniteForwardActualPacketBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.PreparedFiniteScheduleLatePowerBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.PreparedFiniteScheduleLocalMasterBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.PreparedFiniteScheduleUniformLocalResourceBudgetWithCutoff",
+      "OAI.Combinatorics.Progressions.Dynamics.PreparedModularGeneralDetectorBudgetedConsumer",
+      "OAI.Combinatorics.Progressions.Dynamics.ProductivePathwiseFrozenLocalMajorFamily",
+      "OAI.Combinatorics.Progressions.Dynamics.UnconditionedBaseRetentionPowerBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.UnconditionedFixedObservableBudget",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedExternalCandidateRefinedQuotientAssembly",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedShortRationalMarginal",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedSlicedModularSeparateTailContinuousSource",
+      "OAI.Combinatorics.Progressions.Estimates.CenteredFiniteReferenceComparison",
+      "OAI.Combinatorics.Progressions.Estimates.ComplexModelComparisonL1",
+      "OAI.Combinatorics.Progressions.Estimates.ConstructedNoPivotTopDescent",
+      "OAI.Combinatorics.Progressions.Estimates.ControlledNativeMarkedFreezing",
+      "OAI.Combinatorics.Progressions.Estimates.CorrelatedModerateSiteComparison",
+      "OAI.Combinatorics.Progressions.Estimates.EmptyVariableCommonFactors",
+      "OAI.Combinatorics.Progressions.Estimates.EstimatesProductiveAllocatedFreezing",
+      "OAI.Combinatorics.Progressions.Estimates.FiniteCorrectionHistory",
+      "OAI.Combinatorics.Progressions.Estimates.LowestWeightSourceReadyPreparation",
+      "OAI.Combinatorics.Progressions.Estimates.NativeTrimmedTwistedSliceStepDrop",
+      "OAI.Combinatorics.Progressions.Estimates.NormalizedTwistTrimmedOuterCells",
+      "OAI.Combinatorics.Progressions.Estimates.PreparationReindex",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedDetectedCanonicalNativeSourceGeometry",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedDetectionFixedNativePartners",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedFiniteForwardDescendingAnchoredPaddedSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedFiniteForwardDescendingPaddedSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedFiniteForwardLocalProductiveSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedFiniteNestedInitializedRelativeSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedFiniteScheduleActualModelFamily",
+      "OAI.Combinatorics.Progressions.Estimates.ProductRestrictionsCommonRefiltration",
+      "OAI.Combinatorics.Progressions.Estimates.ProductiveLocalMajorFamily",
+      "OAI.Combinatorics.Progressions.Estimates.RelativeSliceTargetCap",
+      "OAI.Combinatorics.Progressions.Estimates.TranslationLogSlowNormalization",
+      "OAI.Combinatorics.Progressions.Estimates.UnconditionedAbsolutePatchFamily",
+      "OAI.Combinatorics.Progressions.Estimates.WeightedTranslationCentralCircleAction",
+      "OAI.Combinatorics.Progressions.Fourier.ForecastInactiveSpectrum",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedCenteredJointExcessTransport",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedExternalCandidateSpatialNativeAdaptedTerminal",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedZeroLayerDetectionTransport",
+      "OAI.Combinatorics.Progressions.Geometry.CertifiedFullChartBudgetedTreeBudget",
+      "OAI.Combinatorics.Progressions.Geometry.DetectedTranslationCoordinateZero",
+      "OAI.Combinatorics.Progressions.Geometry.FixedSpatialNativeRawSupport",
+      "OAI.Combinatorics.Progressions.Geometry.FullTaggedSlowChartCenterDependence",
+      "OAI.Combinatorics.Progressions.Geometry.NativeSampleSliceChartVerticalPartners",
+      "OAI.Combinatorics.Progressions.Geometry.NormalizedTwistUniformSpatialHaar",
+      "OAI.Combinatorics.Progressions.Geometry.SharedWidthPreparedFullChartNativeDetection",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedCandidateEarlyAffinePhysicalTerminal",
+      "OAI.Combinatorics.Progressions.Lattices.EarlyAllocatedAffineCoveredSourceWithCutoff",
+      "OAI.Combinatorics.Progressions.Lattices.IntegerBoxUniformMeanInstance",
+      "OAI.Combinatorics.Progressions.Lattices.MaskedIntegerProductLaw",
+      "OAI.Combinatorics.Progressions.Lattices.PreparedAffineDensityEighthRemainder",
+      "OAI.Combinatorics.Progressions.Lattices.RefilteredMarkedLatticeMap",
+      "OAI.Combinatorics.Progressions.Lattices.TranslationIntegerReduction",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedModularRankUniformRow",
+      "OAI.Combinatorics.Progressions.Linear.FixedObservableFamilyKernelProjectionIdentity",
+      "OAI.Combinatorics.Progressions.Linear.KernelNormalizationCompositionBudget",
+      "OAI.Combinatorics.Progressions.Linear.KernelProjectionExternalNet",
+      "OAI.Combinatorics.Progressions.Linear.LinearRelativeActualRankBudget",
+      "OAI.Combinatorics.Progressions.Linear.LowestWeightEarlyRankNormalizedPreparation",
+      "OAI.Combinatorics.Progressions.Nilpotent.AllocatedOriginalDegreeQuotientBinNiltest",
+      "OAI.Combinatorics.Progressions.Nilpotent.DiagramExternalNetMaskedNiltests",
+      "OAI.Combinatorics.Progressions.Nilpotent.FormalMarkedNiltestRestoration",
+      "OAI.Combinatorics.Progressions.Nilpotent.PreparedFiniteScheduleAllNilmanifoldModel",
+      "OAI.Combinatorics.Progressions.Nilpotent.UnconditionedArbitraryNiltestBase",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedAxisPartitionWithTailDegree",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedExternalCandidateDegreeOne",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedExternalCandidateDictionaryDegreeOne",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedExternalCandidateGeneratedFreezingDegreeOne",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedExternalCandidateThresholdDegreeOne",
+      "OAI.Combinatorics.Progressions.Polynomial.PolynomialPatchNoPivotGlobalization",
+      "OAI.Combinatorics.Progressions.Polynomial.PreparedFiniteForwardAllDegreePaddedSource",
+      "OAI.Combinatorics.Progressions.Polynomial.PreparedFiniteScheduleLocalScalarConstructionWithDegree",
+      "OAI.Combinatorics.Progressions.Polynomial.TranslationMajorCorrelationStepDropPolynomial",
+      "OAI.Combinatorics.Progressions.Probability.CandidateDetectionMassBudget",
+      "OAI.Combinatorics.Progressions.Probability.ComparableUnconditionedScalarFamilyDensity",
+      "OAI.Combinatorics.Progressions.Probability.RecoveredChartMassEarlyPower",
+      "OAI.Combinatorics.Progressions.Probability.WeightedPotentialMass",
+      "OAI.Combinatorics.Progressions.Results.FullLibrary",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedAllGridScale",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedExternalCandidateDenseForecastData",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedPhysicalDensityNativeForecastSource",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedRecoveredNativeJointGridComparison",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedSlicedModularForecastContinuousSource",
+      "OAI.Combinatorics.Progressions.Sampling.ExternalCandidateStepZeroScores",
+      "OAI.Combinatorics.Progressions.Sampling.FixedSpatialSliceNativeJointGridDetComparison",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastInactiveShortAxis",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastInactiveSlicedNativeSource",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastPhysicalTargetSpatialSplit",
+      "OAI.Combinatorics.Progressions.Sampling.PreparedActualSlicedForecastModelExtension",
+      "OAI.Combinatorics.Progressions.Sampling.PreparedShortForecastCertificateSpecialization",
+      "OAI.Combinatorics.Progressions.Sampling.RelativePatchScoreObstruction",
+      "OAI.Combinatorics.Progressions.Sampling.SamplingLowTaggedSamplingRank",
+      "OAI.Combinatorics.Progressions.Sampling.SharedWidthPreparedProductiveShortGoodForecastSource"
+    ],
+    "declarations": [],
+    "lexical_sorry_occurrences": 0
+  },
+  {
+    "path": "lean/OAI/Combinatorics/Progressions/Model.lean",
+    "imports": [
+      "Mathlib"
+    ],
+    "declarations": [
+      {
+        "name": "HasAP",
+        "line": 7
+      },
+      {
+        "name": "APFree",
+        "line": 10
+      },
+      {
+        "name": "extremalNumber",
+        "line": 12
+      },
+      {
+        "name": "reciprocalTerm",
+        "line": 23
+      },
+      {
+        "name": "QuantitativeDensityBound",
+        "line": 31
+      },
+      {
+        "name": "QuantitativeDensityTheorem",
+        "line": 37
+      },
+      {
+        "name": "ReciprocalProgressionTheorem",
+        "line": 40
+      }
+    ],
+    "lexical_sorry_occurrences": 0
+  },
+  {
+    "path": "lean/OAI/Combinatorics/Progressions/Results/FullLibrary.lean",
+    "imports": [
+      "OAI.Combinatorics.Progressions.Dynamics.AllocatedCandidateNestedTerminalBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.AllocatedFixedPathRecoveredAmbientComparison",
+      "OAI.Combinatorics.Progressions.Dynamics.AllocatedRecenteredActualBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.CoefficientAmbientModelBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.CoefficientAmbientRootBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.FunctionalExtensionBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.InactiveShortHeightBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.ModularWitnessWidthBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.PreparedFiniteForwardActualPrimitivePacketBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.PreparedLateGeometryPowerBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.SampledWeightDerivativeBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.SharedFreeFrozenBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.SmoothCutoffBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.TranslationMajorCorrelationPotential",
+      "OAI.Combinatorics.Progressions.Dynamics.UniformWeightPatchReset",
+      "OAI.Combinatorics.Progressions.Estimates.ActiveProfileProduct",
+      "OAI.Combinatorics.Progressions.Estimates.ActiveScaledIdealRegularity",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedActiveSiteAverage",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedActualProfileAccuracy",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedBooleanMinor",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedCandidateForwardControlledTerminal",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedCanonicalSliceHaar",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedCenteredJointComparison",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedChosenIdealComparison",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedCompatibleSourceGrowth",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedConstructedCommonModulus",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedControlledApproximation",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedCorrelatedModerateSites",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedCoveredActualProfile",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedEarlyCoarseWindowSelection",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedExternalCandidateGeneratedCoveredFamilySuccessor",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedExternalCandidateRecursiveParameter",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedFiniteModelNativePartner",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedFixedProductComparison",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedFrozenMarkedPhysicalBounds",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedGenuineSourceComparison",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedGlobalProfileMajorant",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedGoodPartCoverAverage",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedInactiveSiteCases",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedIntegratedGlobalIdeal",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedMixedJointSite",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedNormalizedSourceComparison",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedOriginalCommonGenuine",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedOriginalEarlyRawCover",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedOriginalSampleInactiveRead",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedOriginalSampleNormalizedTwist",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedOriginalWholeSiteSelected",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedPrimitiveProfileCoarsening",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedProductSourceAssembly",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedProductUniformContract",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedProjectedFiniteModelSource",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedRecenteredSampledSource",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedRecenteredSquarePerturbation",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedRecoveredRelativeChild",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedSampledCoverIdeal",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedSampledPrincipalIdeal",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedSiteEnvelopeControlled",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedSlicedLongReference",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedSlicedOneCube",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedTwistVariationEarlyPower",
+      "OAI.Combinatorics.Progressions.Estimates.AllocatedUniformWidthObstruction",
+      "OAI.Combinatorics.Progressions.Estimates.AnchoredProductFactorization",
+      "OAI.Combinatorics.Progressions.Estimates.AntisymmetricMiddleQuotient",
+      "OAI.Combinatorics.Progressions.Estimates.BooleanCubeGoodTranslation",
+      "OAI.Combinatorics.Progressions.Estimates.BoundedPowerStackConstruction",
+      "OAI.Combinatorics.Progressions.Estimates.CenteredNormalizedNativeDetection",
+      "OAI.Combinatorics.Progressions.Estimates.CommonMarkedModel",
+      "OAI.Combinatorics.Progressions.Estimates.CommonMarkedUnitModel",
+      "OAI.Combinatorics.Progressions.Estimates.CommonNativeScaledCorrections",
+      "OAI.Combinatorics.Progressions.Estimates.CommonProjectedCorrections",
+      "OAI.Combinatorics.Progressions.Estimates.ControlledFullFastHorizontal",
+      "OAI.Combinatorics.Progressions.Estimates.CubicApproximatedModel",
+      "OAI.Combinatorics.Progressions.Estimates.CubicPreciseDiagonalExchange",
+      "OAI.Combinatorics.Progressions.Estimates.DenseModelFourfoldLift",
+      "OAI.Combinatorics.Progressions.Estimates.FiniteProductDiscount",
+      "OAI.Combinatorics.Progressions.Estimates.FixedAnchoredQuotientModes",
+      "OAI.Combinatorics.Progressions.Estimates.FrozenPMFMixedComparison",
+      "OAI.Combinatorics.Progressions.Estimates.GradedNormalizedRelativeLog",
+      "OAI.Combinatorics.Progressions.Estimates.IndependentEmbeddingConditioning",
+      "OAI.Combinatorics.Progressions.Estimates.LiftedPointwiseSplitting",
+      "OAI.Combinatorics.Progressions.Estimates.LocalConvolutionAlternatives",
+      "OAI.Combinatorics.Progressions.Estimates.LowestWeightScheduledSourcePreparation",
+      "OAI.Combinatorics.Progressions.Estimates.MixedFactoredCorrelation",
+      "OAI.Combinatorics.Progressions.Estimates.MixedProductTranslation",
+      "OAI.Combinatorics.Progressions.Estimates.MixedTranslationCorrelation",
+      "OAI.Combinatorics.Progressions.Estimates.NativeAnchoredDerivativeCorrelation",
+      "OAI.Combinatorics.Progressions.Estimates.NativeAnchoredInputPartition",
+      "OAI.Combinatorics.Progressions.Estimates.NormalizedTwistOne",
+      "OAI.Combinatorics.Progressions.Estimates.OldLayerPreparation",
+      "OAI.Combinatorics.Progressions.Estimates.PeriodicCongruenceEvent",
+      "OAI.Combinatorics.Progressions.Estimates.PerturbedOpenImageComparison",
+      "OAI.Combinatorics.Progressions.Estimates.PhysicalAmbientDifferenceWindow",
+      "OAI.Combinatorics.Progressions.Estimates.PointwiseSymbolComparison",
+      "OAI.Combinatorics.Progressions.Estimates.PolarizedLogDiagonal",
+      "OAI.Combinatorics.Progressions.Estimates.PolarizedLogPermutation",
+      "OAI.Combinatorics.Progressions.Estimates.PositiveShiftAnchor",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedEarlyCanonicalSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedFiniteForwardPaddedProductiveSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedFiniteForwardPairedLocalProductiveSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedFiniteForwardResidualAllowance",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedModularCanonicalNativeSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedModularDetectorCertifiedBadProduct",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedModularGeneralCenteredDetection",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedOldPatchFreezePower",
+      "OAI.Combinatorics.Progressions.Estimates.PrincipalCoefficientComparison",
+      "OAI.Combinatorics.Progressions.Estimates.ProductCoefficientMixedCenter",
+      "OAI.Combinatorics.Progressions.Estimates.ProductOperatorInverse",
+      "OAI.Combinatorics.Progressions.Estimates.ProductiveAllocatedFreezing",
+      "OAI.Combinatorics.Progressions.Estimates.ProgressionRefinedConditioning",
+      "OAI.Combinatorics.Progressions.Estimates.ProgressionSliceApproximation",
+      "OAI.Combinatorics.Progressions.Estimates.ProgressionSliceUniformMesh",
+      "OAI.Combinatorics.Progressions.Estimates.QuadraticPairCorrelatingAnchor",
+      "OAI.Combinatorics.Progressions.Estimates.QuarticAnchoredMixedModel",
+      "OAI.Combinatorics.Progressions.Estimates.QuarticCyclicInverse",
+      "OAI.Combinatorics.Progressions.Estimates.QuarticFactoredModel",
+      "OAI.Combinatorics.Progressions.Estimates.RealCoefficientFourAnnihilators",
+      "OAI.Combinatorics.Progressions.Estimates.RectangularPMFComparison",
+      "OAI.Combinatorics.Progressions.Estimates.RecursiveExceptionalPatchTransfer",
+      "OAI.Combinatorics.Progressions.Estimates.ShiftedSiteCoverTilt",
+      "OAI.Combinatorics.Progressions.Estimates.ShortConditionedCubeAxis",
+      "OAI.Combinatorics.Progressions.Estimates.SlicedOneCubeSiteExpansion",
+      "OAI.Combinatorics.Progressions.Estimates.TranslatedCyclicDetection",
+      "OAI.Combinatorics.Progressions.Estimates.UnconditionedFixedPatchFamily",
+      "OAI.Combinatorics.Progressions.Estimates.UniformPhysicalStackConstruction",
+      "OAI.Combinatorics.Progressions.Estimates.WeightedCubeNativeDetection",
+      "OAI.Combinatorics.Progressions.Estimates.WeightedFundamentalApproximation",
+      "OAI.Combinatorics.Progressions.Estimates.WeightedTestComparison",
+      "OAI.Combinatorics.Progressions.Fourier.AllocatedGridFourierApproximation",
+      "OAI.Combinatorics.Progressions.Fourier.BooleanBlockMajorArc",
+      "OAI.Combinatorics.Progressions.Fourier.BooleanCharacterReferenceError",
+      "OAI.Combinatorics.Progressions.Fourier.ControlledTorusDecomposition",
+      "OAI.Combinatorics.Progressions.Fourier.MixedDiscreteFourier",
+      "OAI.Combinatorics.Progressions.Fourier.NormalizedTwistHighFrequencyRemoval",
+      "OAI.Combinatorics.Progressions.Fourier.PositiveTorusMasks",
+      "OAI.Combinatorics.Progressions.Fourier.RawCubeFourierBudget",
+      "OAI.Combinatorics.Progressions.Fourier.RawModerateFourierBudget",
+      "OAI.Combinatorics.Progressions.Fourier.SiteFourierPullbackBound",
+      "OAI.Combinatorics.Progressions.Fourier.SiteFourierRegularity",
+      "OAI.Combinatorics.Progressions.Fourier.SmoothModerateFourierAxis",
+      "OAI.Combinatorics.Progressions.Fourier.TaggedMajorFourierNiltest",
+      "OAI.Combinatorics.Progressions.Fourier.UniformEmbeddedFourier",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedCommonSupportedMesh",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedExternalCandidateSpatialNativeAdaptedPhysicalTerminal",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedExternalCandidateSpatialNativeAutomaticGeometry",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedNaturalAmbientCoordinates",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedNormalizedSpatialApproximation",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedPrescribedSpatialTest",
+      "OAI.Combinatorics.Progressions.Geometry.AllocatedSupportedSlicedAccurateSource",
+      "OAI.Combinatorics.Progressions.Geometry.BoundedFullChartGradeMajorMatching",
+      "OAI.Combinatorics.Progressions.Geometry.BoxNormalizationComparison",
+      "OAI.Combinatorics.Progressions.Geometry.CertifiedFullChartRationalTerminal",
+      "OAI.Combinatorics.Progressions.Geometry.CoefficientJetChartHaar",
+      "OAI.Combinatorics.Progressions.Geometry.Erdos3AllocatedZeroLayerDetectionTransport",
+      "OAI.Combinatorics.Progressions.Geometry.MixedBoxOrbitFactors",
+      "OAI.Combinatorics.Progressions.Geometry.PrincipalSpatialTestComparison",
+      "OAI.Combinatorics.Progressions.Geometry.QuadraticLocalBox",
+      "OAI.Combinatorics.Progressions.Geometry.QuarticBoxGlobalExpansion",
+      "OAI.Combinatorics.Progressions.Geometry.SmoothSpatialSiteExpansion",
+      "OAI.Combinatorics.Progressions.Geometry.VectorSpatialPartitionBudget",
+      "OAI.Combinatorics.Progressions.Lattices.AdaptiveResidueNormalization",
+      "OAI.Combinatorics.Progressions.Lattices.AffineCoefficientApproximatedMean",
+      "OAI.Combinatorics.Progressions.Lattices.AffineCubeUniformRemoval",
+      "OAI.Combinatorics.Progressions.Lattices.AffineLayeredModeReduction",
+      "OAI.Combinatorics.Progressions.Lattices.AffineObservedTransport",
+      "OAI.Combinatorics.Progressions.Lattices.AffineSquareErrorAccuracy",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedAffineJointSamplingBudget",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedAffineSmoothCoefficientLaw",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedJointPlateauResidue",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedJointResidueAverage",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedJointResidueLaw",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedPhysicalResidueAverage",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedProductGeometricAffine",
+      "OAI.Combinatorics.Progressions.Lattices.AllocatedResidueGridBudget",
+      "OAI.Combinatorics.Progressions.Lattices.AveragedAffineLogMixedGrid",
+      "OAI.Combinatorics.Progressions.Lattices.AveragedAffineMixedGrid",
+      "OAI.Combinatorics.Progressions.Lattices.BooleanJetResidueMask",
+      "OAI.Combinatorics.Progressions.Lattices.CanonicalResidueCoverLaw",
+      "OAI.Combinatorics.Progressions.Lattices.ComparableResidueLocalization",
+      "OAI.Combinatorics.Progressions.Lattices.ForecastInactiveResidueApproximation",
+      "OAI.Combinatorics.Progressions.Lattices.InputQuantitativeAffineL1",
+      "OAI.Combinatorics.Progressions.Lattices.JointIntegerNormalization",
+      "OAI.Combinatorics.Progressions.Lattices.LocalLatticeChart",
+      "OAI.Combinatorics.Progressions.Lattices.NativeIntegerIntervalInverse",
+      "OAI.Combinatorics.Progressions.Lattices.NativeJointAffineGraphRecovery",
+      "OAI.Combinatorics.Progressions.Lattices.NativeRealAffineRecovery",
+      "OAI.Combinatorics.Progressions.Lattices.NativeSampleVerticalAffineExpansion",
+      "OAI.Combinatorics.Progressions.Lattices.ProductResidueCutoff",
+      "OAI.Combinatorics.Progressions.Lattices.QuantitativeRealSubgroupLattice",
+      "OAI.Combinatorics.Progressions.Lattices.ResidueCellPairCancellation",
+      "OAI.Combinatorics.Progressions.Lattices.ResidueEventOrAnchoredChild",
+      "OAI.Combinatorics.Progressions.Lattices.ResidueGoodKernelBound",
+      "OAI.Combinatorics.Progressions.Lattices.ResidueSpectralDecomposition",
+      "OAI.Combinatorics.Progressions.Lattices.RetainedResidueModelLaws",
+      "OAI.Combinatorics.Progressions.Lattices.UniformResidueDescentParameters",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedAveragedKernelComparison",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedChosenDensityProjection",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedGoodKernelHaarComparison",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedGoodKernelTupleSpatialDensity",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedKernelSiteReferenceData",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedKernelSpatialScaleBudget",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedModularRankFullWitness",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedRecenteredRankL1Source",
+      "OAI.Combinatorics.Progressions.Linear.AllocatedUniformMixtureProjectionLaw",
+      "OAI.Combinatorics.Progressions.Linear.BudgetedProjectionAccuracy",
+      "OAI.Combinatorics.Progressions.Linear.CoveredJetProjection",
+      "OAI.Combinatorics.Progressions.Linear.FastKernelReabsorption",
+      "OAI.Combinatorics.Progressions.Linear.FixedObservableFamilyKernelProjection",
+      "OAI.Combinatorics.Progressions.Linear.FrozenKernelArrayBridge",
+      "OAI.Combinatorics.Progressions.Linear.GeometricKernelLaw",
+      "OAI.Combinatorics.Progressions.Linear.GoodKernelJetBudget",
+      "OAI.Combinatorics.Progressions.Linear.KernelFullParameterGeometry",
+      "OAI.Combinatorics.Progressions.Linear.KernelJointPrescribedError",
+      "OAI.Combinatorics.Progressions.Linear.KernelProjectionNoPivotGlobalization",
+      "OAI.Combinatorics.Progressions.Linear.PhysicalJetKernelTransfer",
+      "OAI.Combinatorics.Progressions.Linear.QuadraticMatrixSymmetry",
+      "OAI.Combinatorics.Progressions.Linear.RecursiveLayerRankBudget",
+      "OAI.Combinatorics.Progressions.Nilpotent.AllocatedPathwiseFrozenNiltestMajorWitness",
+      "OAI.Combinatorics.Progressions.Nilpotent.DiagramExternalPhysicalNiltests",
+      "OAI.Combinatorics.Progressions.Nilpotent.FixedPatchNiltestFamily",
+      "OAI.Combinatorics.Progressions.Nilpotent.PositiveNiltestDiscretization",
+      "OAI.Combinatorics.Progressions.Nilpotent.PreparedFiniteScheduleAllNilmanifoldMaskProductiveGood",
+      "OAI.Combinatorics.Progressions.Nilpotent.QuotientSectionNiltests",
+      "OAI.Combinatorics.Progressions.Polynomial.AffineKernelPolynomialCutoff",
+      "OAI.Combinatorics.Progressions.Polynomial.AffineMonomialDensity",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedExternalCandidateGeneratedCoveredDegreeOne",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedExternalCandidatePrimitiveDegreeOne",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedKernelScalePolynomial",
+      "OAI.Combinatorics.Progressions.Polynomial.AllocatedSpatialPolynomialBudget",
+      "OAI.Combinatorics.Progressions.Polynomial.ControlledPolynomialSplitting",
+      "OAI.Combinatorics.Progressions.Polynomial.DegreeOnePatchReset",
+      "OAI.Combinatorics.Progressions.Polynomial.DetectedTranslationNormalizedDegreeDecomposition",
+      "OAI.Combinatorics.Progressions.Polynomial.MeanRowDegreeLowering",
+      "OAI.Combinatorics.Progressions.Polynomial.PolynomialBlockReduction",
+      "OAI.Combinatorics.Progressions.Polynomial.PolynomialCyclicProductDetection",
+      "OAI.Combinatorics.Progressions.Polynomial.PolynomialEarlyAffineCoveredSource",
+      "OAI.Combinatorics.Progressions.Polynomial.PolynomialPatchConversion",
+      "OAI.Combinatorics.Progressions.Polynomial.PolynomialPatchWeightedChartFiniteScore",
+      "OAI.Combinatorics.Progressions.Polynomial.PreparedFiniteForwardPrescribedDegreeModelAttachment",
+      "OAI.Combinatorics.Progressions.Polynomial.PrincipalZeroJetPolynomial",
+      "OAI.Combinatorics.Progressions.Probability.AllocatedAnisotropicDensityComparison",
+      "OAI.Combinatorics.Progressions.Probability.AllocatedCenteredReferenceMassTransfer",
+      "OAI.Combinatorics.Progressions.Probability.AllocatedRecenteredActualMass",
+      "OAI.Combinatorics.Progressions.Probability.AllocatedSupportedRecenteringLaw",
+      "OAI.Combinatorics.Progressions.Probability.AllocatedTailDensityComparison",
+      "OAI.Combinatorics.Progressions.Probability.ComparableUnconditionedScalarProductiveFamilyDensity",
+      "OAI.Combinatorics.Progressions.Probability.ConstantDensityBudget",
+      "OAI.Combinatorics.Progressions.Probability.CoveredPhysicalDensityComparison",
+      "OAI.Combinatorics.Progressions.Probability.FiniteFiberDensity",
+      "OAI.Combinatorics.Progressions.Probability.MixedMassLogBudget",
+      "OAI.Combinatorics.Progressions.Probability.NormalizedJetDensityL1",
+      "OAI.Combinatorics.Progressions.Probability.OneSiteDensityTestedError",
+      "OAI.Combinatorics.Progressions.Probability.PrincipalSupportedJointLaw",
+      "OAI.Combinatorics.Progressions.Probability.RawSourceDensityTransfer",
+      "OAI.Combinatorics.Progressions.Probability.ScalarTupleSpatialMixture",
+      "OAI.Combinatorics.Progressions.Probability.SelectedDensityNormalizedTwistRoot",
+      "OAI.Combinatorics.Progressions.Probability.SmoothSpatialSiteMixture",
+      "OAI.Combinatorics.Progressions.Results.Conclusions",
+      "OAI.Combinatorics.Progressions.Sampling.ActualMarkedFiniteScoreComparison",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedAnchoredDensityNativeForecastSource",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedGridlessEnvelopeCap",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedModularForecastRationalSource",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedOriginalSampleForecastMeasurable",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedOriginalSampleJointNarrowForecast",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedPrimitiveSiteSampling",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedProxyMixedGrid",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedReconstructedCutoffSampling",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedSlicedMixedGrid",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedSpatialWeightedSampling",
+      "OAI.Combinatorics.Progressions.Sampling.AllocatedSupportedGridMixture",
+      "OAI.Combinatorics.Progressions.Sampling.BooleanSamplerPerturbation",
+      "OAI.Combinatorics.Progressions.Sampling.CenteredNormalizedTwistForecastJointModel",
+      "OAI.Combinatorics.Progressions.Sampling.ExplicitCollisionSampler",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastActualBufferedNativeExpansion",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastEarlyBufferRadius",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastInactiveSmoothSupport",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastPhysicalTargetReal",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastPrimitiveEnvelopes",
+      "OAI.Combinatorics.Progressions.Sampling.ForecastRetainedTermCount",
+      "OAI.Combinatorics.Progressions.Sampling.FullParameterJointSampler",
+      "OAI.Combinatorics.Progressions.Sampling.JointBooleanRetainedGrid",
+      "OAI.Combinatorics.Progressions.Sampling.JointCoefficientGridComparison",
+      "OAI.Combinatorics.Progressions.Sampling.KernelControlledGrid",
+      "OAI.Combinatorics.Progressions.Sampling.NormalizedTwistRationalForecast",
+      "OAI.Combinatorics.Progressions.Sampling.PhysicalCoveredL1Sampling",
+      "OAI.Combinatorics.Progressions.Sampling.PreparedConcreteSlicedForecastModelPacket",
+      "OAI.Combinatorics.Progressions.Sampling.PreparedFiniteUniversalSlicedForecastModelExtension",
+      "OAI.Combinatorics.Progressions.Sampling.PreparedForecastPrimitiveParameters",
+      "OAI.Combinatorics.Progressions.Sampling.PreparedProductiveShortGoodForecastSource",
+      "OAI.Combinatorics.Progressions.Sampling.ProductiveCanonicalSampler",
+      "OAI.Combinatorics.Progressions.Sampling.RecursivePatchScore",
+      "OAI.Combinatorics.Progressions.Sampling.SharedWidthPreparedFiniteSlicedForecastModelFromPrepared",
+      "OAI.Combinatorics.Progressions.Sampling.SpatialSamplingSize"
+    ],
+    "declarations": [],
+    "lexical_sorry_occurrences": 0
+  },
+  {
+    "path": "lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean",
+    "imports": [
+      "OAI.Combinatorics.Progressions.Estimates.PreparedRelativePositivePassage",
+      "OAI.Combinatorics.Progressions.Estimates.RelativePatchScalarBaseFin",
+      "OAI.Combinatorics.Progressions.Estimates.UniformRelativePatchSource"
+    ],
+    "declarations": [
+      {
+        "name": "exists_manuscriptRelativePatchPower",
+        "line": 11
+      },
+      {
+        "name": "manuscript_main_theorems",
+        "line": 26
+      },
+      {
+        "name": "manuscriptQuantitativeDensityTheorem",
+        "line": 35
+      },
+      {
+        "name": "manuscriptReciprocalProgressionTheorem",
+        "line": 38
+      }
+    ],
+    "lexical_sorry_occurrences": 0
+  },
+  {
+    "path": "lean/OAI/Combinatorics/Progressions/Estimates/UniformRelativePatchSource.lean",
+    "imports": [
+      "OAI.Combinatorics.Progressions.Dynamics.AmplificationSourceResourceBudget",
+      "OAI.Combinatorics.Progressions.Dynamics.RelativePatchAmplificationIteration",
+      "OAI.Combinatorics.Progressions.Lattices.IntervalIntegerVectorAPFree",
+      "OAI.Combinatorics.Progressions.Linear.AmplificationSourceRankBudget",
+      "OAI.Combinatorics.Progressions.Linear.RelativeRankZeroSource",
+      "OAI.Combinatorics.Progressions.Probability.DensityBoundFromInvariant",
+      "OAI.Combinatorics.Progressions.Sampling.ScoredPatchDensityStep"
+    ],
+    "declarations": [
+      {
+        "name": "eventually_exp_loglog_rpow_le",
+        "line": 18
+      },
+      {
+        "name": "QuantitativeDensityBound.eventually_logarithmic",
+        "line": 40
+      },
+      {
+        "name": "QuantitativeDensityBound.logarithmic",
+        "line": 53
+      },
+      {
+        "name": "summable_dyadic_of_eventually_logarithmic",
+        "line": 81
+      },
+      {
+        "name": "QuantitativeDensityBound.summable_dyadic",
+        "line": 104
+      },
+      {
+        "name": "hasAP_of_eventually_logarithmic_bound",
+        "line": 110
+      },
+      {
+        "name": "QuantitativeDensityBound.hasAP",
+        "line": 117
+      },
+      {
+        "name": "reciprocalProgressionTheorem_of_quantitativeDensityTheorem",
+        "line": 121
+      },
+      {
+        "name": "eventually_quarter_resource_paid",
+        "line": 137
+      },
+      {
+        "name": "source_scaled_exponential_room",
+        "line": 147
+      },
+      {
+        "name": "source_exponential_room",
+        "line": 159
+      },
+      {
+        "name": "source_half_log_room",
+        "line": 166
+      },
+      {
+        "name": "eventually_source_exponential_room",
+        "line": 176
+      },
+      {
+        "name": "subquadratic_patch_descent",
+        "line": 198
+      },
+      {
+        "name": "SubquadraticPatchSource",
+        "line": 281
+      },
+      {
+        "name": "quantitative_density_of_patch_source",
+        "line": 296
+      },
+      {
+        "name": "relativePatchSliceScore_interval",
+        "line": 358
+      },
+      {
+        "name": "APFreeInterval.patch_of_relative_absolute",
+        "line": 372
+      },
+      {
+        "name": "subquadratic_patch_source_of_relative_family",
+        "line": 413
+      },
+      {
+        "name": "exists_subquadratic_patch_source_of_uniform_relative_lifting",
+        "line": 499
+      },
+      {
+        "name": "quantitative_density_bound_of_uniform_relative_lifting",
+        "line": 533
+      },
+      {
+        "name": "manuscript_targets_of_uniform_relative_lifting",
+        "line": 545
+      }
+    ],
+    "lexical_sorry_occurrences": 0
+  },
+  {
+    "path": "lean/OAI/Combinatorics/Progressions/Estimates/PreparedRelativePositivePassage.lean",
+    "imports": [
+      "OAI.Combinatorics.Progressions.Estimates.PreparedCanonicalInitializedRelativeSource",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedRelativePositiveNativeRuleCanonical",
+      "OAI.Combinatorics.Progressions.Estimates.PreparedSourceGeometryNormalizedPatchConclusion",
+      "OAI.Combinatorics.Progressions.Sampling.PreparedRelativePositiveForecastSource"
+    ],
+    "declarations": [
+      {
+        "name": "PreparedHeights.euclideanJetLayers_compact",
+        "line": 16
+      },
+      {
+        "name": "preparedFiniteNestedSourceLiteralNative",
+        "line": 36
+      },
+      {
+        "name": "preparedFiniteNestedSourceLiteralNative_eq",
+        "line": 70
+      },
+      {
+        "name": "preparedFiniteNestedSourceNative_literal_eq",
+        "line": 81
+      },
+      {
+        "name": "preparedFiniteNestedSourceNative_late_eq",
+        "line": 118
+      },
+      {
+        "name": "preparedFiniteNestedSourceNative_literal_eq_late",
+        "line": 129
+      },
+      {
+        "name": "preparedFiniteNestedSourceNative_literal_eq_zero",
+        "line": 166
+      },
+      {
+        "name": "exists_preparedRelativePatchPowerPassage",
+        "line": 217
+      }
+    ],
+    "lexical_sorry_occurrences": 0
+  },
+  {
+    "path": "lean/OAI/Combinatorics/Progressions/Estimates/RelativePatchScalarBaseFin.lean",
+    "imports": [
+      "OAI.Combinatorics.Progressions.Lattices.ScalarEndpointLatePrimeCommonSide",
+      "OAI.Combinatorics.Progressions.Polynomial.ScalarNestedSourceDegreeGlobalization"
+    ],
+    "declarations": [
+      {
+        "name": "exists_relativePatch_scalarBase_fin_power",
+        "line": 14
+      }
+    ],
+    "lexical_sorry_occurrences": 0
+  }
+]

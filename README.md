@@ -4,6 +4,10 @@
 
 This repository preserves a December 2026 static audit of [OpenAI's mathematical results](https://github.com/openai/math) and two companion checks. The [frozen receipt](audit_results.json) records excerpts from a local mirror. It provides no Git revision for that mirror. The conclusions below concern those excerpts.
 
+## Reconstruction companion (26 December 2026 UTC)
+
+The [versioned reconstruction companion](reconstruction/2026-12-26-v1/README.md) adds an original manuscript map, exact pinned source/dependency locators, outer-rate reconstruction, portable source replays, and a minimal Lean replay plan. It preserves the frozen historical receipt and does not claim a completed upstream Lean build or official comparator replay.
+
 ## What Family 159 selects
 
 For fixed $k\ge3$, write $r_k(N)$ for the largest size of a subset of $\{1,\dots,N\}$ containing no $k$-term arithmetic progression of positive common difference. The receipt distinguishes three statements.

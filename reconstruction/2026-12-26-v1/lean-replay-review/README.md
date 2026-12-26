@@ -1,0 +1,46 @@
+# Family 159 / Erdos #3 minimal exact replay review
+
+**Scope:** Private source review only. No changes to upstream-replay-3344da59, no proof build, no fresh checker success or official comparator acceptance claimed.
+
+## Exact challenge
+
+Pinned source commit 3344da59991ed94f9ba711217b29c1d760badfa6 and comparison commit adc7f1241b42e322a6451854ab7e4b4c146bf78a have identical target and comparator source and JSON. Official challenge configuration names solution module OAI.Combinatorics.Progressions.Main and only theorem OAI.Erdos3.manuscriptReciprocalProgressionTheorem; permitted axioms propext, Quot.sound, Classical.choice; enable_nanoda=false. The challenge source has intentional sorry, therefore must never be used as a proof or co-imported with the solution; both modules have colliding declaration names. Independent whitespace-normalized exact body checks of HasAP, reciprocalTerm and ReciprocalProgressionTheorem between challenge and Model.lean pass. Natural zero is harmless because its inverse is zero, and all progressions have positive step. The target is arbitrary finite length, not a numerical extremal exact value.
+
+Public sources:
+- https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/ErdosReciprocal.json
+- https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ErdosReciprocal.lean
+- https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/3.lean
+- https://github.com/openai/math/blob/main/overview.tex
+
+Official public Family 159 description states single-log quasipolynomial decay. Actual pinned formal definition Model.lean:32–40 uses double logarithm with exponent 1+epsilon>1. These are different rates. Both imply reciprocal summability contradiction; only named formal statement is audited here. The public catalogue, external solved status and mathematical proof replay are separate evidence.
+
+## Minimal replay sequence
+
+1. Verify the exact source SHA256SUMS and selected 4136-source closure; review.json independently matches every one of 4136 source SHA values, with 52,171,954 bytes and maximum lexical dependency depth 448. A comment-stripped lexical scan sees no executable placeholders/trust markers in the target closure. The challenge placeholder is excluded. This is not a proof or imported-axiom scan.
+2. Use exact Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, plus exact Mathlib transitive manifests. The upstream lakefile has many unrelated packages and compatibility scripts. Prepared minimal lakefile keeps matching autoImplicit=false and fixedToolchain=true. All external imports in the target closure are Mathlib names; no unrelated packages required lexically. Of 403 external module names, 64 target modules import the Mathlib umbrella; hence exact prebuilt compatible Mathlib cache is essential rather than building all Mathlib cold or changing imports. Confirm package pin via git rev-parse and inspect manifest. Reject mixed-version oleans.
+3. After exact cache and available RAM, run lake build +OAI.Combinatorics.Progressions.Results.Conclusions:olean (syntax verified against installed Lake v4.34.1 build help). The actual module target avoids the 638 extra Main dependencies. Capture full stdout/stderr, exit code, tool versions and package pins; preserve sources and receipts. Do not build default monolithic OAI or challenge. Use a resource-bounded serial/small-job strategy with a memory guard, no concurrent heavy builds. Existing L free 43.7GB readback, shared RAM 11.13 GiB free at snapshot below 12GiB start threshold; wait for memory, do not force.
+4. Run lake env lean AuditConclusions.lean to check both actual statements and print transitive axiom set. Require only the three standard permitted axioms. Reject sorryAx, unsafe escape or unexpected axiom. Inspect any warnings. Audit code imports Conclusions and only checks/prints named upstream declarations, not re-proving them.
+5. If resources support it, run lake env leanchecker --fresh OAI.Combinatorics.Progressions.Results.Conclusions. Installed LeanChecker.lean source confirms --fresh replays imported plus local constants into a fresh kernel environment; only one module permitted. It explicitly is not an external verifier. Do not call leanchecker --help: unknown flag silently falls back to checking default project and may consume substantial RAM. A fresh checker failure from resources is not mathematical failure, record as incomplete.
+6. Official comparator replay later requires comparator/landrun/lean4export (not found on Windows PATH at inspection), building Main and using exact upstream JSON. Main closure 4774 vs Conclusions 4136. Independent declaration-body comparison and fresh Lean checker are not equivalent to official comparator or external peer review.
+
+## Proof obligation crosswalk (relative to OAI/Combinatorics/Progressions)
+
+- Model.lean: HasAP and reciprocalTerm; QuantitativeDensityBound/QuantitativeDensityTheorem/ReciprocalProgressionTheorem.
+- Results/Conclusions.lean:10 exists_manuscriptRelativePatchPower; :27 manuscript_main_theorems; :35 quantitative theorem; :38 reciprocal theorem. Three direct imports overlap extensively.
+- Estimates/RelativePatchScalarBaseFin.lean:14 exists_relativePatch_scalarBase_fin_power, base case.
+- Estimates/RelativePatchPositivePowerInduction.lean:772 exists_relativePatchFinPositivePower_of_prepared and :922 exists_relativePatchPowerInductionRule_of_fin_base_positive_successors. Induction glue.
+- Estimates/PreparedRelativePositivePassage.lean:217 exists_preparedRelativePatchPowerPassage, successor construction: structural input :99 and candidate input :136 in PreparedRelativeInitializerScalarInputs; PreparedScalarStructuralBasePower:276; PreparedCanonicalRelativeEndpointBounds:414; PreparedRelativeFinalPower:480 finite returned-fiber normalization and :824 extraction power. This is the high-leverage geometric/rank/precision interface, not elementary dyadic closure.
+- Estimates/UniformRelativePatchSource.lean:413 subquadratic_patch_source_of_relative_family; :497 exists_subquadratic_patch_source_of_uniform_relative_lifting; :530 quantitative_density_bound_of_uniform_relative_lifting; :545 manuscript_targets_of_uniform_relative_lifting; :296 quantitative_density_of_patch_source. Relative lifting and global amplification construct actual quantitative descent.
+- Probability/DensityBoundFromInvariant.lean:51 quantitative_density_of_no_invariant, eventual exp(loglog^power) bound with finite-prefix patch.
+- Estimates/UniformRelativePatchSource.lean:16 eventually_exp_loglog_rpow_le, :38 eventual/logarithmic all-N adapter, :91 summable_dyadic_of_eventually_logarithmic, :121 reciprocalProgressionTheorem_of_quantitativeDensityTheorem. Results/Reciprocal.lean:21 dyadic_sum_le; :40 reciprocal_sum_le_dyadic_tsum; :65 summable_reciprocal_of_APFree; :86 hasAP_of_not_summable_reciprocal. This part is an elementary separate bridge, not the source density advance.
+- Three direct target roots have lexical closures 4055 (PreparedRelativePositivePassage), 4046 (RelativePatchScalarBaseFin), 3588 (UniformRelativePatchSource), with overlap; full union 4136.
+
+## M03 specialisation and exact exponent audit
+
+After the actual named source theorem passes, a direct specialization k=4 of QuantitativeDensityBound.logarithmic gives, for each fixed B>0, some C_B>0 with r4(N) <= C_B*N/(log N)^B for all N>=3. This dominates any fixed-power logarithmic bound asymptotically, but C_B is existential. A 4-AP-specific theorem can be obtained without copying the upstream proof, by specialization and source-typed adapter. Do not claim exact r4(N), exact extremal constant, or C=2 from this.
+
+Uniform source selects q=A0=1 and K=E+1>=3. AmplificationFinalCostGrowth.lean:131–133 defines levelCoefficient(K)=1/(4 log K), gainExponent(K)=log 2/(4 log K). UniformRelativePatchSource.lean:296–306 uses beta=1−(gainExponent(K)−levelCoefficient(K)log q)/2. Thus beta=1−log 2/(8 log K). DensityBoundFromInvariant.lean:51–62 uses epsilon=1/beta−1, c=(1/(2 A0))^(1/beta)=2^(−1/beta) and eventual prefactor exp(2), then enlarges the all-N prefactor to cover prefix. The formal exponent 1/beta is >1, but not the exponent of log N proposed in manuscript. The symbol K is a resource growth base, not the project’s former K=10102 density-explicit exponent. K>=3 imposes 1<1/beta<=1/(1−log 2/(8 log 3)); this parameterization cannot be forced to K=1 without changing the mechanism. Extract explicit E for s=2 via constructive base/successor power budgets and explicit C0/pmin/p0; that is the legitimate route to finite constants. Current statement existential only. No all-scale 4c lower bound or Erdos #142 closure follows.
+
+## Boundaries
+
+No external proof compilation, direct-main writes, credential access or raw upstream republication done here. Root controls exact checkout and build. review.json covers all 4136 exact input hashes and the three normalized challenge statements. The proof must survive actual elaboration and transitive axiom/fresh replay before a verified local mathematical claim.

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "artifacts": [
+    {
+      "artifact": "rate-audit/arithmetic-replay.json",
+      "sha256": "bad51ca6a4c2f4036d0f29281fdcae643c69ce2b67dc1361df5566cb50c9a5b4",
+      "replayed_normalized_bytes_equal": true
+    },
+    {
+      "artifact": "rate-audit/source-receipt.json",
+      "sha256": "a8268eae5e1703bd08de092628b870723322179ac9678453c18ad535b1dd0490",
+      "replayed_normalized_bytes_equal": true
+    },
+    {
+      "artifact": "manuscript-map/exact-source-manifest.json",
+      "sha256": "82af81d9a51011f3100b471e0d81110e3ad3eabe1a3b7c71fe97f20936cd72f1",
+      "replayed_normalized_bytes_equal": true
+    },
+    {
+      "artifact": "manuscript-map/reference-index.json",
+      "sha256": "a338bd87faa6c80f4a503e3ef9e8b2bae23cd46feb02ff70239eeaee85a4538a",
+      "replayed_normalized_bytes_equal": true
+    },
+    {
+      "artifact": "manuscript-map/theorem-environments.csv",
+      "sha256": "ce4df98d7ec961a114bc2332691a519be57d71d24042b0632b1391d285144cb4",
+      "replayed_normalized_bytes_equal": true
+    },
+    {
+      "artifact": "manuscript-map/lean-source-locators.json",
+      "sha256": "706401121991acbf11a1f7d60a098b69ee4e5c9ef9d3b2dc06801ce16023218f",
+      "replayed_normalized_bytes_equal": true
+    },
+    {
+      "artifact": "lean-graph/graph-3344da59.json",
+      "sha256": "7e70150758a04336c15f86c22466d61cd85135424b5d6dd4e63c9af7388485e1",
+      "replayed_normalized_bytes_equal": true
+    },
+    {
+      "artifact": "lean-graph/graph-adc7f124.json",
+      "sha256": "1912bf07ec70c35860b7e29bf369c9d9ac86523f5eba852e3fadb9a92d7c9b5c",
+      "replayed_normalized_bytes_equal": true
+    }
+  ],
+  "scope": "Eight portable outputs equal published LF-normalized bytes; exact prepared replay source manifest and receipt equal historical. No Lean build or full comparator replay.",
+  "prepared_source_manifest_sha256": "3312703367f18c236e2569c05aba2615864d11b305b5d54f0ef6e3a7c2fc56d1",
+  "prepared_files": 4779,
+  "prepared_receipt_bytes_equal": true
+}

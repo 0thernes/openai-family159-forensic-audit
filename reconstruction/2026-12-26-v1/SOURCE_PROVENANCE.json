@@ -1,0 +1,140 @@
+[
+  {
+    "path": "manuscript-map/Family159-Manuscript-Map.pdf",
+    "original_sha256": "406a504b845e2b0db168e861d0668d8e76de951fa8e3f7c49c3e6e09d2888160",
+    "public_sha256": "406a504b845e2b0db168e861d0668d8e76de951fa8e3f7c49c3e6e09d2888160",
+    "change": "byte-identical original"
+  },
+  {
+    "path": "manuscript-map/Family159-Manuscript-Map.tex",
+    "original_sha256": "b7ff072cab40821eeeb42719ec06a888b697b987a1c95820a5d00dbe29fefc0d",
+    "public_sha256": "d0a0c25ddd5a99b00a2e7a12861f3a02b9e9de2b8b4ec22dd173c6aa9a17c715",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "manuscript-map/README.md",
+    "original_sha256": "195613cc765866ce1b8bb20070c8518002ba612194d9caeb1a7a6df89bf9e432",
+    "public_sha256": "be07c9711900136090059997da6d6641d29fba84097c58fc3259c339c7ecb1df",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "manuscript-map/build.log",
+    "original_sha256": "59a8e5b966a79186b282ab997441667cdb3df9e310be229cf04eb107ea9fc0f1",
+    "public_sha256": "af894f41a159d66c9fd03a502368de3335c9d5cfa1db888f74a9257ec133439e",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "manuscript-map/pdf-qa.json",
+    "original_sha256": "ac02e53fad75ff703e47d8e84fc265edcf0dfd91aea6252e5047a536ae95d3da",
+    "public_sha256": "c7bc4e1fbfb4019072d4ed36c6decafdfb8ba1479c71e9bca9b842cb8807cbb5",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "manuscript-map/exact-source-manifest.json",
+    "original_sha256": "117a5dff1535253e94fe66f5fe4b4e93ccdc8edf22a6addaee311119c17ef249",
+    "public_sha256": "82af81d9a51011f3100b471e0d81110e3ad3eabe1a3b7c71fe97f20936cd72f1",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "manuscript-map/reference-index.json",
+    "original_sha256": "95006788f31e6c7f5cce663f700fd7a3e0f2e18ffffac9569be386c70150556d",
+    "public_sha256": "a338bd87faa6c80f4a503e3ef9e8b2bae23cd46feb02ff70239eeaee85a4538a",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "manuscript-map/theorem-environments.csv",
+    "original_sha256": "ee2f5d563e7841dffd50d7ba22d22c18b78202188f720febfebb5eb117b8897e",
+    "public_sha256": "ce4df98d7ec961a114bc2332691a519be57d71d24042b0632b1391d285144cb4",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "manuscript-map/lean-source-locators.json",
+    "original_sha256": "8f73a75992fbdc2bed2c993b6af5c92bfa5325283c44ee1ba9a2341d7d2db1f6",
+    "public_sha256": "706401121991acbf11a1f7d60a098b69ee4e5c9ef9d3b2dc06801ce16023218f",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "rate-audit/README.md",
+    "original_sha256": "2b152046a167f2c3cd6080eacdded6dc051999be7be902a8f00d6ba0b818db8e",
+    "public_sha256": "453f688260203a7d4966d41f302ce23f5a9bb0a21915ad3752cb2dd8559e36f6",
+    "change": "CRLF normalized to LF; trailing blank EOF lines removed"
+  },
+  {
+    "path": "rate-audit/source-receipt.json",
+    "original_sha256": "7b28f5e3e22bac00262b1aec975462ae5ce156a24aced0016f263e32fb4fb54a",
+    "public_sha256": "a8268eae5e1703bd08de092628b870723322179ac9678453c18ad535b1dd0490",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "rate-audit/receipt.json",
+    "original_sha256": "f1519d0b213d4ba06ac1167fdc4d8606b0b31832b1454a8d13d0af1c9807d61b",
+    "public_sha256": "264116ff645886c7faa9aeaba010b034111007ea06f8c05260941ab270e5bd12",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "rate-audit/arithmetic-replay.json",
+    "original_sha256": "734834effdfc7a60d3d6a86de816080003bfa93aa914b665debc037d98389942",
+    "public_sha256": "bad51ca6a4c2f4036d0f29281fdcae643c69ce2b67dc1361df5566cb50c9a5b4",
+    "change": "CRLF normalized to LF"
+  },
+  {
+    "path": "lean-replay-review/README.md",
+    "original_sha256": "d0109f4c3b6872f8e0d6d97e481448cdad88447986f29ec81a340d8f03f2da7d",
+    "public_sha256": "d0109f4c3b6872f8e0d6d97e481448cdad88447986f29ec81a340d8f03f2da7d",
+    "change": "byte-identical original"
+  },
+  {
+    "path": "lean-replay-review/review.json",
+    "original_sha256": "f5f09cca502fa68fc4ba7b888a5aa36193932cd828d4b6c70e8c907488c8e7e8",
+    "public_sha256": "f5f09cca502fa68fc4ba7b888a5aa36193932cd828d4b6c70e8c907488c8e7e8",
+    "change": "byte-identical original"
+  },
+  {
+    "path": "lean-graph/graph-3344da59.json",
+    "original_sha256": "7e70150758a04336c15f86c22466d61cd85135424b5d6dd4e63c9af7388485e1",
+    "public_sha256": "7e70150758a04336c15f86c22466d61cd85135424b5d6dd4e63c9af7388485e1",
+    "change": "byte-identical original"
+  },
+  {
+    "path": "lean-graph/graph-adc7f124.json",
+    "original_sha256": "1912bf07ec70c35860b7e29bf369c9d9ac86523f5eba852e3fadb9a92d7c9b5c",
+    "public_sha256": "1912bf07ec70c35860b7e29bf369c9d9ac86523f5eba852e3fadb9a92d7c9b5c",
+    "change": "byte-identical original"
+  },
+  {
+    "path": "lean-graph/prepared-replay.json",
+    "original_sha256": "30105e288be288a3e85a98770a6a56dd50c3548266fa4c5ed804badddfd858b5",
+    "public_sha256": "30105e288be288a3e85a98770a6a56dd50c3548266fa4c5ed804badddfd858b5",
+    "change": "byte-identical original"
+  },
+  {
+    "path": "manuscript-map/inventory.py",
+    "original_sha256": "20b1444c9b02fc415482a08383100fa93587a7388c7a068c6014819df628dd58",
+    "public_sha256": "42157ed9003f1a47aa12175f23aa796f24098e7100fb608064780f91d44b5e68",
+    "change": "portable output/upstream argument adaptation; exact source pins and algorithms unchanged"
+  },
+  {
+    "path": "rate-audit/bind-sources.py",
+    "original_sha256": "c00c1a57334218d4a53710885ed9e9f7eda3fdc79e81a7613bd0b9c264d22c00",
+    "public_sha256": "6916dd70c280c036dd289b596805bd1739c04ecfe546c99e749b96ca9d7966bc",
+    "change": "portable output/upstream argument adaptation; exact source pins and algorithms unchanged; trailing blank EOF lines removed"
+  },
+  {
+    "path": "rate-audit/arithmetic-check.py",
+    "original_sha256": "22e29f61d01338f96b19910193753c927ca4e782501e81d5f038161428e05d40",
+    "public_sha256": "2c04b5ad21e73d164fc91b4d30c54e37206a90d622d8b26364b13cde03323fd9",
+    "change": "portable output/upstream argument adaptation; exact source pins and algorithms unchanged"
+  },
+  {
+    "path": "lean-graph/dependency_graph.py",
+    "original_sha256": "92588258fcbec52f9e6b316b838752b1ac1d13cbe996b5a1bca5237aa96ed410",
+    "public_sha256": "29a0504a9d3c427bc01a74f0fb67dae77b819b1cb9ac29eff69937123c1e5918",
+    "change": "portable output/upstream argument adaptation; exact source pins and algorithms unchanged; trailing blank EOF lines removed"
+  },
+  {
+    "path": "lean-graph/prepare_replay.py",
+    "original_sha256": "e5a6a54de0d94f6a9751706330f2059dbd43dabde104421bbab34046f7aa1108",
+    "public_sha256": "28622325fc355ef22de7a871e063848150dc4a611425f45cbe5b0e2899f03b17",
+    "change": "portable output/upstream argument adaptation; exact source pins and algorithms unchanged; Python 3.9-compatible explicit UTF-8 bytes; trailing blank EOF lines removed"
+  }
+]

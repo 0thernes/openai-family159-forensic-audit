@@ -1,0 +1,318 @@
+{
+  "repositoryCommit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "priorAuditCommit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "sources": [
+    {
+      "path": "lean/docs/159.md",
+      "gitBlob": "66ef29e1f3a887a47889812669e9b736c4294b94",
+      "sha256": "747337764c8eddc074ba0400f11389a4678a38c63c4c608ccec72c347f1f2ab5",
+      "bytes": 1035,
+      "priorBlob": "66ef29e1f3a887a47889812669e9b736c4294b94",
+      "sameAsPrior": true,
+      "anchors": {
+        "## Scope": 7
+      }
+    },
+    {
+      "path": "lean/ComparatorChallenges/ErdosReciprocal.lean",
+      "gitBlob": "746c77956e8e936da5df5ae00e815246cd05bcf0",
+      "sha256": "0df84b7d562a557f7bfc540d4c117f66c5352c564bf8e3b5f5f6d0d504ffbc3f",
+      "bytes": 626,
+      "priorBlob": "746c77956e8e936da5df5ae00e815246cd05bcf0",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem manuscriptReciprocalProgressionTheorem": 31,
+        "  sorry": 32
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Model.lean",
+      "gitBlob": "156947ed5e96871e0d5eb7eba8293971cffc0d16",
+      "sha256": "35a9de981b6ca7c218f86848167e3c369d37474653f966a2c716bf822ff2101e",
+      "bytes": 1073,
+      "priorBlob": "156947ed5e96871e0d5eb7eba8293971cffc0d16",
+      "sameAsPrior": true,
+      "anchors": {
+        "def QuantitativeDensityBound": 31
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean",
+      "gitBlob": "ca90287d54ff26e7a16e531b342974726f369327",
+      "sha256": "db1b84d9dfc899abaf754be06c83fe99bc999d29556b6d3ef431b3607c89d603",
+      "bytes": 1743,
+      "priorBlob": "ca90287d54ff26e7a16e531b342974726f369327",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem exists_manuscriptRelativePatchPower": 11,
+        "theorem manuscript_main_theorems": 26,
+        "theorem manuscriptQuantitativeDensityTheorem": 35
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/UniformRelativePatchSource.lean",
+      "gitBlob": "fd3a2e4a24489c8e8c3f9b0c7f382189aac9fc84",
+      "sha256": "df57df35f6186e109d3b83e3b423ab6ff8bb61901fb5b292cea1f132bb5d2d55",
+      "bytes": 28171,
+      "priorBlob": "fd3a2e4a24489c8e8c3f9b0c7f382189aac9fc84",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem eventually_exp_loglog_rpow_le": 18,
+        "theorem subquadratic_patch_descent": 198,
+        "def SubquadraticPatchSource": 281,
+        "theorem quantitative_density_of_patch_source": 296,
+        "theorem APFreeInterval.patch_of_relative_absolute": 372,
+        "theorem subquadratic_patch_source_of_relative_family": 413,
+        "theorem exists_subquadratic_patch_source_of_uniform_relative_lifting": 499,
+        "theorem quantitative_density_bound_of_uniform_relative_lifting": 533,
+        "theorem manuscript_targets_of_uniform_relative_lifting": 545
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Probability/DensityBoundFromInvariant.lean",
+      "gitBlob": "94d8d98803989ba5a97c7e355651cafe4b8062e8",
+      "sha256": "60af7f97aa4f6dd3b07fad6832f0039313f1a8ff9b20b69f3fd23b37c5ec3451",
+      "bytes": 4728,
+      "priorBlob": "94d8d98803989ba5a97c7e355651cafe4b8062e8",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem quantitativeDensityBound_of_eventually": 13,
+        "theorem quantitative_density_of_no_invariant": 51
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/AmplificationFinalCostGrowth.lean",
+      "gitBlob": "9c2ff2520bd4e8bf145750b785627403fdb3d255",
+      "sha256": "4c4c60d4f3dd89d53cb833820a0bf7aebeb5e3782a3e9ae1faed9356a7b79dac",
+      "bytes": 10952,
+      "priorBlob": "9c2ff2520bd4e8bf145750b785627403fdb3d255",
+      "sameAsPrior": true,
+      "anchors": {
+        "def amplificationGain": 11,
+        "theorem amplificationGain_closed": 15,
+        "def amplificationResource": 46,
+        "theorem log_amplificationResource_le": 71,
+        "def levelCoefficient": 131,
+        "def gainExponent": 133,
+        "def potentialExponent": 135,
+        "theorem gain_base_at_selected_level": 173
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Dynamics/AmplificationSourceResourceBudget.lean",
+      "gitBlob": "69fefb8f594b9bbfc26a6236251077345c8e9969",
+      "sha256": "d0479cbbd212cdbc507fec2d3c655e03d8b87fe28c5cae62e172c04bf58b9cbf",
+      "bytes": 4388,
+      "priorBlob": "69fefb8f594b9bbfc26a6236251077345c8e9969",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem amplificationResource_log_at_selected_level": 9,
+        "def amplificationSourceLogCoefficient": 55,
+        "theorem amplificationSource_final_cost_spec": 75
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Linear/AmplificationSourceRankBudget.lean",
+      "gitBlob": "a9411cf659917310c1e3f3040114770ae74e527e",
+      "sha256": "e2a31f849c6b1ee92ef136c06a6b7c8d5a65b9cf23ca6de35fe152a8a88887b3",
+      "bytes": 3311,
+      "priorBlob": "a9411cf659917310c1e3f3040114770ae74e527e",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem log_linear_amplification_rank_source": 60
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Dynamics/RelativePatchAmplificationIteration.lean",
+      "gitBlob": "d4edbff61729493f71ba3511b5922cd009713599",
+      "sha256": "e8e0635724a03ed4f38a72e145a9652c5687ba41ee7f53de9abed7893859fd4d",
+      "bytes": 3889,
+      "priorBlob": "d4edbff61729493f71ba3511b5922cd009713599",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem LowDensityRelativeAbsoluteRule.iterate": 11,
+        "theorem lowDensityRelativeAbsoluteRule_eventually_selected": 57
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Probability/RelativeSourceDensityParameter.lean",
+      "gitBlob": "bcb4c8eafd7b37db67f8269e8dadca6caff84e76",
+      "sha256": "72bb5da184b4acf018b55450e9afc148e56c46c3deb129e235b3acd7c768a182",
+      "bytes": 18922,
+      "priorBlob": "bcb4c8eafd7b37db67f8269e8dadca6caff84e76",
+      "sameAsPrior": true,
+      "anchors": {
+        "def densityParameter": 12,
+        "theorem selected_amplification_log_gain": 32,
+        "theorem density_parameter_ge_of_invariant_failure": 65,
+        "theorem density_le_exp_sub_parameter": 55,
+        "theorem no_interval_invariant_of_descent": 431
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Linear/SubquadraticRankPayment.lean",
+      "gitBlob": "bac6cfd591d8834e79ca5d9c3706c6130a3597f8",
+      "sha256": "4ae930c160d75ce808bebb8579a41d4171b4145ca036619ff6965f5dee04abab",
+      "bytes": 7934,
+      "priorBlob": "bac6cfd591d8834e79ca5d9c3706c6130a3597f8",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem subquadratic_rank_exponents": 71,
+        "theorem density_invariant_with_general_loss": 88
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Dynamics/PatchIterationBudget.lean",
+      "gitBlob": "1c9d72a2d086aabc2a7c48c75db7af5652b3de4d",
+      "sha256": "c33339473445b227631c604ed68a9f7f94ae90f627d0f3342f92af75d1c3ec02",
+      "bytes": 9025,
+      "priorBlob": "1c9d72a2d086aabc2a7c48c75db7af5652b3de4d",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem patch_reset_cutoff_of_loglog": 125,
+        "theorem subquadratic_patch_iteration_budgets": 177
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Dynamics/ResourceControlledPatchReset.lean",
+      "gitBlob": "5c7a022621e45e49dae7126df11fee3b001fc747",
+      "sha256": "34b272925cf59b4c3378086d11047cfe1ba53bf647e749c89d8307634d4d0378",
+      "bytes": 2026,
+      "priorBlob": "5c7a022621e45e49dae7126df11fee3b001fc747",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem resource_controlled_patch_reset": 11
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Sampling/ScoredPatchDensityStep.lean",
+      "gitBlob": "a6f7ea21c55e2a7a28e89d6ddd9785f3c59b37ad",
+      "sha256": "016e5e6c91d35ea0f78b946fba9648b492c6a7dfb015a6111553537989057281",
+      "bytes": 2923,
+      "priorBlob": "a6f7ea21c55e2a7a28e89d6ddd9785f3c59b37ad",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem scored_patch_density_step": 26
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Polynomial/SlicedPolynomialPatchReset.lean",
+      "gitBlob": "b2e858414638b39397612832e6a7a8f3d294d8b3",
+      "sha256": "b1f1c4835e3ab40359e2cf166d703cd1f9349b655178ba43033fa17b51c81ec3",
+      "bytes": 5976,
+      "priorBlob": "b2e858414638b39397612832e6a7a8f3d294d8b3",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem logarithmic_polynomial_patch_reset": 19,
+        "theorem sliced_polynomial_patch_reset": 71
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Polynomial/PolynomialProductReset.lean",
+      "gitBlob": "154478b7bb7053d061814ce9897c0ab61b990ac7",
+      "sha256": "b2032bb602f060a84fc36ab7d5681978471758ba2ef17b4a50decae192482539",
+      "bytes": 4683,
+      "priorBlob": "154478b7bb7053d061814ce9897c0ab61b990ac7",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem quantitative_polynomial_patch_reset": 25
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/RelativePatchAmplification.lean",
+      "gitBlob": "421729372271107799c660ac908a0f31e064557c",
+      "sha256": "9872f38b5919391b377f45e9117ee13f487f403549c62f910176db41f6a54281",
+      "bytes": 26136,
+      "priorBlob": "421729372271107799c660ac908a0f31e064557c",
+      "sameAsPrior": true,
+      "anchors": {
+        "def RelativePatchAbsoluteRule": 42,
+        "def RelativePatchInductionRule": 53,
+        "def RelativePatchPowerInductionRule": 69
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/RelativePatchScalarBaseFin.lean",
+      "gitBlob": "aa594eb92a09b586f3568673b6368cdae35a018c",
+      "sha256": "f9b72078095db3a3b14dc8a2421b3ecb51568e6d6062d0159294f86da2bcbb5c",
+      "bytes": 9183,
+      "priorBlob": "aa594eb92a09b586f3568673b6368cdae35a018c",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem exists_relativePatch_scalarBase_fin_power": 14
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/PreparedRelativePositivePassage.lean",
+      "gitBlob": "02e299ca9aceee95ada1301e4b6531a961f0118f",
+      "sha256": "4133401c2522464f9445bb54941697e554e1e6f46e9d21f62e7fa2961c1847e2",
+      "bytes": 43733,
+      "priorBlob": "02e299ca9aceee95ada1301e4b6531a961f0118f",
+      "sameAsPrior": true,
+      "anchors": {
+        "theorem exists_preparedRelativePatchPowerPassage": 217
+      }
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/CanonicalEmptyLayerGeometry.lean",
+      "gitBlob": "360ea12e1292de1bbdc7190ae5df6a8bea102c21",
+      "sha256": "1c19fed1743d7817132fe0c641caff15cd4b5cb02529af3a10558db3c8f1a28d",
+      "bytes": 33070,
+      "priorBlob": "360ea12e1292de1bbdc7190ae5df6a8bea102c21",
+      "sameAsPrior": true,
+      "anchors": {
+        "def scalarNativeDimension": 666
+      }
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/00-introduction.tex",
+      "gitBlob": "f68b7a6a7c0e0a9a864de51b12aa8d952d05104b",
+      "sha256": "20254cf37d610fb72ee665eba6b82b8e182817796915b1a2d117f3ea622da5bd",
+      "bytes": 16672,
+      "priorBlob": "f68b7a6a7c0e0a9a864de51b12aa8d952d05104b",
+      "sameAsPrior": true,
+      "anchors": {
+        "label{ap:main}": 13,
+        "label{ap:threshold}": 21
+      }
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/01-setup.tex",
+      "gitBlob": "9d6af736019f72b0504b97381a9037450e53b5b0",
+      "sha256": "21779431ceb2f34f1dbf591eb5d5b439cbcb331f764a80116df253f66a0f6dde",
+      "bytes": 18626,
+      "priorBlob": "9d6af736019f72b0504b97381a9037450e53b5b0",
+      "sameAsPrior": true,
+      "anchors": {
+        "label{ap:increment}": 97
+      }
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/08-iteration.tex",
+      "gitBlob": "80e5e9e979e8ead009a575db351e38776b81adcd",
+      "sha256": "5d87d44a617bf5c7d527fab108cfbeb788cf4d3cee8c971360fbf07fddea3623",
+      "bytes": 22115,
+      "priorBlob": "80e5e9e979e8ead009a575db351e38776b81adcd",
+      "sameAsPrior": true,
+      "anchors": {
+        "label{ap:iteration:dimensions}": 101,
+        "label{ap:iteration:widths}": 287,
+        "label{ap:iteration:closure}": 361
+      }
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/09-consequences.tex",
+      "gitBlob": "5ff32f7128355f22921bf39cb12f9c4a0c141bf9",
+      "sha256": "26a94213179abae6df5bfcbaedde1f4222fee504dd4754cf3054c0120a7b1410",
+      "bytes": 7254,
+      "priorBlob": "5ff32f7128355f22921bf39cb12f9c4a0c141bf9",
+      "sameAsPrior": true,
+      "anchors": {
+        "label{ap:weighted:dyadic}": 21,
+        "label{ap:weighted:logarithmic}": 109
+      }
+    }
+  ],
+  "count": 25,
+  "exactBlobCheck": "SHA1 git object independently recomputed from committed bytes; no working files"
+}

@@ -1,0 +1,308 @@
+{
+  "amplificationControls": [
+    [
+      3,
+      2,
+      0,
+      3,
+      3
+    ],
+    [
+      3,
+      20,
+      0,
+      5,
+      3
+    ],
+    [
+      3,
+      81,
+      1,
+      20,
+      7
+    ],
+    [
+      3,
+      256,
+      1,
+      25,
+      7
+    ],
+    [
+      3,
+      4096,
+      1,
+      37,
+      7
+    ],
+    [
+      3,
+      10000,
+      2,
+      120,
+      19
+    ],
+    [
+      4,
+      2,
+      0,
+      3,
+      3
+    ],
+    [
+      4,
+      20,
+      0,
+      5,
+      3
+    ],
+    [
+      4,
+      81,
+      0,
+      7,
+      3
+    ],
+    [
+      4,
+      256,
+      1,
+      33,
+      9
+    ],
+    [
+      4,
+      4096,
+      1,
+      49,
+      9
+    ],
+    [
+      4,
+      10000,
+      1,
+      54,
+      9
+    ],
+    [
+      8,
+      2,
+      0,
+      3,
+      3
+    ],
+    [
+      8,
+      20,
+      0,
+      5,
+      3
+    ],
+    [
+      8,
+      81,
+      0,
+      7,
+      3
+    ],
+    [
+      8,
+      256,
+      0,
+      9,
+      3
+    ],
+    [
+      8,
+      4096,
+      1,
+      97,
+      17
+    ],
+    [
+      8,
+      10000,
+      1,
+      107,
+      17
+    ]
+  ],
+  "abstractResetCountermodels": [
+    {
+      "startParameter": 16777216,
+      "logLengthPolynomialDegree": 2,
+      "availableSteps": 17,
+      "remainingParameter": 16777080,
+      "remainingShare": "2097135/2097152"
+    },
+    {
+      "startParameter": 16777216,
+      "logLengthPolynomialDegree": 4,
+      "availableSteps": 33,
+      "remainingParameter": 16776952,
+      "remainingShare": "2097119/2097152"
+    },
+    {
+      "startParameter": 16777216,
+      "logLengthPolynomialDegree": 8,
+      "availableSteps": 65,
+      "remainingParameter": 16776696,
+      "remainingShare": "2097087/2097152"
+    },
+    {
+      "startParameter": 4294967296,
+      "logLengthPolynomialDegree": 2,
+      "availableSteps": 22,
+      "remainingParameter": 4294966944,
+      "remainingShare": "134217717/134217728"
+    },
+    {
+      "startParameter": 4294967296,
+      "logLengthPolynomialDegree": 4,
+      "availableSteps": 43,
+      "remainingParameter": 4294966608,
+      "remainingShare": "268435413/268435456"
+    },
+    {
+      "startParameter": 4294967296,
+      "logLengthPolynomialDegree": 8,
+      "availableSteps": 86,
+      "remainingParameter": 4294965920,
+      "remainingShare": "134217685/134217728"
+    },
+    {
+      "startParameter": 1099511627776,
+      "logLengthPolynomialDegree": 2,
+      "availableSteps": 27,
+      "remainingParameter": 1099511626912,
+      "remainingShare": "34359738341/34359738368"
+    },
+    {
+      "startParameter": 1099511627776,
+      "logLengthPolynomialDegree": 4,
+      "availableSteps": 54,
+      "remainingParameter": 1099511626048,
+      "remainingShare": "17179869157/17179869184"
+    },
+    {
+      "startParameter": 1099511627776,
+      "logLengthPolynomialDegree": 8,
+      "availableSteps": 107,
+      "remainingParameter": 1099511624352,
+      "remainingShare": "34359738261/34359738368"
+    },
+    {
+      "startParameter": 281474976710656,
+      "logLengthPolynomialDegree": 2,
+      "availableSteps": 33,
+      "remainingParameter": 281474976708544,
+      "remainingShare": "4398046511071/4398046511104"
+    },
+    {
+      "startParameter": 281474976710656,
+      "logLengthPolynomialDegree": 4,
+      "availableSteps": 65,
+      "remainingParameter": 281474976706496,
+      "remainingShare": "4398046511039/4398046511104"
+    },
+    {
+      "startParameter": 281474976710656,
+      "logLengthPolynomialDegree": 8,
+      "availableSteps": 129,
+      "remainingParameter": 281474976702400,
+      "remainingShare": "4398046510975/4398046511104"
+    },
+    {
+      "startParameter": 72057594037927936,
+      "logLengthPolynomialDegree": 2,
+      "availableSteps": 38,
+      "remainingParameter": 72057594037923072,
+      "remainingShare": "281474976710637/281474976710656"
+    },
+    {
+      "startParameter": 72057594037927936,
+      "logLengthPolynomialDegree": 4,
+      "availableSteps": 75,
+      "remainingParameter": 72057594037918336,
+      "remainingShare": "562949953421237/562949953421312"
+    },
+    {
+      "startParameter": 72057594037927936,
+      "logLengthPolynomialDegree": 8,
+      "availableSteps": 150,
+      "remainingParameter": 72057594037908736,
+      "remainingShare": "281474976710581/281474976710656"
+    }
+  ],
+  "exactRateExamples": [
+    {
+      "K": 4,
+      "nu": "1/8",
+      "betaLiteral": "15/16",
+      "etaLiteral": "1/15",
+      "betaProposed": "29/32",
+      "etaProposed": "3/29",
+      "scope": "parameters only; no external Lean proof modification"
+    },
+    {
+      "K": 8,
+      "nu": "1/12",
+      "betaLiteral": "23/24",
+      "etaLiteral": "1/23",
+      "betaProposed": "15/16",
+      "etaProposed": "1/15",
+      "scope": "parameters only; no external Lean proof modification"
+    },
+    {
+      "K": 16,
+      "nu": "1/16",
+      "betaLiteral": "31/32",
+      "etaLiteral": "1/31",
+      "betaProposed": "61/64",
+      "etaProposed": "3/61",
+      "scope": "parameters only; no external Lean proof modification"
+    },
+    {
+      "K": 256,
+      "nu": "1/32",
+      "betaLiteral": "63/64",
+      "etaLiteral": "1/63",
+      "betaProposed": "125/128",
+      "etaProposed": "3/125",
+      "scope": "parameters only; no external Lean proof modification"
+    }
+  ],
+  "M03FloorControls": [
+    {
+      "q": 1,
+      "powerOf2": 32,
+      "FBefore": 4,
+      "FAt": 5
+    },
+    {
+      "q": 2,
+      "powerOf2": 128,
+      "FBefore": 6,
+      "FAt": 7
+    },
+    {
+      "q": 3,
+      "powerOf2": 512,
+      "FBefore": 8,
+      "FAt": 9
+    },
+    {
+      "q": 4,
+      "powerOf2": 2048,
+      "FBefore": 10,
+      "FAt": 11
+    },
+    {
+      "q": 5,
+      "powerOf2": 8192,
+      "FBefore": 12,
+      "FAt": 13
+    }
+  ],
+  "scope": "independent elementary arithmetic checks, not replay external proof or quantitative extraction"
+}

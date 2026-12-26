@@ -1,0 +1,11 @@
+{
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "comparison_commit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "same_lexical_closure": true,
+  "upstream_source_modules": 4775,
+  "source_bytes": 58000646,
+  "external_dependency": "mathlib4 d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "files": 4779,
+  "manifest_sha256": "3312703367f18c236e2569c05aba2615864d11b305b5d54f0ef6e3a7c2fc56d1",
+  "scope": "Prepared immutable source replay subset, not a completed build. Upstream challenge file deliberately contains a placeholder, excluded from source proof audit. AuditConclusions imports actual upstream proof and prints both named theorem axioms; no new proof of upstream claim."
+}

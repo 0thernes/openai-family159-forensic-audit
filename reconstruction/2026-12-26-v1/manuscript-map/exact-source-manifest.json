@@ -1,0 +1,306 @@
+{
+  "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "objects": [
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/README.md",
+      "git_blob": "157e5c6a2f863adc4b99380fd1755a1f5af24695",
+      "sha256": "ce3cd0116f3551d0a48d4ebdb1f3ff2e7051bb18626a27882409970dfe7f3179",
+      "bytes": 610,
+      "lines": 18
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/figures/proof-route.tex",
+      "git_blob": "db27e71b2f81548dc1e31d5d00d83e6fdda64398",
+      "sha256": "c13317171b3e656f16be7f40f629961a49d48eec32efe5c4b163928fa627306c",
+      "bytes": 1462,
+      "lines": 35
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/00-preface.tex",
+      "git_blob": "5b9057dd8a8563410f0bd624f682eb895e4a2f4f",
+      "sha256": "bbca072e77bf86c2c5906664de81aff2cb876a412e63d4823d52a35ed22ee732",
+      "bytes": 3979,
+      "lines": 80
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/02-symbols.tex",
+      "git_blob": "b0ea107a7cd6a88f173fde51296a0da61323f626",
+      "sha256": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2",
+      "bytes": 54299,
+      "lines": 1198
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/03-shift.tex",
+      "git_blob": "cf323f16b8c15b541fc5636854d1368b79bfa885",
+      "sha256": "abd728db0b1a07e808eb53cf8c11c427070c7de53ad5bc248aa6eb47655c6294",
+      "bytes": 55727,
+      "lines": 1257
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/04-counting.tex",
+      "git_blob": "eb2bf3cf7a7de7ac1adf154bd694496ed3057c32",
+      "sha256": "44ea832ec760baea2acda8c8ebd80bb79790812dd505cf20b4f6672822731876",
+      "bytes": 31251,
+      "lines": 649
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/05-constrained.tex",
+      "git_blob": "fe92f7a4d7314aa72a89c2df67fcb805828333e5",
+      "sha256": "7431c3d4e8dd159e23749986ba08fde834dd1517604230f4108a6761c967f870",
+      "bytes": 41599,
+      "lines": 764
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/05-sampling.tex",
+      "git_blob": "349ce4df8f73ef04e8ea500733e77416df897231",
+      "sha256": "575de9cd0731a37e3a4f048f25ebc2037028b9f431761bb7280d79c77372c9f9",
+      "bytes": 50738,
+      "lines": 1006
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-cube.tex",
+      "git_blob": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+      "sha256": "0ffb36c5cb61dc766d7550b26facbdcbe9c11afd7df4b34b97698fd54297c8b6",
+      "bytes": 63755,
+      "lines": 1382
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-normalized-cube.tex",
+      "git_blob": "6857985cae7fa0859a2148bfb1e30d5c9d793aa7",
+      "sha256": "1be796bc33d47a0d1be506a43e7d20447d7c026ec5d06d04e787d7dc948cdb5f",
+      "bytes": 4694,
+      "lines": 87
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-transfer.tex",
+      "git_blob": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+      "sha256": "80204e0d8b6fa5354b820ab51a6724936c02e2a2fff40891256122f3588c41a5",
+      "bytes": 52909,
+      "lines": 1100
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/07-lifting.tex",
+      "git_blob": "481d05ad8a9f7d255c59d6125e1ba4b758295556",
+      "sha256": "17ae6215031100dff4831cca4bcf179be5801eb490cf5eb7f24bd3a9f2c0b2a4",
+      "bytes": 70743,
+      "lines": 1394
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/figures/patch-coordinates.tex",
+      "git_blob": "6e6eaaad7b432a3ca7e9f18c00e26a46ff1a9a86",
+      "sha256": "b3e786d71de3d051aba3ef58a9c860aeb3e09691025f552ae6aa257323e728c5",
+      "bytes": 1583,
+      "lines": 40
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/foundations.tex",
+      "git_blob": "1f80d358bfc05ef4bf86ba7e5fbf7f6ae358d39f",
+      "sha256": "6dfc9e3e3610c367eadeb72b618c8594b721b35ec51040fa62edd5d2a21cdf42",
+      "bytes": 320,
+      "lines": 10
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/main.tex",
+      "git_blob": "e5d5c684145d49916ff7d566d7dc7b99085aaded",
+      "sha256": "c9961320845d9c2c62e1385954ede23c7a76b3efb09d33333299d0b3eb8ac481",
+      "bytes": 1102,
+      "lines": 37
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/preamble.tex",
+      "git_blob": "fa79f3538128a9375475b5c7de379d4fb43f284b",
+      "sha256": "2ea7a2487ead82e89507287cd940038531cb1dd529644986a83649eaf7306e09",
+      "bytes": 1611,
+      "lines": 46
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/references.tex",
+      "git_blob": "cbde5a696900a24ddaff12656f1b2e5beba6994a",
+      "sha256": "6051cfa0264b25f9021c8206b6a694aae575185a7b0c0a1be9b0245f6053a05f",
+      "bytes": 11026,
+      "lines": 257
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/00-introduction.tex",
+      "git_blob": "f68b7a6a7c0e0a9a864de51b12aa8d952d05104b",
+      "sha256": "20254cf37d610fb72ee665eba6b82b8e182817796915b1a2d117f3ea622da5bd",
+      "bytes": 16672,
+      "lines": 343
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/01-setup.tex",
+      "git_blob": "9d6af736019f72b0504b97381a9037450e53b5b0",
+      "sha256": "21779431ceb2f34f1dbf591eb5d5b439cbcb331f764a80116df253f66a0f6dde",
+      "bytes": 18626,
+      "lines": 377
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/02-paths.tex",
+      "git_blob": "3d9b2e88db125082789f8a8f89bab1ef0858b0f1",
+      "sha256": "40fa2a7c7add31d275f50b421f76424bd7a1f8bd81f2041c674cea0d3354def2",
+      "bytes": 38893,
+      "lines": 794
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/03-major.tex",
+      "git_blob": "f5fb1f0fc428675386472cd4372e07c0e2acc50a",
+      "sha256": "30c496d6ea26bc596b8a57f19a82d49f6d7d8ef2db442fecab19bc67d8633395",
+      "bytes": 47555,
+      "lines": 929
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/03-relative-detection.tex",
+      "git_blob": "ca82af70203a4d9d18371266741b8b7210e658d9",
+      "sha256": "8d2e3250c411cd0350aa7d276a2ce7861971c5c885c34482dcb84c00c2caed33",
+      "bytes": 14527,
+      "lines": 325
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/04-return.tex",
+      "git_blob": "65e37879077e4c16d9a3375ba80b56e28c2ad44d",
+      "sha256": "bb35da0185cfc917de68f05843395771f3600624c0418b4a1926f3877a6ee76b",
+      "bytes": 33963,
+      "lines": 633
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/04-scalar.tex",
+      "git_blob": "3c4adab00ccdb05915f1f2200ffa1901df5892b9",
+      "sha256": "cb721b74e2b7ca1aa7ce7e8a252660cdac1fe6b002650dbefd3d93cc1eabfd13",
+      "bytes": 14750,
+      "lines": 299
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/05-ascent.tex",
+      "git_blob": "eb93f9e829c649b532e0601de7c5439d5f9b1f51",
+      "sha256": "1dc623c17b46984212fb987dca99f621469917b5c10900d3dd96a9b02d81542c",
+      "bytes": 29793,
+      "lines": 596
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/06-active.tex",
+      "git_blob": "ebbab61c2e3b662beafa0045aaa840e9316d8980",
+      "sha256": "fb5c99351c800dbb4c8bb47a7fd29afcfefddedff98481ef6a5f7673a2d90c65",
+      "bytes": 37215,
+      "lines": 746
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/07-extraction.tex",
+      "git_blob": "807467dbaf236244cf602f51e71a400a87790b7d",
+      "sha256": "95e6bec9676eed76af65259d41a56a8b4024c9db1713a92f4e711f813e41891e",
+      "bytes": 27569,
+      "lines": 535
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/08-iteration.tex",
+      "git_blob": "80e5e9e979e8ead009a575db351e38776b81adcd",
+      "sha256": "5d87d44a617bf5c7d527fab108cfbeb788cf4d3cee8c971360fbf07fddea3623",
+      "bytes": 22115,
+      "lines": 440
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/09-consequences.tex",
+      "git_blob": "5ff32f7128355f22921bf39cb12f9c4a0c141bf9",
+      "sha256": "26a94213179abae6df5bfcbaedde1f4222fee504dd4754cf3054c0120a7b1410",
+      "bytes": 7254,
+      "lines": 192
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf",
+      "git_blob": "491c9cdcb1ba3c9aa4e8054bd43fdbcf1e276d87",
+      "sha256": "481eaf7730dc4d581e5270cc4d514c6ee2ec386d5af643cf914e20b4d00c59be",
+      "bytes": 1510724,
+      "lines": null
+    },
+    {
+      "path": "LICENSE",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "lines": 201
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "git_blob": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "git_blob": "96a8aea368379c8c445bd622c6b98fde7659f45e",
+      "sha256": "b0848e3682e0e50761a717d4ea92a40321db8d695a22d3790b3e8b8b13814168",
+      "bytes": 20227,
+      "lines": 596
+    },
+    {
+      "path": "lean/docs/159.md",
+      "git_blob": "66ef29e1f3a887a47889812669e9b736c4294b94",
+      "sha256": "747337764c8eddc074ba0400f11389a4678a38c63c4c608ccec72c347f1f2ab5",
+      "bytes": 1035,
+      "lines": 17
+    },
+    {
+      "path": "lean/ComparatorChallenges/ErdosReciprocal.lean",
+      "git_blob": "746c77956e8e936da5df5ae00e815246cd05bcf0",
+      "sha256": "0df84b7d562a557f7bfc540d4c117f66c5352c564bf8e3b5f5f6d0d504ffbc3f",
+      "bytes": 626,
+      "lines": 36
+    },
+    {
+      "path": "lean/ComparatorChallenges/ErdosReciprocal.json",
+      "git_blob": "a45f490fd89777caab153921c84896d564f7b77f",
+      "sha256": "fc7ad13638f1f8aa6eca513e64c871a533a0b07a3b0eadd4ada0df6585eb4a2d",
+      "bytes": 344,
+      "lines": 14
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Main.lean",
+      "git_blob": "6eb0380a56083c87686d154c255ba8e22211ce4b",
+      "sha256": "381ddc525bb1dce23b1b99c94fbc890ba7f017fdeaa3b6ef9a95da1982507570",
+      "bytes": 8258,
+      "lines": 98
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Model.lean",
+      "git_blob": "156947ed5e96871e0d5eb7eba8293971cffc0d16",
+      "sha256": "35a9de981b6ca7c218f86848167e3c369d37474653f966a2c716bf822ff2101e",
+      "bytes": 1073,
+      "lines": 45
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Results/FullLibrary.lean",
+      "git_blob": "6de0a861532e0ac95a45aefb24d65a16c6639d65",
+      "sha256": "29e02a48040162c863b2739fb7e90dde4866faa6804ae4aa77be2ff8a5539cfb",
+      "bytes": 22787,
+      "lines": 302
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean",
+      "git_blob": "ca90287d54ff26e7a16e531b342974726f369327",
+      "sha256": "db1b84d9dfc899abaf754be06c83fe99bc999d29556b6d3ef431b3607c89d603",
+      "bytes": 1743,
+      "lines": 45
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/UniformRelativePatchSource.lean",
+      "git_blob": "fd3a2e4a24489c8e8c3f9b0c7f382189aac9fc84",
+      "sha256": "df57df35f6186e109d3b83e3b423ab6ff8bb61901fb5b292cea1f132bb5d2d55",
+      "bytes": 28171,
+      "lines": 561
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/PreparedRelativePositivePassage.lean",
+      "git_blob": "02e299ca9aceee95ada1301e4b6531a961f0118f",
+      "sha256": "4133401c2522464f9445bb54941697e554e1e6f46e9d21f62e7fa2961c1847e2",
+      "bytes": 43733,
+      "lines": 725
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/RelativePatchScalarBaseFin.lean",
+      "git_blob": "aa594eb92a09b586f3568673b6368cdae35a018c",
+      "sha256": "f9b72078095db3a3b14dc8a2421b3ecb51568e6d6062d0159294f86da2bcbb5c",
+      "bytes": 9183,
+      "lines": 149
+    }
+  ]
+}

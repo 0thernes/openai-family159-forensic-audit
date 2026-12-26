@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-26T01:24:40.090265+00:00",
+  "sourcePin": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "sourceFiles": 25,
+  "sameAsPriorPin": 25,
+  "sourceReceiptSha256": "7b28f5e3e22bac00262b1aec975462ae5ce156a24aced0016f263e32fb4fb54a",
+  "arithmeticReplaySha256": "734834effdfc7a60d3d6a86de816080003bfa93aa914b665debc037d98389942",
+  "ordinaryAndOptimizedArithmetic": "byte equal",
+  "scope": "source-bound outer rate reconstruction; no full external kernel replay or stronger rate theorem"
+}

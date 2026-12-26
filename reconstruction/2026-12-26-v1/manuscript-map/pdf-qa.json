@@ -1,0 +1,50 @@
+{
+  "pages": 7,
+  "pdf_sha256": "406a504b845e2b0db168e861d0668d8e76de951fa8e3f7c49c3e6e09d2888160",
+  "out_of_bounds_spans": [],
+  "uri_annotations": [
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/159.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/159.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Progressions/Model.lean",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean",
+    "https://github.com/0thernes/openai-family159-forensic-audit/tree/a8f4902eac83186ab174692eb96d4ad922983853"
+  ],
+  "overfull_hboxes": 0,
+  "rendered_pages": [
+    [
+      1,
+      306,
+      396
+    ],
+    [
+      2,
+      306,
+      396
+    ],
+    [
+      3,
+      306,
+      396
+    ],
+    [
+      4,
+      306,
+      396
+    ],
+    [
+      5,
+      306,
+      396
+    ],
+    [
+      6,
+      306,
+      396
+    ],
+    [
+      7,
+      306,
+      396
+    ]
+  ]
+}
