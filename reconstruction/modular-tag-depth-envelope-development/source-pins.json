@@ -1,0 +1,36 @@
+{
+  "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-transfer.tex",
+  "blob": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+  "sha256": "80204e0d8b6fa5354b820ab51a6724936c02e2a2fff40891256122f3588c41a5",
+  "anchors": [
+    "cube:modular-decay",
+    "cube:tag-gap",
+    "cube:modular-fourier-tail",
+    "cube:modular-exceptions",
+    "cube:slot-recovery",
+    "cube:forecast"
+  ],
+  "source_lines": [
+    191,
+    239,
+    250,
+    261,
+    329,
+    332,
+    542,
+    660,
+    794,
+    856
+  ],
+  "predecessors": {
+    "conductor-depth-positive-marginal": {
+      "manifest": "dc95418d36e50a398735e60f16d807d5b9e93b2a4fd0312108a26ddf11008f0d",
+      "members": 8
+    },
+    "adaptive-atom-prime-support": {
+      "manifest": "fb7dce96c8b183d25b54aa5e131450d71b5809c3b35a5d321183636784cdcb75",
+      "members": 6
+    }
+  }
+}

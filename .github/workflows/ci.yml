@@ -29,3 +29,4 @@ jobs:
           python3 -B reconstruction/fresh-rank-rational-freeze-development/verify.py
           python3 -B reconstruction/conductor-depth-positive-marginal-development/verify.py
           python3 -B reconstruction/adaptive-atom-prime-support-development/verify.py
+          python3 -B reconstruction/modular-tag-depth-envelope-development/verify.py

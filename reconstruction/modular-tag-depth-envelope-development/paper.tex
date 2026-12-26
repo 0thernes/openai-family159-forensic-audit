@@ -1,0 +1,91 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry}
+\geometry{margin=.9in}
+\setlength{\emergencystretch}{3em}
+\title{A sharp tag-depth envelope for the modular Fourier gate in conditioned progression transfer}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\ORCID 0009-0006-8168-9648\thanks{AI-assisted research and internal mathematical checking.}}
+\date{26 December 2026}
+\newtheorem{theorem}{Theorem}
+\begin{document}
+\maketitle
+\begin{abstract}
+We sharpen the actual modular rank-to-Fourier implication in the September 23 quasipolynomial progression manuscript. An optimal maximum over usable degree tags yields an exact piecewise-linear depth envelope. It reduces the sufficient rank-decay demand and two conductor penalties without changing the conditional residue law or invoking extra independence. These are local mathematical refinements, not a complete quantitative density theorem or Lean formalization.
+\end{abstract}
+\section{Pinned interface and assumptions}
+Use the source at revision
+\begin{center}\texttt{3344da59991ed94f9ba711217b29c1d760badfa6}\end{center}
+file \texttt{foundations/06-transfer.tex}, lines 191--325 (modular rank and Fourier decay), 329--432 (modular exceptions), 539--594 (forecast cap and individual-order tail), 646--715 (comparison) and 727--836 (positive pruning and slot recovery). MSC2020: 11B25, 11L07, 11B30, 42A16. This proof uses the source's actual modular rank hypothesis, not merely a real rank or arbitrary correlated residue law.
+
+For $p^A$, write $a_h$ for the exact conductor exponent of the character on the polynomial-output tag of degree at most $h$ ($a_h=0$ for a trivial or absent tag). Put $a=\max_h a_h$. Let $b$ be the largest tested bad power depth, and let $e=v_p(D)$ be the prescribed input congruence depth. The leading homogeneous polynomials $H_h$ are independent of the inactive parameters. At every depth $b<B\le A$, each primitive row of $H_h$ satisfies the source's probability bound $p^{-CB}$ for the vanishing of its final linear coefficient after $h-1$ differences. The long inputs are uniform conditional on their prescribed coordinatewise residues modulo $p^{\min(e,A)}$. For several primes their joint law is the CRT product conditional on the \emph{same} inactive parameter. Neither arbitrary conditioning nor a tilted sampler follows from the proof.
+
+\section{The optimal usable tag}
+For each $1\le h\le s$, set
+\[
+ k_h=\max(e,a_{h+1},\ldots,a_s),\qquad B_h=a_h-hk_h,
+\]
+where the empty higher maximum is zero. Let
+\[
+ T=\max\bigl(\{0\}\cup
+       \{B_h/2^{h-1}:B_h>b\}\bigr).
+\]
+If $B_h>b\ge0$, then $k_h<a_h\le a\le A$. Project the uniform congruence law to modulo $p^a$ and partition into classes modulo $p^{k_h}$. Inside each class substitute $t=r+p^{k_h}x$; $x$ is uniform modulo $p^{a-k_h}$. Every higher-tag character is constant there, since its conductor divides $p^{k_h}$. The degree-$h$ homogeneous phase is exactly a primitive row of $H_h(x)$ divided by $p^{B_h}$. Lower tags and lower-degree terms do not affect the final linear coefficient. The inequality $B_h\le a-k_h$ ensures the differencing variables project uniformly modulo $p^{B_h}$. Taking $h-1$ Cauchy--Schwarz steps, then averaging the linear phase, bounds each class by $p^{-CB_h/2^{h-1}}$. For $h=1$ this is direct linear orthogonality. Averaging classes and maximizing the decay over usable tags therefore gives
+\begin{equation}
+ |\widehat d_p(\chi)|\le p^{-CT}.
+ \label{local}
+\end{equation}
+If there are no usable tags, this is the trivial bound. No class or primitive-row estimate at a bad depth is invoked.
+
+\begin{theorem}[Exact depth envelope]
+Put $F_s=\sum_{h=1}^s(h-1)!$ and $W_s=\sum_{h=1}^s2^{h-1}(h-1)!$.
+Then
+\begin{align}
+ a &\le s!e+\sum_{h=1}^s(h-1)!\max(b,\lfloor2^{h-1}T\rfloor),\label{exact}\\
+ T &\ge (a-s!e-F_sb)_+/W_s.\label{linear}
+\end{align}
+The integer-valued envelope in \eqref{exact} is optimal for full tag-depth vectors whose usable normalized depth is at most a given real $T\ge0$, provided the ambient depth $A$ is allowed large enough.
+\end{theorem}
+\begin{proof}
+Every $B_h$ is at most $c_h=\max(b,\lfloor2^{h-1}T\rfloor)$: this is true by definition for both eligible and ineligible tags. Define $M_{s+1}=e$ and $M_h=\max(e,a_h,\ldots,a_s)$. Then $M_h\le hM_{h+1}+c_h$ (also $h=1$), so expansion gives \eqref{exact}. Since $c_h\le b+2^{h-1}T$, \eqref{linear} follows. For sharpness of the depth-only envelope, take successively $a_h=hM_{h+1}+c_h$ from $h=s$ down to $1$. Thus $a_h\ge M_{h+1}$, and each $B_h=c_h$ either is at most $b$ or has normalized depth at most $T$. Here $a_1=M_1$ is the expanded upper bound. These nonnegative integral depths are realizable as character orders when every tag is present and $A\ge a_1$. No claim of saturation of Cauchy--Schwarz, actual modular rank probabilities or Fourier coefficients is made. For omitted tags set $a_h=0$; one may omit their factors entirely in the recursion for a tighter active-degree bound.
+\end{proof}
+For a given depth $a$ the sharp positive lower estimate on $T$ is obtained by the inverse monotone step envelope in \eqref{exact}: if its right side at $t$ is less than $a$, then $T>t$. The linear relaxation \eqref{linear} is enough for clean summable tails.
+
+\section{Sharper global Fourier constants}
+Set $P'=C/W_s$. The local bound and CRT multiplication yield
+\[
+ |\widehat d_z(\chi)|\le
+ (D_0^{F_s}D^{s!})^{P'}q^{-P'}
+ \quad(q=\text{exact character order}).
+\]
+The estimate is uniform in prescribed residues and inactive parameters; all pointwise bounds concern the actual positive rational density. At $b=e=0$ the local prefactor is 1. In output dimension $m$, there are at most $q^m$ characters of order $q$, hence for $P'>m+1$ the uniform absolute truncation tail past an integer $U\ge1$ is
+\[
+ \frac{(D_0^{F_s}D^{s!})^{P'}}{P'-m-1}U^{-(P'-m-1)}.
+\]
+For $P'\ge m+2$, each uncharged prime has sup-norm deviation at most $2p^{-2}$ by summing $\sum_{a\ge1}p^{a(m-P')}$, just as in the source. Its good-prime discount thus remains valid.
+
+The source constants are $P=C/(2^{2s}s!)$ and $P_1=4s C/2^s$. Since $W_s\le 2^{s-1}F_s\le 2^{s-1}s!$, the exponent $P'$ is strictly stronger at fixed $C$. Moreover $W_s\ge2^{s-1}(s-1)!$ and $F_s\le s!$ show both new prefactor powers $P'F_s$ and $P's!$ are at most $P_1/2$. With target $P'=m+2$, the sufficient rank demand is
+\[
+ C_{\rm new}=W_s(m+2),\qquad C_{\rm old}=2^{2s}s!(m+2).
+\]
+The source modular-exceptions lemma requires $J\ge\lceil2(C+m+10)/c_s\rceil$, $c_s=2^{1-s}$. It therefore accepts the smaller $C_{\rm new}$ directly, reducing this sufficient dedicated independent-block count, without changing $Q_s$ or the source pre-before-late order. For example $W_2=3$, $W_3=11$, $W_4=59$, compared with source factors 32,384,6144. This is a reduction of one sufficient structural block count, not of every block requirement or the actual optimized density exponent.
+
+\section{Positive retained-conductor substitution}
+After actual score transfer and good-prime pruning, keep the same conditional inactive averaging and the same already discounted target. In the notation of the positive-marginal predecessor, the modified weight is exactly
+\[
+K^\sharp(u)=\kappa G(u)\mathbb E_z\left[W(u,z)\prod_{p\ \mathrm{retained}}d^{[r_p]}_{p,z}(b(u))\right].
+\]
+The variable $z$ is averaged under the same actual conditional inactive law; no new $z$ is chosen or optimized. All caps and error estimates below are uniform in $u,z$, hence apply inside this unchanged averaging. Let $k$ retained primes remain, $d=P'-m\ge2$, and choose integers $E_b=\lceil P'F_s\rceil$, $E_e=\lceil P's!\rceil$. At retained prime $p$ let $L_p=p^{E_bb_p+E_e e_p}$ and $K_p=2L_p$. The positive density and each of its conditional expectations onto a lower prime-power quotient have sup norm at most $K_p$ (sum the Fourier series including the constant). Choose $K_*=\prod_pK_p=2^kD_0^{E_b}D^{E_e}$, or its larger full-prime-envelope value. With non-modular weight $L^1$ bound $B_*$ and certified positive score $S_0\ge s_0>0$, set $Z=\max(1,4k K_*B_*/s_0)$ for $k>0$. Define
+\[
+ r_p=\min\left(A_p,\left\lceil\frac{E_b}{d}\right\rceil b_p
+       +\left\lceil\frac{E_e}{d}\right\rceil e_p
+       +\lceil\log_p Z\rceil\right).
+\]
+Replace the density by its true conditional expectation onto residues modulo $p^{r_p}$. The result remains positive and is the exact polynomial-output marginal by projection of the conditional uniform input law. If $r_p=A_p$ no error occurs. Otherwise the absolute Fourier tail is at most $2L_pp^{-dr_p}\le2/Z$. The telescoping product bound, using cap $K_j\ge1$ for every unchanged or replaced factor, is at most $2k K_*/Z$. Multiplying by the no-modular $L^1$ bound loses at most $s_0/2$ of score. The $k=0$ case needs no change. Hence at the same target retain score at least $S_0/2$ and modulus dividing the original retained envelope, with
+\[
+ \log M\le\left\lceil E_b/d\right\rceil\log D_0+
+ \left\lceil E_e/d\right\rceil\log D+k\log Z+\sum_{p\ {\rm retained}}\log p .
+\]
+This plugs directly into the old positive slot-recovery proof: the late orientation height still enters only there. One may use the earlier adaptive actual atom modulus before pruning, further reducing $A_p$, but not abolish the earlier cutoff selection or assert an independently different sampler. No claim that every modulus is strictly reduced.
+
+\section{Boundaries}
+The local proof is source-specific and self-contained under the source modular-rank hypothesis. It neither proves that hypothesis for the actual constrained sampler nor validates the C1--C8 chain as a single uniform argument. It establishes no new numerical quasipolynomial exponent, no full density theorem, and no Lean replay. Exact finite controls audit the envelope, attained abstract depth vectors, coefficient comparisons, and integer conductor reserve. Source fingerprints are in the accompanying JSON; no source manuscript is reproduced.
+\end{document}

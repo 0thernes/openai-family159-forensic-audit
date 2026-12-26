@@ -1,0 +1,68 @@
+{
+  "modular-tag-depth-envelope": {
+    "included": {
+      "original-result.json": {
+        "change": "LF normalization; original source-checked result",
+        "original_name": "result.json",
+        "original_sha256": "f2cfb7be3ba7dd167b16126cb3e179bce0dad2d3e802796de5d59a97198e2283",
+        "sha256": "63afb2b5fcd0162ad83b8e86e11a82394962cdd2470a0a8dfd9a846015ecb513"
+      },
+      "paper.tex": {
+        "change": "LF normalization; explicit same-z conditional averaging editorial correction, inherited from predecessor; AI assistance attribution; unchanged mathematics",
+        "original_name": "paper.tex",
+        "original_sha256": "b66a3e59987356f51fb35294dd376d4ac5eb69f246c458b4af2b5043630db2d3",
+        "sha256": "258df3ff9eb420c7c37175053ebb452d73ae277b4ec4a338f5ae8584788e6ab0"
+      },
+      "source-pins.json": {
+        "change": "LF normalization; public source permalink coordinates and archival predecessor seals",
+        "original_name": "source-pins.json",
+        "original_sha256": "dbc73bd18577f79072b78b283eefdbf8a33c406d175f3dfffc6bd7db7b9bce71",
+        "sha256": "dbc73bd18577f79072b78b283eefdbf8a33c406d175f3dfffc6bd7db7b9bce71"
+      },
+      "verify-primary.py": {
+        "change": "portable arithmetic; optional exact Git source check; private predecessor manifests retained as metadata only, live count zero",
+        "original_name": "verify.py",
+        "original_sha256": "38271eb7971f2db47bf48ef653101444f6697036f528c46bf21a4173ef88af2f",
+        "sha256": "5ea1f23c6419603bebbd25e82e70c8229afff73fb676879e273109788f4af6c3"
+      }
+    },
+    "manifest_sha256": "c7823e70a40cff2ea5d4e0fe2ffa0ec963c319593dbfe47ea3d35217d1548cf9",
+    "original_members": {
+      "README.md": "c0adfcd571c7e821d62fe106959129fbb3590eb31a70da5913954baa46f3b7c7",
+      "paper.pdf": "8f55d1b3aaa9be6680ea76325064218b85f02abe326548dc3c983ad6b3c39f09",
+      "paper.tex": "b66a3e59987356f51fb35294dd376d4ac5eb69f246c458b4af2b5043630db2d3",
+      "result.json": "f2cfb7be3ba7dd167b16126cb3e179bce0dad2d3e802796de5d59a97198e2283",
+      "source-pins.json": "dbc73bd18577f79072b78b283eefdbf8a33c406d175f3dfffc6bd7db7b9bce71",
+      "tex.log": "f941105c04b738457089edda15e8793c3881bdba2acb27fc375e9d81775114b7",
+      "verify.py": "38271eb7971f2db47bf48ef653101444f6697036f528c46bf21a4173ef88af2f"
+    }
+  },
+  "modular-tag-depth-envelope-independent-review": {
+    "included": {
+      "INDEPENDENT-REVIEW.md": {
+        "change": "LF and BOM normalization; publication scope sentence and same-z editorial correction",
+        "original_name": "REVIEW.md",
+        "original_sha256": "0b550d20a95eeec23ae6ac2e619df5f4624f2b0a17e50ee78e2bd3be6aeab248",
+        "sha256": "7ab676d42b71e0659a2d9de7d5248f1e6e97fada71aa101237342745598decdd"
+      },
+      "independent-result.json": {
+        "change": "LF normalization; original exact source-checked independent result",
+        "original_name": "result.json",
+        "original_sha256": "847bb2ab1326c0e31c848d2ef61f301c695eeb3897a10604b653d5593b0efa05",
+        "sha256": "aead08158d569748968423384f93cafc5b16b8a13f567a3adba1acecd637d873"
+      },
+      "verify-independent.py": {
+        "change": "portable exact tests unchanged; optional pinned Git source instead of private source zip; private primary/predecessor member counts set to zero, original receipt retained",
+        "original_name": "verify.py",
+        "original_sha256": "ffc99a6f181e1f1486012ff9c7e05436241260fda562899eb7d6957942c31d39",
+        "sha256": "28bfb92787d6288b3d6ecc1da4b07ec06945e0182a2584066751af424c106c60"
+      }
+    },
+    "manifest_sha256": "d5fa9442719f0878a1c2c1e6934dbc0c4418313cc4101c5f88dcedbdb772d245",
+    "original_members": {
+      "REVIEW.md": "0b550d20a95eeec23ae6ac2e619df5f4624f2b0a17e50ee78e2bd3be6aeab248",
+      "result.json": "847bb2ab1326c0e31c848d2ef61f301c695eeb3897a10604b653d5593b0efa05",
+      "verify.py": "ffc99a6f181e1f1486012ff9c7e05436241260fda562899eb7d6957942c31d39"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "source_blob": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+  "source_verified": true,
+  "predecessor_members": 14,
+  "profile_cases": 313712,
+  "positive_T_cases": 84211,
+  "strict_envelope_cases": 313574,
+  "constructed_sharp_depth_vectors": 3696,
+  "small_exhaustive_optima": 60,
+  "constant_controls": 96,
+  "exception_block_table_m10": [
+    {
+      "s": 1,
+      "W_s": 1,
+      "F_s": 1,
+      "old_factor": 4,
+      "C_old": 48,
+      "C_new": 12,
+      "J_old": 136,
+      "J_new": 64
+    },
+    {
+      "s": 2,
+      "W_s": 3,
+      "F_s": 2,
+      "old_factor": 32,
+      "C_old": 384,
+      "C_new": 36,
+      "J_old": 1616,
+      "J_new": 224
+    },
+    {
+      "s": 3,
+      "W_s": 11,
+      "F_s": 4,
+      "old_factor": 384,
+      "C_old": 4608,
+      "C_new": 132,
+      "J_old": 37024,
+      "J_new": 1216
+    },
+    {
+      "s": 4,
+      "W_s": 59,
+      "F_s": 10,
+      "old_factor": 6144,
+      "C_old": 73728,
+      "C_new": 708,
+      "J_old": 1179968,
+      "J_new": 11648
+    },
+    {
+      "s": 5,
+      "W_s": 443,
+      "F_s": 34,
+      "old_factor": 122880,
+      "C_old": 1474560,
+      "C_new": 5316,
+      "J_old": 47186560,
+      "J_new": 170752
+    },
+    {
+      "s": 6,
+      "W_s": 4283,
+      "F_s": 154,
+      "old_factor": 2949120,
+      "C_old": 35389440,
+      "C_new": 51396,
+      "J_old": 2264925440,
+      "J_new": 3290624
+    }
+  ],
+  "conductor_tail_controls": 15552,
+  "uncapped_active": 1796,
+  "capped": 13756,
+  "negative_boundary_controls": 3,
+  "scope": "actual source modular rank/CRT hypotheses retained; sharp depth-only envelope, not Fourier sharpness or full source theorem/Lean"
+}

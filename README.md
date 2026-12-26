@@ -92,3 +92,7 @@ The [independently reviewed marginal refinement](reconstruction/conductor-depth-
 ## Adaptive atom-prime support development
 
 The [independently reviewed adaptive support refinement](reconstruction/adaptive-atom-prime-support-development/README.md) restricts the actual source model comparison to the LCM of used atom-component moduli, using the pre-existing uniform residual and good-path family. It preserves same shared inactive conditioning, original score and rank, and combines with positive conductor-depth marginals. Earlier Q testing and source comparison hypotheses remain necessary; no universal cost saving, integrated stronger theorem, new rate, Lean, DOI or release.
+
+## Modular tag-depth envelope development
+
+The [independently reviewed modular tag-depth envelope](reconstruction/modular-tag-depth-envelope-development/README.md) optimizes the actual source tag-depth Fourier implication and improves a sufficient dedicated modular-exception block count and retained-conductor budget under the same source rank and CRT law. The earlier model comparison and complete stronger density theorem remain distinct; no new Lean or release.
