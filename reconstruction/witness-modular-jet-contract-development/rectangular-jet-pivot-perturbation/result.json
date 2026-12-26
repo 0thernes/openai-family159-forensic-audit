@@ -1,0 +1,8 @@
+{
+  "checks": 8325,
+  "source_blobs": {
+    "foundations/06-cube.tex": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+    "foundations/06-normalized-cube.tex": "6857985cae7fa0859a2148bfb1e30d5c9d793aa7"
+  },
+  "status": "PASS finite tensor/right-inverse controls, no Lean"
+}

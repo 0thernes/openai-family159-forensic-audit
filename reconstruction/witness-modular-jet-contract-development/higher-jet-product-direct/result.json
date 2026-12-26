@@ -1,0 +1,8 @@
+{
+  "checks": 21552,
+  "source_blobs": {
+    "foundations/06-cube.tex": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+    "sections/02-paths.tex": "3d9b2e88db125082789f8a8f89bab1ef0858b0f1"
+  },
+  "status": "PASS finite algebraic controls, no Lean"
+}

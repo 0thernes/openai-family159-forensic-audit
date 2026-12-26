@@ -1,0 +1,16 @@
+# Witness depth, modular caps, rectangular jets and integrated contract map
+
+Reviewed source-specific analytical development dated 26 December 2026. Immutable source commit 3344da59991ed94f9ba711217b29c1d760badfa6. Four analytical addenda, one conditional source contract map and five independent reviews. Source object fingerprints and portable finite controls only; no original upstream files or protected source data distributed by this additive packet.
+
+- **Witness-depth cancellation:** actual original parent average, fixed inactive tuple, full prime-power witness depth, normalized continuous output density and complementary modular cap. Active/inactive normalization, Haar deck comparison and signed residue/CRT counting do not imply arbitrary postconditioning independence, and the actual finite residue law remains necessary.
+- **Complementary modular cap and spare smoothing:** source finite-residue approximation for the actual tilted ensemble, fixed inactive variables and reference independent free rows; high-tag/power selection, primitive row denominator, finite-group CS, modular product tails and q=0 independent spare-block smoothing. Actual unit-scale normalizations, source modular-law and independent ideal principal block hypotheses are indispensable. No full higher-jet or output-conditioned law follows.
+- **Higher principal jet blocks:** exact Boolean full selected coefficient extraction, independent principal block Fourier estimate, bounded rectangular domination, source scalar top-coefficient stepdrop and fixed resource order. Not arbitrary correlated blocks, normalized cube perturbations, image-lattice mask removal or full actual sampler.
+- **Rectangular jet pivot and joint C1 perturbation:** normalized actual variable-first conditioning, independent principal block directional small-ball, rectangular singular-value cutoff, boundary restoration and differential right inverse. Not a selected minor estimate after arbitrary output conditioning, not automatic joint sampler closure.
+- **Integrated contract map v2:** conditional C1–C8 dependency DAG. C8 fixed-depth outer iteration algebra is valid assuming preceding integrated contracts. C2 absolute gain/fresh rank and external inverse/converse, actual C3–C7 source reference/tilted laws, masks, positive pivot tests, original score/width budgets and integrated extraction remain distinct open inputs. No proof of the stronger manuscript single-log density theorem. The abstract DAG and 42 archived predecessor manifest fingerprints are included, not all private dependencies. The private full map replay checked 42 manifests and 136 member visits (133 distinct); the portable replay does not reproduce that private inventory or infer closure from hashes.
+
+The optional source-aware verifier reads exact pinned Git blobs only from an authorized local upstream repository; it does not redistribute them or launch Lean. Default portable replay checks five finite arithmetic fixtures (110,320 exact controls in total), manifest metadata and source IDs; no fresh proof, new numerical result, registry decision, or release/DOI. The current named upstream double-log result, stronger single-log manuscript statement and selected reciprocal-sum comparator remain distinct.
+
+Run:
+
+    python -B verify.py
+    python -B verify.py --upstream /path/to/authorized/local/openai/math

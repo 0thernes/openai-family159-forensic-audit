@@ -1,0 +1,8 @@
+{
+  "status": "PASS scoped analytic",
+  "source_manifest": "11aee010d938d1456daddf4b9a736fe6ccf24ae605362872b3974cc65e05a294",
+  "source_members": 3,
+  "primary_controls": 44222,
+  "independent_shifted_grid_controls": 600,
+  "independent_nonuniform_CRT_controls": 300
+}

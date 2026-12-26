@@ -1,0 +1,11 @@
+{
+  "primary": "8f184d48804593500c5c05e2a4ca694b27fc82374171962e5430bcf059c4adc3",
+  "members": 3,
+  "distinct_predecessor_manifests": 42,
+  "member_hash_visits": 136,
+  "distinct_members": 133,
+  "source_blobs": 6,
+  "primary_finite_controls": 12611,
+  "replay_result_byte_equal": true,
+  "status": "PASS conditional composition only"
+}

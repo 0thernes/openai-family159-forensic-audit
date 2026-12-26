@@ -14,3 +14,5 @@ The offline checks make no network requests. A new survey needs independently id
 
 ## Further conditional contracts
 The selected-plane, active field, linear real-minor, pivot-bias budget, and graded-partner continuation maintains actual source premises and unresolved interfaces. Finite exact replay verifies the stated arithmetic only, and offline source object metadata is not a substitute for optional pinned upstream source inspection. Positive joint pivot tests, actual sampler uniformity, and full integrated single-log proof remain open in this reconstruction; no new Lean or external acceptance.
+
+The integrated contract map v2 public evidence contains an abstract DAG and archived predecessor fingerprints, not every private proof. The 42-manifest private audit and six-source-object private replay are distinct from portable arithmetic. No source-specific uniformity after arbitrary output conditioning, automatic positive pivot/gain or complete stronger single-log proof is inferred.

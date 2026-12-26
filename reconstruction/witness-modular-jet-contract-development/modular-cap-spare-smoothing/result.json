@@ -1,0 +1,9 @@
+{
+  "checks": 23610,
+  "source_blobs": {
+    "foundations/06-transfer.tex": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+    "sections/02-paths.tex": "3d9b2e88db125082789f8a8f89bab1ef0858b0f1",
+    "sections/04-return.tex": "65e37879077e4c16d9a3375ba80b56e28c2ad44d"
+  },
+  "status": "PASS; finite algebraic controls only"
+}

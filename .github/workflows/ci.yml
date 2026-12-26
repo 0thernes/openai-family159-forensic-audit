@@ -24,3 +24,4 @@ jobs:
           python3 -B reconstruction/general-stepdrop-square-development/verify.py
           python3 -B reconstruction/joint-coarea-conditional-generator-development/verify.py
           python3 -B reconstruction/selected-active-kernel-joint-development/verify.py
+          python3 -B reconstruction/witness-modular-jet-contract-development/verify.py
