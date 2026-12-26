@@ -1,0 +1,4 @@
+'Family159ResetBridge.tail_excess_le_support' depends on axioms: [propext, Quot.sound]
+'Family159ResetBridge.period_mass_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family159ResetBridge.square_reset_no_constant_fraction' does not depend on any axioms
+'Family159ResetBridge.reset_product_three_halves' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -8,6 +8,8 @@ This repository preserves a December 2026 static audit of [OpenAI's mathematical
 
 The [versioned reconstruction companion](reconstruction/2026-12-26-v1/README.md) adds an original manuscript map, exact pinned source/dependency locators, outer-rate reconstruction, portable source replays, and a minimal Lean replay plan. It preserves the frozen historical receipt and does not claim a completed upstream Lean build or official comparator replay.
 
+The [v2 recurrence companion](reconstruction/2026-12-26-v2/README.md) adds a scoped sharp independent-linear reset obstruction, matching power-scale construction, conditional iteration-potential analysis, a three-page proof appendix, and an independently replayed finite audit with tightened maximum assertions. It does not refute the manuscript or establish a stronger unconditional density theorem.
+
 ## What Family 159 selects
 
 For fixed $k\ge3$, write $r_k(N)$ for the largest size of a subset of $\{1,\dots,N\}$ containing no $k$-term arithmetic progression of positive common difference. The receipt distinguishes three statements.

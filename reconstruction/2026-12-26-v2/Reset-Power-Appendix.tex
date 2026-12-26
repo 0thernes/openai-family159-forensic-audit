@@ -1,0 +1,96 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+\title{The sharp power scale for independent linear scored resets\\ A scoped Family 159 recurrence appendix}
+\author{Independent 0thernes research audit}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+An ordinary progression reset can lose a power of the interval length even for a rank-one linear score with bounded parameters. We construct an exact obstruction and prove a matching order of magnitude for independent linear torus patches. A separate conditional potential calculation explains how a double-logarithmic descent might be strengthened without changing its resource exponents. The examples do not assume progression-free input, do not refute the manuscript's retained triangular geometry, and do not establish a stronger unconditional density theorem.
+\end{abstract}
+
+\section{Exact ordinary-reset obstruction}
+Let $\|x\|$ denote distance to the nearest integer. Define the elevated length of $f:[0,N)\cap\mathbb Z\to[0,1]$ at target $b$ to be the largest length of a positive-step progression in that interval on which the average of $f$ exceeds $b$.
+
+\begin{theorem}
+For every prime $M\ge17$, set $N=M^2$ and
+\[
+ A(n)=\max(0,1-8\|n/M\|),\qquad
+ f(n)=\mathbf 1_{\{\|n/M\|\le1/8\}}.
+\]
+The rank-one linear torus patch $A$ is $8$-Lipschitz, takes values in $[0,1]$, and
+$N^{-1}\sum_{n<N}(f(n)-1/2)A(n)\ge1/64$. The elevated length at $b=1/2$ is exactly $M$.
+\end{theorem}
+\begin{proof}
+The support has $a=2\lfloor M/8\rfloor+1$ residues and $3a\le M$. Wherever $A$ is positive, $f=1$. At least $M/16$ residues have distance at most $1/16$ and hence $A\ge1/2$. Uniform residue counts on $[0,M^2)$ yield the score bound.
+
+If a positive step $q$ is not divisible by $M$, its residues run in cycles of period $M$. For a progression of length $\ell=tM+r$, $0\le r<M$, the number of support hits is at most $ta+\min(a,r)$. If $\ell\ge M$, then $t\ge1$ and
+\[
+ 2(ta+\min(a,r))-\ell
+ \le t(2a-M)+a\le(1-t)a\le0.
+\]
+There is therefore no strictly elevated progression of length at least $M$ in this case. If $M\mid q$, then $q\ge M$ and $\ell\le M$ by the interval length. The progression $0,M,\dots,(M-1)M$ is fully supported and attains $M$.
+\end{proof}
+
+\begin{remark}
+The ratio $M/N=1/M$ tends to zero despite fixed rank, degree, Lipschitz bound, positive score lower bound and bounded density parameter. A universal estimate of elevated length at least $N\exp(-F)$ for a finite loss $F$ depending only on these bounded resources is impossible. This statement applies to arbitrary bounded $f$ with a score, not to the narrower AP-free setting. It does not contradict a power-scale reset theorem.
+\end{remark}
+
+\section{Matching independent-linear power scale}
+\begin{theorem}
+For fixed $d\ge1$, let
+$A(n)=\Phi(n\alpha+\beta\pmod{\mathbb Z^d})$,
+where $\Phi:\mathbb T^d\to[0,1]$ is $L$-Lipschitz in the max circle metric.
+Suppose $f:[0,N)\cap\mathbb Z\to[0,1]$, $b\in[0,1]$, and
+$N^{-1}\sum_{n<N}(f(n)-b)A(n)\ge\sigma>0$.
+There is a progression of average $f>b$ and length at least
+\[
+ T=\left\lfloor
+ \left(\frac{\sigma N}{4(5(L+1)/\sigma)^d}\right)^{1/(d+1)}
+ \right\rfloor
+\]
+whenever $T\ge1$.
+\end{theorem}
+\begin{proof}
+Here $\sigma\le1$. Choose $Q_0=\lceil4(L+1)T/\sigma\rceil$.
+The ceiling is at most $5(L+1)T/\sigma$. Pigeonhole on $Q_0^d+1$ translates in $Q_0^d$ equal cubes gives $1\le q\le Q_0^d$ with $\max_i\|q\alpha_i\|\le1/Q_0$. On any $q$-step block of length $T$, patch variation from its first value is at most
+$L(T-1)/Q_0\le\sigma/4$.
+
+Partition the interval by residues modulo $q$ into complete length-$T$ blocks and fewer than $qT$ remaining points. Our choice ensures $qT\le\sigma N/4$. If every complete block had average $f\le b$, subtracting its constant initial patch value would upper-bound its contribution to the score sum by $\sigma T/4$: the constant part is nonpositive and the remaining per-point contribution is at most $\sigma/4$. The remainder contributes at most $\sigma N/4$. The sum would thus be at most $\sigma N/2$, a contradiction.
+\end{proof}
+
+For the matching obstruction in rank $d$, choose $d$ distinct primes $p_i$ between $M$ and $2^d M$ using successive Bertrand intervals. Put $Q=\prod_i p_i$ and $N=QM$. The product patch $A(n)=\prod_i\max(0,1-8\|n/p_i\|)$ and the intersection of their support indicators give a Lipschitz bound $8d$ and score at least $\frac12(1/32)^d$ by CRT. A step missing a prime has elevated length smaller than that prime by the rank-one cycle argument; a step divisible by all primes has length at most $M$. Thus the worst-case order of elevated length for this independent linear class is $N^{1/(d+1)}$, with constants depending on the fixed parameters. No matching result for dependent triangular patches or higher degrees is asserted.
+
+\section{Conditional potential refinement}
+Consider scalar descent with parameter $p$, log-log length budget $Y$, and fixed exponents $0\le\mu<\nu\le1/4$. Assume for all sufficiently large $p$ the available transition gives
+\[
+ p'\le p-cp^\nu,\qquad p'+1\le p,\qquad
+ Y'\ge Y-L_0-Cp^\mu\log(2+p),
+\]
+with fixed $c>0$, $L_0,C\ge0$. Assume the transition can be applied at the revised invariant threshold, with resource requirements of order at most $p^{1/4}\log(2+p)$ plus $p^\mu\log(2+p)$, and that an appropriate fixed-density terminal exclusion is available.
+
+\begin{proposition}
+Under these stated transition and terminal assumptions, a potential
+$F(p)=B p^{a}\log(2+p)$, $a=1+\mu-\nu$, suffices for the log-log descent. The corresponding formal inversion has the scale
+$\exp[-c'(\log\log N/\log(2+\log\log N))^{1/a}]$ for the normalized density.
+\end{proposition}
+\begin{proof}
+For large $p$, $p-cp^\nu\ge p/2$, and $a\in[3/4,1)$. On the interval $[p-cp^\nu,p]$ the derivative satisfies
+$F'(t)\ge(Ba/2)p^{a-1}\log(2+p)$.
+Integrating and using monotonicity gives
+\[
+ F(p)-F(p')\ge (Bac/2)p^\mu\log(2+p).
+\]
+Choose $B$ to pay the full transition loss for large $p$. Since $a>\max(\mu,1/4)$, the potential also dominates the assumed resource threshold. With a sufficient constant terminal reserve, the invariant $F(p)+C_0\le Y$ is preserved; each transition decreases $p$ by at least one, so the assumed terminal exclusion gives a contradiction. Inverting $Y<F(p)+C_0$ for large $Y$ gives $p\ge c'(Y/\log(2+Y))^{1/a}$, and density is at most $\exp(2-p)$ for the stated density parameter convention.
+\end{proof}
+
+This derivation is conditional. In the pinned Lean proof the invariant uses exponent $1-(\nu-\mu)/2$ and its source-existence and terminal lemmas must be rethreaded before the refined potential becomes a theorem of the actual density argument. It remains a double-log scale, not a single-log quasipolynomial rate.
+
+\section{Evidence and scope}
+The source pin is \href{https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6}{OpenAI math, 3344da59}. See the companion source notes for exact path anchors. The accompanying enhanced verifier checks twelve source SHA-256 and Git blob SHA-1 pins, all 5,839,855 finite progression counts for four primes, exact maximal lengths, three CRT product checks, 120 rational Dirichlet controls and 168 triangular recurrence controls. Its tightened maximum assertions match the original numerical outputs. The preserved local Lean log proves four integer-arithmetic primitives only. The full upstream Lean build, real patch embedding, conditional revised invariant and official comparator are not verified by this appendix. The manuscript's retained triangular polynomial-cell mechanism and the selected reciprocal-sum theorem are distinct from the generic plain-progression reset obstruction.
+\end{document}

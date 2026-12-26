@@ -1,0 +1,35 @@
+{
+  "original_manifest_sha256": "22487b819b9b91a9c5149b1290f1b3ce689093277fb390b1184ce985dde8ccd9",
+  "files": [
+    {
+      "path": "SOURCE-NOTES.md",
+      "original_sha256": "745b9a36b3992f428f516421b0b88e7cc60a7c174a87826f0d6100256bef9935",
+      "public_sha256": "a2b2a9f2c63117a4a1e1c7619f1ddae5d3d78a5a454a13c5eff322324b2106eb",
+      "change": "CRLF/EOF normalization with original hash"
+    },
+    {
+      "path": "ResetPrimitives.lean",
+      "original_sha256": "e90157c41c8885a0533ba3d32a906fdb5798285949d58a9e550abcd33e075eb9",
+      "public_sha256": "13ca7351232ca94f730cadf08d0df52bcf5f870bdc1e989be60210eeb2f5adc8",
+      "change": "CRLF/EOF normalization with original hash"
+    },
+    {
+      "path": "lean-replay.log",
+      "original_sha256": "1dd3207ff15df3cf1a951eb687045bee453d04eb7d023625c526f95c83e199ae",
+      "public_sha256": "8965859c9beee1aa3052b5b2bd4e8ca96c76ffd91ae8b8332e9f28a629f7a01a",
+      "change": "CRLF/EOF normalization with original hash"
+    },
+    {
+      "path": "ORIGINAL-RESULT.json",
+      "original_sha256": "4755541ca6524d275404b80be53b30efc207279452aeb18f639d82c4f67862a2",
+      "public_sha256": "44cd176fbac8915524536676fefe0db013bbbfccc51a49dd3ce6d4c87827db52",
+      "change": "CRLF/EOF normalization with original hash"
+    },
+    {
+      "path": "verify.py",
+      "original_sha256": "23a5e4106f6a8ce1b6f20761638d5795c5e7e5d966762febaa6e6f07d952e197",
+      "public_sha256": "6fdc87af5adce3fb1aa2cce62882b4225f7841db3e4006985afeca1ec6f5da26",
+      "change": "portable CLI, exact expected Git blob and SHA256 checks, stronger per-AP maximum and witness assertions, preserve original result and write separate replay receipt"
+    }
+  ]
+}

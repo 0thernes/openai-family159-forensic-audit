@@ -1,0 +1,28 @@
+{
+  "pages": 3,
+  "pdf_sha256": "d1d26ac83f1c31a108da69789a17e5ed65530aa31b6e3543b34cff3ed7097227",
+  "out_of_bounds_spans": [],
+  "rendered_pages": [
+    [
+      1,
+      306,
+      396
+    ],
+    [
+      2,
+      306,
+      396
+    ],
+    [
+      3,
+      306,
+      396
+    ]
+  ],
+  "uri_annotations": [
+    "https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6"
+  ],
+  "overfull_hboxes": 0,
+  "embedded_files": 0,
+  "scope": "Source-bound analytic appendix; cached TeX compile and page bounds checks, not Lean replay."
+}

@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "sources": [
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/01-setup.tex",
+      "blob": "9d6af736019f72b0504b97381a9037450e53b5b0",
+      "sha256": "21779431ceb2f34f1dbf591eb5d5b439cbcb331f764a80116df253f66a0f6dde"
+    },
+    {
+      "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/08-iteration.tex",
+      "blob": "80e5e9e979e8ead009a575db351e38776b81adcd",
+      "sha256": "5d87d44a617bf5c7d527fab108cfbeb788cf4d3cee8c971360fbf07fddea3623"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Dynamics/PatchIterationBudget.lean",
+      "blob": "1c9d72a2d086aabc2a7c48c75db7af5652b3de4d",
+      "sha256": "c33339473445b227631c604ed68a9f7f94ae90f627d0f3342f92af75d1c3ec02"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Dynamics/ResourceControlledPatchReset.lean",
+      "blob": "5c7a022621e45e49dae7126df11fee3b001fc747",
+      "sha256": "34b272925cf59b4c3378086d11047cfe1ba53bf647e749c89d8307634d4d0378"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Polynomial/SlicedPolynomialPatchReset.lean",
+      "blob": "b2e858414638b39397612832e6a7a8f3d294d8b3",
+      "sha256": "b1f1c4835e3ab40359e2cf166d703cd1f9349b655178ba43033fa17b51c81ec3"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Polynomial/PolynomialProductReset.lean",
+      "blob": "154478b7bb7053d061814ce9897c0ab61b990ac7",
+      "sha256": "b2032bb602f060a84fc36ab7d5681978471758ba2ef17b4a50decae192482539"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Polynomial/PolynomialPatchDensityIncrement.lean",
+      "blob": "50e8c924c348fe80df4ac755fc4529b39987ce94",
+      "sha256": "ef0d3537a4a25ea43df1275cfaf4e073d13b1f0aedfbf9b8b4b4671e9fb42af2"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Sampling/ScoredPatchDensityStep.lean",
+      "blob": "a6f7ea21c55e2a7a28e89d6ddd9785f3c59b37ad",
+      "sha256": "016e5e6c91d35ea0f78b946fba9648b492c6a7dfb015a6111553537989057281"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/UniformRelativePatchSource.lean",
+      "blob": "fd3a2e4a24489c8e8c3f9b0c7f382189aac9fc84",
+      "sha256": "df57df35f6186e109d3b83e3b423ab6ff8bb61901fb5b292cea1f132bb5d2d55"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Probability/DensityBoundFromInvariant.lean",
+      "blob": "94d8d98803989ba5a97c7e355651cafe4b8062e8",
+      "sha256": "60af7f97aa4f6dd3b07fad6832f0039313f1a8ff9b20b69f3fd23b37c5ec3451"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Probability/RelativeSourceDensityParameter.lean",
+      "blob": "bcb4c8eafd7b37db67f8269e8dadca6caff84e76",
+      "sha256": "72bb5da184b4acf018b55450e9afc148e56c46c3deb129e235b3acd7c768a182"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/Progressions/Estimates/AmplificationFinalCostGrowth.lean",
+      "blob": "9c2ff2520bd4e8bf145750b785627403fdb3d255",
+      "sha256": "4c4c60d4f3dd89d53cb833820a0bf7aebeb5e3782a3e9ae1faed9356a7b79dac"
+    }
+  ],
+  "rank1_exact": [
+    {
+      "M": 17,
+      "N": 289,
+      "density": "5/17",
+      "patch_mean": "37/289",
+      "score": "37/578",
+      "max_elevated_AP": 17,
+      "APs_tested": 305502
+    },
+    {
+      "M": 19,
+      "N": 361,
+      "density": "5/19",
+      "patch_mean": "47/361",
+      "score": "47/722",
+      "max_elevated_AP": 19,
+      "APs_tested": 491249
+    },
+    {
+      "M": 23,
+      "N": 529,
+      "density": "5/23",
+      "patch_mean": "67/529",
+      "score": "67/1058",
+      "max_elevated_AP": 23,
+      "APs_tested": 1108525
+    },
+    {
+      "M": 31,
+      "N": 961,
+      "density": "7/31",
+      "patch_mean": "121/961",
+      "score": "121/1922",
+      "max_elevated_AP": 31,
+      "APs_tested": 3934579
+    }
+  ],
+  "rank_d_CRT": [
+    {
+      "primes": [
+        17,
+        19
+      ],
+      "N": 5491,
+      "period": 323,
+      "score": "1739/208658",
+      "density": "25/323",
+      "length_bound": "304/3"
+    },
+    {
+      "primes": [
+        19,
+        23
+      ],
+      "N": 8303,
+      "period": 437,
+      "score": "3149/381938",
+      "density": "25/437",
+      "length_bound": "368/3"
+    },
+    {
+      "primes": [
+        17,
+        23,
+        31
+      ],
+      "N": 206057,
+      "period": 12121,
+      "score": "299959/293837282",
+      "density": "175/12121",
+      "length_bound": "496/3"
+    }
+  ],
+  "dirichlet_exact_controls": 120,
+  "triangular_recurrence_round_controls": 168,
+  "scope": "arbitrary scored independent linear patches; analytic sharp reset-power obstruction; conditional arithmetic refinements, not new AP-free density theorem or manuscript refutation"
+}
