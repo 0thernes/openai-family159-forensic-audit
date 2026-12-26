@@ -11,3 +11,6 @@ The [original scanner](audit_family159.py) strips text following a line comment 
 The [original manifest](https://github.com/0thernes/openai-family159-forensic-audit/blob/999d7cacdd06f273f1a35ceeb26d5d72b969e52f/CHECKSUMS.sha256) recorded a CRLF hash for the JSON. Converting the tracked LF bytes to CRLF reproduces that digest. The current manifest uses the tracked LF file unchanged. Its integrity depends on obtaining a trusted revision. Matching the two PDF copies establishes byte equality only.
 
 The offline checks make no network requests. A new survey needs independently identified source revisions, a separate output location and a review of the scanner's hard-coded interpretations. A fresh Lean verification would also require the pinned dependencies, builds and inspection of the exact declarations and their axioms.
+
+## Further conditional contracts
+The selected-plane, active field, linear real-minor, pivot-bias budget, and graded-partner continuation maintains actual source premises and unresolved interfaces. Finite exact replay verifies the stated arithmetic only, and offline source object metadata is not a substitute for optional pinned upstream source inspection. Positive joint pivot tests, actual sampler uniformity, and full integrated single-log proof remain open in this reconstruction; no new Lean or external acceptance.

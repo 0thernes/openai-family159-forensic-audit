@@ -1,0 +1,7 @@
+{
+  "status": "PASS scoped analytical",
+  "source_manifest": "38a2824cdb3d7afe74227ea37b207fa099b2dc3e6b3abb96b010b98610cde933",
+  "source_members": 3,
+  "primary_replay_controls": 191097,
+  "independent_fractional_jitter_controls": 500
+}

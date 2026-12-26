@@ -73,3 +73,6 @@ Erdős #3. Erdős #142 remains open.
 ## Development clarification (not a release)
 
 The rational-quotient metric development note's phrase "full rank use empty P" has been corrected to full **row** rank (surjectivity onto the ambient target). A full-column-rank rectangular matrix may require a nonempty annihilator. The independent review explicitly gives the counterexample and verifies the existing pivot formula; original manifest/member digests and the one corrected public copy are recorded in the development provenance. This does not alter historical papers, source archives, registry receipts or upstream declarations. Conditional reconstruction coverage is not a complete independent theorem or Lean replay.
+
+## Selected-plane and active/partner scope clarification
+Normalized source selected-plane counting includes full-column-rank V only. The linear kernel-minor estimate does not replace the independent integer cokernel or nonlinear block estimates. Joint graded fast image after quotient is (U+L0)/L0, not U/L0 under an unproved inclusion. Field meshes apply to the fixed short source path-index menu, not arbitrary simultaneous adaptive labels. Prior released claims remain unchanged.

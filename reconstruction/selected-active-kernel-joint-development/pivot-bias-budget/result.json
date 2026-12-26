@@ -1,0 +1,9 @@
+{
+  "checks": 37472,
+  "source_blobs": {
+    "sections/06-active.tex": "ebbab61c2e3b662beafa0045aaa840e9316d8980",
+    "sections/04-return.tex": "65e37879077e4c16d9a3375ba80b56e28c2ad44d",
+    "sections/04-scalar.tex": "3c4adab00ccdb05915f1f2200ffa1901df5892b9"
+  },
+  "status": "PASS; finite controls only"
+}

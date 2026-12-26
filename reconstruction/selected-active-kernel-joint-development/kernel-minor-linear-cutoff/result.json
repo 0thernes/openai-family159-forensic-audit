@@ -1,0 +1,55 @@
+{
+  "checks": 191097,
+  "exact_grid_diagnostics": [
+    {
+      "L": 1,
+      "total": 81,
+      "singular": 33,
+      "abs_det_le_1": 73
+    },
+    {
+      "L": 2,
+      "total": 625,
+      "singular": 129,
+      "abs_det_le_1": 233
+    },
+    {
+      "L": 3,
+      "total": 2401,
+      "singular": 289,
+      "abs_det_le_1": 521
+    },
+    {
+      "L": 4,
+      "total": 6561,
+      "singular": 545,
+      "abs_det_le_1": 905
+    },
+    {
+      "L": 5,
+      "total": 14641,
+      "singular": 833,
+      "abs_det_le_1": 1449
+    },
+    {
+      "L": 6,
+      "total": 28561,
+      "singular": 1313,
+      "abs_det_le_1": 2057
+    },
+    {
+      "L": 7,
+      "total": 50625,
+      "singular": 1729,
+      "abs_det_le_1": 2857
+    },
+    {
+      "L": 8,
+      "total": 83521,
+      "singular": 2369,
+      "abs_det_le_1": 3753
+    }
+  ],
+  "source_blob": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+  "method": "integer perturbation and enumeration, no formal Lean"
+}

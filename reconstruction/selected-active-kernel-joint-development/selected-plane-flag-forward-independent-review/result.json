@@ -1,0 +1,7 @@
+{
+  "status": "PASS scoped analytic",
+  "source_manifest": "cfc1116a24d05a43804631ac84b61c95d85d4ea17471a4cfc9f484708ca7f3c3",
+  "source_members": 3,
+  "primary_controls": 102193,
+  "independent_actual_linear_and_score_controls": 1430
+}

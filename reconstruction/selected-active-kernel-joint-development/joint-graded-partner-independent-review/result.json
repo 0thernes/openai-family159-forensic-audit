@@ -1,0 +1,8 @@
+{
+  "status": "PASS scoped analytical",
+  "source_manifest": "61cd1de3e6b6c3ce2102cc737af0b8dfc086e94b717d50b32c87779d400a8139",
+  "source_members": 3,
+  "primary_controls": 12801,
+  "independent_all_F2cube_subspace_triples": 586,
+  "independent_L0_not_subset_U_cases": 330
+}

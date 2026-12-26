@@ -1,0 +1,7 @@
+{
+  "status": "PASS scoped analytical",
+  "source_manifest": "846fb23e707594e865aa4f9a211a32cb7ec474d40de9bc660a64269f8b2a5184",
+  "source_members": 3,
+  "primary_controls": 4601,
+  "new_class3_grid_conjugation_congruence_controls": 600
+}

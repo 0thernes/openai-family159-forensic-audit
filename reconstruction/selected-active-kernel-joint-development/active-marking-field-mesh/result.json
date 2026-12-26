@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source_objects": {
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/06-active.tex": {
+      "git_blob": "ebbab61c2e3b662beafa0045aaa840e9316d8980",
+      "sha256": "fb5c99351c800dbb4c8bb47a7fd29afcfefddedff98481ef6a5f7673a2d90c65"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/07-extraction.tex": {
+      "git_blob": "807467dbaf236244cf602f51e71a400a87790b7d",
+      "sha256": "95e6bec9676eed76af65259d41a56a8b4024c9db1713a92f4e711f813e41891e"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/07-lifting.tex": {
+      "git_blob": "481d05ad8a9f7d255c59d6125e1ba4b758295556",
+      "sha256": "17ae6215031100dff4831cca4bcf179be5801eb490cf5eb7f24bd3a9f2c0b2a4"
+    }
+  },
+  "checks": {
+    "deep_right_grid": 500,
+    "kernel_congruence": 500,
+    "period": 500,
+    "ordered_factor": 500,
+    "fiber_product": 500,
+    "graded_kernel_lift": 500,
+    "offspace": 500,
+    "extension": 500,
+    "weight": 500,
+    "negative": 1,
+    "stochastic": 100
+  },
+  "total": 4601,
+  "scope": "exact finite Heisenberg/deep grid/congruence/fiber/mesh/weight and stochastic tests; not global marking proof or Lean"
+}

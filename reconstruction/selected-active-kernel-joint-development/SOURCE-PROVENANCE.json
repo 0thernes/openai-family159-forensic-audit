@@ -1,0 +1,302 @@
+{
+  "active-marking-field-mesh": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "2b8636cc10d700d0ac8c1e4efa102446d4cc627ffaccdeb5d3a107119a546908",
+        "sha256": "d02fd1e868a3e308c5e7469a1ca54e5c394982606709952dc51fb5c181919110"
+      },
+      "result.json": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "5ca74bcdedc4673236f0788bd29592da3891ea4bce1e2cc33c3deb38df8e4cd3",
+        "sha256": "c5b37472082c3e76cb7099420a5011dba4fde1cff2c1629b263d3a438ef0c1fb"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "offline immutable-source metadata; no source object check",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "57373042be7b7b46349d9422d7e6dff4521ff327a9524e83125af339266f675a",
+        "sha256": "b4a9a81a52e07a7a9e00effa877e2266a1b519a1a21e1cf3518a5bf2d8f5be73"
+      },
+      "verify.py": {
+        "changes": [
+          "portable source path via FAMILY159_UPSTREAM",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "57373042be7b7b46349d9422d7e6dff4521ff327a9524e83125af339266f675a",
+        "sha256": "2e9d5eb7ff7af090eb87bc1676a7d132bbbf7cedc2a60d8027b7dc2aba93eac7"
+      }
+    },
+    "manifest_sha256": "846fb23e707594e865aa4f9a211a32cb7ec474d40de9bc660a64269f8b2a5184",
+    "original_members": {
+      "README.md": "2b8636cc10d700d0ac8c1e4efa102446d4cc627ffaccdeb5d3a107119a546908",
+      "result.json": "5ca74bcdedc4673236f0788bd29592da3891ea4bce1e2cc33c3deb38df8e4cd3",
+      "verify.py": "57373042be7b7b46349d9422d7e6dff4521ff327a9524e83125af339266f675a"
+    },
+    "original_upstream_and_offline_replay": "PASS exact result object"
+  },
+  "active-marking-field-mesh-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "00e3c6d639d2ac5038594894139d9c1c7b8465b1350fe412490fb61732b33af4",
+        "sha256": "00e3c6d639d2ac5038594894139d9c1c7b8465b1350fe412490fb61732b33af4"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "3723828cf404751f4844641a74304609d63a02356376022c09b1ee70921892a3",
+        "sha256": "3723828cf404751f4844641a74304609d63a02356376022c09b1ee70921892a3"
+      }
+    },
+    "manifest_sha256": "cb517f51c14046066defdff23caac28256ad79dcf9c555cce68def04c5e822f2",
+    "original_members": {
+      "README.md": "00e3c6d639d2ac5038594894139d9c1c7b8465b1350fe412490fb61732b33af4",
+      "result.json": "3723828cf404751f4844641a74304609d63a02356376022c09b1ee70921892a3"
+    }
+  },
+  "joint-graded-partner": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "22dd678efbc1af2bc18167a003dd75b1ce35958b80adad7c5afe3f7a572b1493",
+        "sha256": "0f1bb92a61f583970338edf9dfa1980a62958eb53bc80d662dcd975a2254935e"
+      },
+      "result.json": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "b5ef0c03a0660edd36fcc537fcf4f90058e215c7ddccb498382a9359094fb4d9",
+        "sha256": "87b7b73a7fbc3a2bb70285925ee0d81b3ae721135679edaa53bccb334a70ade2"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "offline immutable-source metadata; no source object check",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "183960e147f8874647abeda4c4dc584653319c12e343a9420b2f2bedf51c9d24",
+        "sha256": "4c8a0276e745d451e207d7013cf4272dfbf7d8cbc9dc0f47da9132da0dccdbae"
+      },
+      "verify.py": {
+        "changes": [
+          "portable source path via FAMILY159_UPSTREAM",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "183960e147f8874647abeda4c4dc584653319c12e343a9420b2f2bedf51c9d24",
+        "sha256": "d04c9054854f227390854a645003d9aaeab230293ef341ef75c740c1af51385a"
+      }
+    },
+    "manifest_sha256": "61cd1de3e6b6c3ce2102cc737af0b8dfc086e94b717d50b32c87779d400a8139",
+    "original_members": {
+      "README.md": "22dd678efbc1af2bc18167a003dd75b1ce35958b80adad7c5afe3f7a572b1493",
+      "result.json": "b5ef0c03a0660edd36fcc537fcf4f90058e215c7ddccb498382a9359094fb4d9",
+      "verify.py": "183960e147f8874647abeda4c4dc584653319c12e343a9420b2f2bedf51c9d24"
+    },
+    "original_upstream_and_offline_replay": "PASS exact result object"
+  },
+  "joint-graded-partner-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "5aacf0ffe0a563f31c714c61b134834809283c3c59ec39780f013a5d12bb76ed",
+        "sha256": "5aacf0ffe0a563f31c714c61b134834809283c3c59ec39780f013a5d12bb76ed"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "79f6ed0616cd47f417f837b8cd674e648fac9d9adffc1606221f8502a36a364a",
+        "sha256": "79f6ed0616cd47f417f837b8cd674e648fac9d9adffc1606221f8502a36a364a"
+      }
+    },
+    "manifest_sha256": "902694c7b86a418b77b1ecf67a111f7a8a2f17933a03bd4d1476f51068618ffd",
+    "original_members": {
+      "README.md": "5aacf0ffe0a563f31c714c61b134834809283c3c59ec39780f013a5d12bb76ed",
+      "result.json": "79f6ed0616cd47f417f837b8cd674e648fac9d9adffc1606221f8502a36a364a"
+    }
+  },
+  "kernel-minor-linear-cutoff": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "e5cef9cc602fd39701c8f29b3a2a39852a9824c351bd7b638f570100224f2909",
+        "sha256": "20babf6b42f1d478b771cda8584bc164aa8f58d19f81a3a92934815e4dde0633"
+      },
+      "result.json": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "17c2650fcc1567623840971530f91fc4c703e44e44eed12733807764b3279d44",
+        "sha256": "ee3d7b32d5d3073b97d100ff2bdafa11163f1520f6ee322bc79730aedce64f92"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "offline immutable-source metadata; no source object check",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "e26f832813c71c72b6d376c5e355214988a2d9e7c5ab28d1c55f1d92602a80a6",
+        "sha256": "bda4ea3becd85a6c7c2ff1c074e66ba5aa3cf74005e75ba550b807846270f1c4"
+      },
+      "verify.py": {
+        "changes": [
+          "portable source path via FAMILY159_UPSTREAM",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "e26f832813c71c72b6d376c5e355214988a2d9e7c5ab28d1c55f1d92602a80a6",
+        "sha256": "1aaa9179a3bf1256cead2a01fb04ef579c5336d56ad75a3301aa6973c55f2d03"
+      }
+    },
+    "manifest_sha256": "38a2824cdb3d7afe74227ea37b207fa099b2dc3e6b3abb96b010b98610cde933",
+    "original_members": {
+      "README.md": "e5cef9cc602fd39701c8f29b3a2a39852a9824c351bd7b638f570100224f2909",
+      "result.json": "17c2650fcc1567623840971530f91fc4c703e44e44eed12733807764b3279d44",
+      "verify.py": "e26f832813c71c72b6d376c5e355214988a2d9e7c5ab28d1c55f1d92602a80a6"
+    },
+    "original_upstream_and_offline_replay": "PASS exact result object"
+  },
+  "kernel-minor-linear-cutoff-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "d30f344facf02a448c11683d1d86afc2584d004424024655a995454f6fadac3f",
+        "sha256": "d30f344facf02a448c11683d1d86afc2584d004424024655a995454f6fadac3f"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "afca338beb2546fa017ef0c7090d194830275f8a775cb0324791a64d176dfd1f",
+        "sha256": "afca338beb2546fa017ef0c7090d194830275f8a775cb0324791a64d176dfd1f"
+      }
+    },
+    "manifest_sha256": "7f455fc7aca11816c9f645747e44373151b1049b186c7e7a32d56f52658df543",
+    "original_members": {
+      "README.md": "d30f344facf02a448c11683d1d86afc2584d004424024655a995454f6fadac3f",
+      "result.json": "afca338beb2546fa017ef0c7090d194830275f8a775cb0324791a64d176dfd1f"
+    }
+  },
+  "pivot-bias-budget": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "ce88ef2c67727762f8e706c6ea6e4c056ad6fa9c4e726652c93e8c6b1d064ac2",
+        "sha256": "f664c2e00f7342eef55ad3888d97f4783af37455c05e9d282cf30dbcbb87e3f9"
+      },
+      "result.json": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "eab010a9f51d98383b9eab38c51d849e4040656b9bf7954918cef7b5a4c2b73a",
+        "sha256": "90c2999471e464058fa307c24585d6b095a7ef7d85684864e7e8b35dbb052de3"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "offline immutable-source metadata; no source object check",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "09e126ce2336d65a92860f1c67d12680583334a9a49edcf87f7850c77c57de4e",
+        "sha256": "5d2610d2b9e0d808a1d8ca44f610adba5f63759d1ce2bf6f28e2b4951197291b"
+      },
+      "verify.py": {
+        "changes": [
+          "portable source path via FAMILY159_UPSTREAM",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "09e126ce2336d65a92860f1c67d12680583334a9a49edcf87f7850c77c57de4e",
+        "sha256": "e08b5b724ecf6d9b38ec0b3789b2aac572e214d1fb401254620eecbc55860ed4"
+      }
+    },
+    "manifest_sha256": "09f8024160eeca08fe0f179e91619165a6a8675ef0e465a69c40f5066c7f2681",
+    "original_members": {
+      "README.md": "ce88ef2c67727762f8e706c6ea6e4c056ad6fa9c4e726652c93e8c6b1d064ac2",
+      "result.json": "eab010a9f51d98383b9eab38c51d849e4040656b9bf7954918cef7b5a4c2b73a",
+      "verify.py": "09e126ce2336d65a92860f1c67d12680583334a9a49edcf87f7850c77c57de4e"
+    },
+    "original_upstream_and_offline_replay": "PASS exact result object"
+  },
+  "pivot-bias-budget-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "63681f2de3cca37163050e6d9df61b599d4cf575bd3b4ce2dbf6ed3b2ecea4f1",
+        "sha256": "63681f2de3cca37163050e6d9df61b599d4cf575bd3b4ce2dbf6ed3b2ecea4f1"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "b51a68da1e7b49548c8b8c4dcd0a87c4b790e3f8f2a211a1028462bd09e164a7",
+        "sha256": "b51a68da1e7b49548c8b8c4dcd0a87c4b790e3f8f2a211a1028462bd09e164a7"
+      }
+    },
+    "manifest_sha256": "8fd5f9f30e8fd6d34197f4d67a8ff8e041f4d68ab8463d053c92a5e63e6fbbcd",
+    "original_members": {
+      "README.md": "63681f2de3cca37163050e6d9df61b599d4cf575bd3b4ce2dbf6ed3b2ecea4f1",
+      "result.json": "b51a68da1e7b49548c8b8c4dcd0a87c4b790e3f8f2a211a1028462bd09e164a7"
+    }
+  },
+  "selected-plane-flag-forward": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "601525c8e37fc9501eb95054debe33dc28982f1382946c8abbbc3f8460907bc5",
+        "sha256": "fb2d91bf4d6af65d3166a9ac6e65a342f1eaa88c8855b67df0206b1fc9ba9f68"
+      },
+      "result.json": {
+        "changes": [
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "272de47f6204ed5899078642fc16460d2951db896796098d401c879d850937b8",
+        "sha256": "ae8935adca6730a45fb41d1d79cf62861b9d438979788c023d0537fe6f26ec04"
+      },
+      "verify-offline.py": {
+        "changes": [
+          "offline immutable-source metadata; no source object check",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "42a95d9871c20339f0bea0d381261eace75d49311ecd2710693de1da71e9e879",
+        "sha256": "93dfd34e961ac47e1fa1ed49b963de9d3cceb0e90fbe0063c9c2e720beee75e9"
+      },
+      "verify.py": {
+        "changes": [
+          "portable source path via FAMILY159_UPSTREAM",
+          "UTF8 LF normalization"
+        ],
+        "original_sha256": "42a95d9871c20339f0bea0d381261eace75d49311ecd2710693de1da71e9e879",
+        "sha256": "be22eb77bc177a044df965d84d1598e8be885b204af05736c80795aa1beef6f8"
+      }
+    },
+    "manifest_sha256": "cfc1116a24d05a43804631ac84b61c95d85d4ea17471a4cfc9f484708ca7f3c3",
+    "original_members": {
+      "README.md": "601525c8e37fc9501eb95054debe33dc28982f1382946c8abbbc3f8460907bc5",
+      "result.json": "272de47f6204ed5899078642fc16460d2951db896796098d401c879d850937b8",
+      "verify.py": "42a95d9871c20339f0bea0d381261eace75d49311ecd2710693de1da71e9e879"
+    },
+    "original_upstream_and_offline_replay": "PASS exact result object"
+  },
+  "selected-plane-flag-forward-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "2f45a440b9b341a72e97da860b2c1b0b5cdd02ed0c5f587ad58f9291f441d259",
+        "sha256": "2f45a440b9b341a72e97da860b2c1b0b5cdd02ed0c5f587ad58f9291f441d259"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "7db0442c96ae29b9c0ad538f64f37f16bc0c0933a66a981b8a9fa2e239138ab0",
+        "sha256": "7db0442c96ae29b9c0ad538f64f37f16bc0c0933a66a981b8a9fa2e239138ab0"
+      }
+    },
+    "manifest_sha256": "d76b0aafdc79138d4ed9a81537b9c689e2f045919646538e902188a469cc4c9f",
+    "original_members": {
+      "README.md": "2f45a440b9b341a72e97da860b2c1b0b5cdd02ed0c5f587ad58f9291f441d259",
+      "result.json": "7db0442c96ae29b9c0ad538f64f37f16bc0c0933a66a981b8a9fa2e239138ab0"
+    }
+  }
+}

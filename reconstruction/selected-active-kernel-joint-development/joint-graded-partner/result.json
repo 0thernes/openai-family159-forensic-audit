@@ -1,0 +1,9 @@
+{
+  "checks": 12801,
+  "L0_not_subset_of_U_examples": 191,
+  "source_blobs": {
+    "sections/06-active.tex": "ebbab61c2e3b662beafa0045aaa840e9316d8980",
+    "foundations/02-symbols.tex": "b0ea107a7cd6a88f173fde51296a0da61323f626"
+  },
+  "status": "PASS; finite controls only"
+}

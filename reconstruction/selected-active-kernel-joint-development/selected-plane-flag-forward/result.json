@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source_objects": {
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/04-scalar.tex": {
+      "git_blob": "3c4adab00ccdb05915f1f2200ffa1901df5892b9",
+      "sha256": "cb721b74e2b7ca1aa7ce7e8a252660cdac1fe6b002650dbefd3d93cc1eabfd13"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/04-return.tex": {
+      "git_blob": "65e37879077e4c16d9a3375ba80b56e28c2ad44d",
+      "sha256": "bb35da0185cfc917de68f05843395771f3600624c0418b4a1926f3877a6ee76b"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/07-extraction.tex": {
+      "git_blob": "807467dbaf236244cf602f51e71a400a87790b7d",
+      "sha256": "95e6bec9676eed76af65259d41a56a8b4024c9db1713a92f4e711f813e41891e"
+    }
+  },
+  "checks": {
+    "concentration": 800,
+    "formal_jacobian": 38,
+    "hensel": 8,
+    "origin_bijection": 100892,
+    "mixed_center": 54,
+    "proportional": 200,
+    "forward": 200,
+    "negative": 1
+  },
+  "total": 102193,
+  "scope": "exact selected-plane constants, formal Jacobian/Hensel and finite-ring section controls, center mixing and forward recurrence; not full theorem or Lean"
+}
