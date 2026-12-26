@@ -1,0 +1,37 @@
+{
+  "schema": "cube-comparison-independent-review-v1",
+  "source_manifest": "6584f0b5d9988acc1493a2bb8ef27b29a1066b1ba46c9ded3dfb5c661d24a49e",
+  "source_objects": {
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-cube.tex": {
+      "git_blob": "81c4c28d0812f30a334e8eb3df2563fb792aba24",
+      "sha256": "0ffb36c5cb61dc766d7550b26facbdcbe9c11afd7df4b34b97698fd54297c8b6"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-normalized-cube.tex": {
+      "git_blob": "6857985cae7fa0859a2148bfb1e30d5c9d793aa7",
+      "sha256": "1be796bc33d47a0d1be506a43e7d20447d7c026ec5d06d04e787d7dc948cdb5f"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/05-constrained.tex": {
+      "git_blob": "fe92f7a4d7314aa72a89c2df67fcb805828333e5",
+      "sha256": "7431c3d4e8dd159e23749986ba08fde834dd1517604230f4108a6761c967f870"
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/02-paths.tex": {
+      "git_blob": "3d9b2e88db125082789f8a8f89bab1ef0858b0f1",
+      "sha256": "40fa2a7c7add31d275f50b421f76424bd7a1f8bd81f2041c674cea0d3354def2"
+    }
+  },
+  "original_copied_replay": "PASS",
+  "original_counts": {
+    "cover_checks": 24,
+    "image_mask_checks": 36,
+    "fiber_coarea_checks": 64,
+    "jet_inverse_checks": 144,
+    "jacobian_minor_checks": 9
+  },
+  "thin_slice_controls": 58,
+  "joint_count_controls": 10614,
+  "cover_identity_controls": 9990,
+  "wrong_cover_counterexamples": 80,
+  "cutoff_controls": 480,
+  "status": "PASS",
+  "scope": "conditional analytical review of cube comparison, no new Lean or global theorem"
+}

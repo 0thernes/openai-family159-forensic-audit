@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "incidence": 1533,
+    "normalization": 1568,
+    "flags": 6272,
+    "forward": 40,
+    "threshold": 435
+  }
+}

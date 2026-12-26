@@ -1,0 +1,25 @@
+import OAI.Combinatorics.Progressions.Model
+
+/-! Proposed target definitions only, deliberately distinct from the named
+upstream double-log theorem. This file has not been independently elaborated.
+No theorem or admitted proof is supplied. -/
+namespace OAI.Erdos3
+
+/-- Exact stronger single-log manuscript density statement. -/
+def SingleLogQuantitativeDensityBound (k : ℕ) : Prop :=
+  ∃ C c ε : ℝ, 0 < C ∧ 0 < c ∧ 0 < ε ∧
+    ∀ N : ℕ, 2 ≤ N →
+      (extremalNumber k N : ℝ) ≤ C * N * Real.exp (-c * (Real.log N) ^ ε)
+
+def SingleLogQuantitativeDensityTheorem : Prop :=
+  ∀ k : ℕ, 3 ≤ k → SingleLogQuantitativeDensityBound k
+
+/-- Equivalent density threshold in the same interval/AP convention. -/
+def SingleLogDensityThreshold : Prop :=
+  ∀ k : ℕ, 3 ≤ k → ∃ A : ℝ, 1 ≤ A ∧
+    ∀ (N : ℕ) (α : ℝ), 2 ≤ N → 0 < α → α ≤ 1 →
+      A * (2 + Real.log (1 / α)) ^ A ≤ Real.log N →
+      ∀ S : Finset ℕ, S ⊆ Finset.Icc 1 N → α * N ≤ S.card →
+        HasAP (S : Set ℕ) k
+
+end OAI.Erdos3

@@ -1,0 +1,124 @@
+{
+  "derived_controls": {
+    "origin": "general-stepdrop-square-uniformity/verify.py",
+    "original_sha256": "2524cf66d8e8f76828933f0d87ce2e0da907b460d3c331dfd85968a231c23978",
+    "scope": "extracted exact arithmetic only; original full source/blob/manifest replay verified separately",
+    "sha256": "43a7e2311e27b3c9c55e7c73bd33ef70a97caa802cc9d323c97b1cccad90af22"
+  },
+  "general-stepdrop-square-uniformity": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF and terminal blank-line normalization"
+        ],
+        "original_sha256": "fb0969739a9de677df2dd1889646b4b273f54fd0d138584f5eaa55dfa9934c11",
+        "sha256": "570bfb0a41cd90324638757a494dba9193702409d3c55547eae4c5350d903aa9"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF and terminal blank-line normalization"
+        ],
+        "original_sha256": "f460f10fa9e891e4d2aa45267fe195076c591561fd2b8033bf02b07d4495f281",
+        "sha256": "f9a14e0290931a0a48c9e95bff043657e8c387a750508d492ecfa475d624f617"
+      }
+    },
+    "original": {
+      "README.md": "fb0969739a9de677df2dd1889646b4b273f54fd0d138584f5eaa55dfa9934c11",
+      "result.json": "f460f10fa9e891e4d2aa45267fe195076c591561fd2b8033bf02b07d4495f281",
+      "verify.py": "2524cf66d8e8f76828933f0d87ce2e0da907b460d3c331dfd85968a231c23978"
+    },
+    "source_manifest_sha256": "3e62f1573ef96ffce9b7d1f7113bb420f3d640f9edaa35cadc9acdffc8fc61c5"
+  },
+  "general-stepdrop-square-uniformity-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF and terminal blank-line normalization"
+        ],
+        "original_sha256": "73ac2d43144d2fdf67f7dc19a4e9b317e427dbd8a6d17d0d0ca44a2a3c9d6a02",
+        "sha256": "7aa149b15409a0b69b2eb1792abba299d3c14f811d7f1c320819805ffc5a25dc"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF and terminal blank-line normalization"
+        ],
+        "original_sha256": "2da68487991e7389e0d84dd747f3aa0970dd8ae47adc9232128fc080e9377eec",
+        "sha256": "809d92f9a7d483f898b2b9556e1b718db68d94cc9b764ad467670ee85d3e7652"
+      }
+    },
+    "original": {
+      "README.md": "73ac2d43144d2fdf67f7dc19a4e9b317e427dbd8a6d17d0d0ca44a2a3c9d6a02",
+      "result.json": "2da68487991e7389e0d84dd747f3aa0970dd8ae47adc9232128fc080e9377eec",
+      "verify.py": "1f8c1eb84285676ac38ba4871b029669e8c4b9bf2e81815840aa5bd1cf0038be"
+    },
+    "source_manifest_sha256": "94596dce8a7d4d2cb298370f6abdb7cda3abcc0440bf0bbc175561984e3ae1d8"
+  },
+  "stepdrop-candidate-sampler-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "17480f668795f86347c154a13066ddb428da37d1cfb479b86f2dec82c24d5dbb",
+        "sha256": "17480f668795f86347c154a13066ddb428da37d1cfb479b86f2dec82c24d5dbb"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "e024f56cbc3b56a74433f888e8f8f036f066f9539171c270c9383875d192d750",
+        "sha256": "e024f56cbc3b56a74433f888e8f8f036f066f9539171c270c9383875d192d750"
+      }
+    },
+    "original": {
+      "README.md": "17480f668795f86347c154a13066ddb428da37d1cfb479b86f2dec82c24d5dbb",
+      "result.json": "e024f56cbc3b56a74433f888e8f8f036f066f9539171c270c9383875d192d750",
+      "verify.py": "2d93e0893cacd762866497ad3f101ec9b9b303f84a546e364fb91efc57b3541b"
+    },
+    "source_manifest_sha256": "e55aab48883512e28540fc3e6b7bc3f37de04275042788a0e5adddbd36ed8753"
+  },
+  "stepdrop-induction": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF and terminal blank-line normalization"
+        ],
+        "original_sha256": "9195dde3c015b2b96c4e2523e0b1aea93295e07ed5ae558990e74d4445dbca92",
+        "sha256": "cab549389303ca3db41cd90ec005c40236bc5f3f486152c111a197a976150ef6"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF and terminal blank-line normalization"
+        ],
+        "original_sha256": "64a6efaeb1e5e2344518d97349d4f921c258641a4f43f740de1902f105bb33e7",
+        "sha256": "cc720ff07b6a998a17a94b33e555b87896be92cd4d79b95fe41d5a6e0bcf3674"
+      }
+    },
+    "original": {
+      "README.md": "9195dde3c015b2b96c4e2523e0b1aea93295e07ed5ae558990e74d4445dbca92",
+      "result.json": "64a6efaeb1e5e2344518d97349d4f921c258641a4f43f740de1902f105bb33e7",
+      "verify.py": "17f54cdb93f8ca642acd7508c62305f1659f19aa6697d8746180aece47612209"
+    },
+    "source_manifest_sha256": "4a787dd3e796e24b4e035888a68e6e38bf57f4c72a07ab4da079eb869f4ab20a"
+  },
+  "stepdrop-lattice-extraction": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF and terminal blank-line normalization"
+        ],
+        "original_sha256": "74124876e891828762f432f897cfbbaf1e78cce4479a9874e1fdbdf5acc8657e",
+        "sha256": "02ebef184e4420a2d6e1984ad362467158f8d90edb5e3c07139f24044be99005"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF and terminal blank-line normalization"
+        ],
+        "original_sha256": "c761ad497bb7c9d015f4c942243ac6837b531cb141a3d3455364c1c6c705a5ae",
+        "sha256": "8ae80a8438ccb522eddac2c028252511b0e8587734e3a65f0b2722add5d3c2ae"
+      }
+    },
+    "original": {
+      "README.md": "74124876e891828762f432f897cfbbaf1e78cce4479a9874e1fdbdf5acc8657e",
+      "result.json": "c761ad497bb7c9d015f4c942243ac6837b531cb141a3d3455364c1c6c705a5ae",
+      "verify.py": "59cc1e90115bdb2a5bdf53fed2349c136d4ac4a3faa47519c230bfff5bdfc42a"
+    },
+    "source_manifest_sha256": "3ed184f4d5d990688d8201f95b71e34ea1ebf6dda5c60a842bcaa65f7375658f"
+  }
+}

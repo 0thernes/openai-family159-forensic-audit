@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "surplus": 1024,
+    "accum": 1024,
+    "regular_constants": 117,
+    "overlap": 1509
+  },
+  "proof_scope": "exact finite tests; analytic regularity existence is in README"
+}

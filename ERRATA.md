@@ -68,3 +68,8 @@ their equivalence or the stronger manuscript rate. The reciprocal-sum
 comparator is a separate theorem statement. The independent audit neither
 refutes the manuscript nor introduces an independent complete proof of
 Erdős #3. Erdős #142 remains open.
+
+
+## Development clarification (not a release)
+
+The rational-quotient metric development note's phrase "full rank use empty P" has been corrected to full **row** rank (surjectivity onto the ambient target). A full-column-rank rectangular matrix may require a nonempty annihilator. The independent review explicitly gives the counterexample and verifies the existing pivot formula; original manifest/member digests and the one corrected public copy are recorded in the development provenance. This does not alter historical papers, source archives, registry receipts or upstream declarations. Conditional reconstruction coverage is not a complete independent theorem or Lean replay.

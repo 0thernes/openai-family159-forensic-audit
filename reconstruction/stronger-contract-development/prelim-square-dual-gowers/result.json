@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "radix": 9604,
+    "cube": 363,
+    "cyclic": 52,
+    "square": 3125,
+    "separation": 1225
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "absolute-count-patch": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "8c67d4c44cf35783fc7af23030c21d4a4e86af9cb66e7d39a470ed26bb02cd4e",
+        "sha256": "37a2c87b4c615d8f55e3869508ed91416afc5540a40edf176d51b85915557dec"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "60372a2c2dff9a180e6f1169a6c0cedb566b1e8d31ad6f718ce53aa5cdd737e4",
+        "sha256": "4486b0634e5430c923ece42904dc7e8b1a0798020c2d8fa5e5327607ab2391ef"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "b3ec5fc0c4ddb8147d81f338cf8ae3485c98a2fa90d09d8277fe53bd160f6cbe",
+        "sha256": "4bd904d296f1f77e8e36d5da127d3e4cbc5d4d9761e5d3f74bed7fc65946dc29"
+      }
+    },
+    "members": {
+      "README.md": "8c67d4c44cf35783fc7af23030c21d4a4e86af9cb66e7d39a470ed26bb02cd4e",
+      "result.json": "60372a2c2dff9a180e6f1169a6c0cedb566b1e8d31ad6f718ce53aa5cdd737e4",
+      "verify.py": "b3ec5fc0c4ddb8147d81f338cf8ae3485c98a2fa90d09d8277fe53bd160f6cbe"
+    },
+    "source_manifest_sha256": "a7b286ef2f5b6cb4b4d59cbb65ccecf60c876c0a862db62175a4263eb684c266"
+  },
+  "active-extraction-forward-outer-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "c71077ace9b815526b8f481095f0185b710e9456440718e092c36dc11a489961",
+        "sha256": "c2e6179e3551825c209ff27b9282c69f60a35684f890fda35654b468d0de6555"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "9d3ca50acfb6f6f1d07c538158d7c7b05f74ee5e507de3db151c861a74df2817",
+        "sha256": "f51f45c6555781aa6cc2e0b0cf947402c22d69a67f2c43f994d2b1e98d338bcf"
+      }
+    },
+    "members": {
+      "README.md": "c71077ace9b815526b8f481095f0185b710e9456440718e092c36dc11a489961",
+      "result.json": "9d3ca50acfb6f6f1d07c538158d7c7b05f74ee5e507de3db151c861a74df2817",
+      "verify.py": "d7775f808a9c835d7b8a155507118f22a8688d573e5875af102fd2b4dd967ed8"
+    },
+    "source_manifest_sha256": "b5dc6828bb830fe414f82d4397c3696814b54f457ced0ca1d196899a65d8c107"
+  },
+  "active-marked-return": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "f38d0828a2df5281db7415a126f0fb1a7797768a7ce87a52a76e79a51948e68d",
+        "sha256": "6f6ec0382e180bba6e2a663c4655a0dddf4a767b9e22e75962daf125ced701b7"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "58bf2080ba3f443c1ba3a84d4e401bbc06e1dd2e6b6098c6b9ba3f0dfcbf6850",
+        "sha256": "d81093b96953cea0c0c811243583013d9d254f2117c323ded2e0667348e01062"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "12fadc2c9f5ab7947cb0ffa659b2fde58267e095132a3bf790b5024720478b67",
+        "sha256": "09245356f836691a889b27bdc792b5ffdf9afa6f2c82bbfd23fa08e7b000d7fa"
+      }
+    },
+    "members": {
+      "README.md": "f38d0828a2df5281db7415a126f0fb1a7797768a7ce87a52a76e79a51948e68d",
+      "result.json": "58bf2080ba3f443c1ba3a84d4e401bbc06e1dd2e6b6098c6b9ba3f0dfcbf6850",
+      "verify.py": "12fadc2c9f5ab7947cb0ffa659b2fde58267e095132a3bf790b5024720478b67"
+    },
+    "source_manifest_sha256": "effc7a8b750dfffede26c7a72fa091b3ce0d143654118d7922cc4266b4c3a61a"
+  },
+  "bohr-regularity-exact12": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "522c64f52d27f1be9eca78f9a6dec0fa0d226ee7bf8788dbfd053bb332611f20",
+        "sha256": "67e6e63c0f1af0cc5839932051f02b9abef02857033be60a370fd95c2ef3ca1c"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "e904a0049c95765b589cce51dd6309fb3965a8c59e2f339bfb9c8c2c623aada9",
+        "sha256": "7863320515a019aa852f7740544d95782734662e47316cf57b3dbd316a70ba2d"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "1a18ca3d21ca75a6ded309d89d9e5966d92f6c2717fd89a17c554f52a87ea6e3",
+        "sha256": "ec73c1e31cc6759e41558408d8550356edb5eeafaecdbfd0783d630dbe6dd2ff"
+      }
+    },
+    "members": {
+      "README.md": "522c64f52d27f1be9eca78f9a6dec0fa0d226ee7bf8788dbfd053bb332611f20",
+      "result.json": "e904a0049c95765b589cce51dd6309fb3965a8c59e2f339bfb9c8c2c623aada9",
+      "verify.py": "1a18ca3d21ca75a6ded309d89d9e5966d92f6c2717fd89a17c554f52a87ea6e3"
+    },
+    "source_manifest_sha256": "e617ea7a453782b5dc932f452ce5b9b05dbaede414e75c95abfddc4c63b53322"
+  },
+  "bohr-regularity-exact12-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "ed6477180110d4cc51dfea5f7904c50e758fb98a2226c1e56e68f4412a7f9cc5",
+        "sha256": "4394e222deca0c88ff42db760a160b00fbfc96581460cb2620231fdaf5dd3584"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "05080f2b705b93e6a033f1eeba3d6646b0f745c10cd05d26cdeabf808d281e90",
+        "sha256": "de3fb06016fd47eae0cd3ddbf216a0e6766f060f2b99f9e9c77ed3f55aeaaea6"
+      }
+    },
+    "members": {
+      "README.md": "ed6477180110d4cc51dfea5f7904c50e758fb98a2226c1e56e68f4412a7f9cc5",
+      "result.json": "05080f2b705b93e6a033f1eeba3d6646b0f745c10cd05d26cdeabf808d281e90",
+      "verify.py": "6ee6305fe892244a5c2797136a86b62466c6b4a3bf897fdab764212a8cb667b7"
+    },
+    "source_manifest_sha256": "1165470df3a723ffc165af63b0d13716906f7e01a4066eb0d302e6f6ee5ba6f6"
+  },
+  "conditioned-transfer-assembly": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "261d32982c76e68beb30868701f52201130c597527b82b73bb119422dcf87126",
+        "sha256": "773b23015cab9ee63fa92c71ad53d78f1d9bc0c44e063e7e6058e3f512fe5030"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "ed70e737a1b52372accbafd9cf1dd2c28c323b84342e633fe91067f2f4b207bf",
+        "sha256": "83d9ff7acb318dfe6ddf6d31afdada264c850d183172aa0fe66b050ea23afc1a"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "b19877c0330c89e159a37fadd8d0f2488386ccb46dab2ee5e2ec422ad6e6f228",
+        "sha256": "a2c4896d5058d721ac24869aec7dfac006a73083c46fac00caccd00c64822bca"
+      }
+    },
+    "members": {
+      "README.md": "261d32982c76e68beb30868701f52201130c597527b82b73bb119422dcf87126",
+      "result.json": "ed70e737a1b52372accbafd9cf1dd2c28c323b84342e633fe91067f2f4b207bf",
+      "verify.py": "b19877c0330c89e159a37fadd8d0f2488386ccb46dab2ee5e2ec422ad6e6f228"
+    },
+    "source_manifest_sha256": "cf80596f05c2e2ae40add37d4131b70ee0ff523604b9564efd462832022def8d"
+  },
+  "constrained-chart-modular": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "308945aa9fbe4ac307c1c58bfcb3cd57516309105e97d2acdd23df1a61c7b222",
+        "sha256": "077517763a043e4816538c884bb66aa00261ad8b349c7f7bec02b6b3e0b55860"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "dde3dcfe3284e1f4aeb8c1655d2122d8705aa8b480aca605fe97437492c4ba55",
+        "sha256": "87d4184ce776e129619cb08ebd046513032527a935564b3f04503f6a1e3495e9"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "138f8bc8bc958ca9d2248f91370f56125df4dcc17ea818817c77c74a76947acf",
+        "sha256": "86e4b27bc3fe675d869774efa5282e26b7addd4367359511d550e9b776362fd7"
+      }
+    },
+    "members": {
+      "README.md": "308945aa9fbe4ac307c1c58bfcb3cd57516309105e97d2acdd23df1a61c7b222",
+      "result.json": "dde3dcfe3284e1f4aeb8c1655d2122d8705aa8b480aca605fe97437492c4ba55",
+      "verify.py": "138f8bc8bc958ca9d2248f91370f56125df4dcc17ea818817c77c74a76947acf"
+    },
+    "source_manifest_sha256": "db509118628482faaff612c75182d9a5c4577595d00e5dccd36446624c826188"
+  },
+  "cube-comparison-actual": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization",
+          "remove redundant terminal blank lines for staged diff hygiene"
+        ],
+        "original_sha256": "a589db92583c288c9914ffafce25951d1daecb05eb60b7f21ebe4c175771a71f",
+        "sha256": "453096be47def9a46e540932c121f13a513f4b3ed2a3952699a28dc79a5cba6a"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "cd3b5f4d3f61adb7e09fc5100e104370d618c9de5504988e717154ff25988cc2",
+        "sha256": "d047a1a211922eb7e4e2a418472633d9ec1a742f95ecb3f3e0d4620803d20100"
+      }
+    },
+    "members": {
+      "README.md": "a589db92583c288c9914ffafce25951d1daecb05eb60b7f21ebe4c175771a71f",
+      "result.json": "cd3b5f4d3f61adb7e09fc5100e104370d618c9de5504988e717154ff25988cc2",
+      "verify.py": "bcab1448959b486f802cd5e5df8823b0d047400144ba5c033b1cc9e308c17d9c"
+    },
+    "source_manifest_sha256": "6584f0b5d9988acc1493a2bb8ef27b29a1066b1ba46c9ded3dfb5c661d24a49e"
+  },
+  "cube-comparison-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [],
+        "original_sha256": "321d1aad58f21beae5ad9e61ba6b2abd87306b2e01295bc72bea6cf464206c44",
+        "sha256": "321d1aad58f21beae5ad9e61ba6b2abd87306b2e01295bc72bea6cf464206c44"
+      },
+      "result.json": {
+        "changes": [],
+        "original_sha256": "816f0a6c1d25f05df90a7b740fbcf994450f27e9ce4b041788f11d90a67e52b0",
+        "sha256": "816f0a6c1d25f05df90a7b740fbcf994450f27e9ce4b041788f11d90a67e52b0"
+      }
+    },
+    "members": {
+      "README.md": "321d1aad58f21beae5ad9e61ba6b2abd87306b2e01295bc72bea6cf464206c44",
+      "result.json": "816f0a6c1d25f05df90a7b740fbcf994450f27e9ce4b041788f11d90a67e52b0",
+      "verify.py": "a0b649279ecf9f91138bb5f2e7237b02b5407226bee349a12e7f17716d99af1c"
+    },
+    "source_manifest_sha256": "10ab359c16bc76b5d406dfc7a4b3857d310625057abc068fb493275de675be7d"
+  },
+  "foundational-addendum-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "8f53f2b025619359c5499de972ce877c093e0bd2c5f0d737b92488b04186f19b",
+        "sha256": "df41f7d83633281cbd3b24a8de5157a142dbea17dc97ff096d8f9504e394ff32"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "db562803c4d78001da87f6f3ba4d7ca9f5d00a01fc868c4ab6a94f75897b9dbb",
+        "sha256": "9dfca63acfeff4009470d25429a459b50420e03c49b405423594c667cb32d12c"
+      }
+    },
+    "members": {
+      "README.md": "8f53f2b025619359c5499de972ce877c093e0bd2c5f0d737b92488b04186f19b",
+      "result.json": "db562803c4d78001da87f6f3ba4d7ca9f5d00a01fc868c4ab6a94f75897b9dbb",
+      "verify.py": "46aad4dc6f562e43173b2ba83e1d0a5ecfdb7d541fdc440f11d04c3fd908f4e0"
+    },
+    "source_manifest_sha256": "1067a3990344647df892e2335a21bd4aa24386e63b861a9edcb1106876d5d3b2"
+  },
+  "foundational-scalar-transfer": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "56fc544042e79ff488b5b36a5eb25b37de0543b85f0a5c41d8475be523531454",
+        "sha256": "b019604e56b17da2077059ca727bf81317b4e58b91de4682716af14c40c7d837"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "7c9ff552a445729d9c2195c3a799842389dc40dea4aafac38fe85f55998e3090",
+        "sha256": "fbf5035f5f450125b9bff063c661fc497bdd2b291009cac522a84194189d17f0"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "38ac1bd6603ebbb000892e3e5321b56a0b88f5dbe14a4f0c803ce0c28faed01a",
+        "sha256": "b7930cd803f55a13b1f6e447cfad1980cce84c8522e495de188b4249a917c76a"
+      }
+    },
+    "members": {
+      "README.md": "56fc544042e79ff488b5b36a5eb25b37de0543b85f0a5c41d8475be523531454",
+      "result.json": "7c9ff552a445729d9c2195c3a799842389dc40dea4aafac38fe85f55998e3090",
+      "verify.py": "38ac1bd6603ebbb000892e3e5321b56a0b88f5dbe14a4f0c803ce0c28faed01a"
+    },
+    "source_manifest_sha256": "1cd55c02174e864aae87adbe4d5aec50fd7a925cb5ed0065772d66e6caf25b5a"
+  },
+  "fourier-removal-explicit": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "d58d4af8221e589be738c544aecbf55c75b8f8f5ee4d48ca4b2f13b8b5fc087e",
+        "sha256": "dc0af8929cd91a295491952306eaa99a5dabff1db5542a9deb6738f85efc91f0"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "5d822bf2a8a45737a1ee0ce3a4bee83c5b2d38458892fdfa0347fc3f35738d4f",
+        "sha256": "b9dbde88252c36027613be9f91511dfd11550c6492c5bbacaa474205a46b18b3"
+      },
+      "verify.py": {
+        "changes": [
+          "replace private source checkout path with explicit environment variable"
+        ],
+        "original_sha256": "5d522df9e60587e74289aaf556e62a4ca81a345d5c6aebfc72ce29106dd9621f",
+        "sha256": "c20f6a403dc03caf19bcd27dda26437866c48783f49cff25405cfbd89db08141"
+      }
+    },
+    "members": {
+      "README.md": "d58d4af8221e589be738c544aecbf55c75b8f8f5ee4d48ca4b2f13b8b5fc087e",
+      "result.json": "5d822bf2a8a45737a1ee0ce3a4bee83c5b2d38458892fdfa0347fc3f35738d4f",
+      "verify.py": "5d522df9e60587e74289aaf556e62a4ca81a345d5c6aebfc72ce29106dd9621f"
+    },
+    "source_manifest_sha256": "ef3e5d5e59f86c6d710b7172496f9f2a1d4f687055dc515969387a30883ecc0d"
+  },
+  "fourier-removal-scalar-stepdrop-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "f46a3a03098e400a4cc8cbffafb48c8ac6dc9e9a9736e140a39845a052eda3b5",
+        "sha256": "8231cfb71eac4014f031100ade11e0b723046d700b8c6f9e2abb05a956809d81"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "74f71a062bbbfd613657361c8fc0ecfe82f99f539171f900929cb22540a2f9d6",
+        "sha256": "0dbd9ba8aca1909183eb7e38cd7b8ae3c8bfcccad648a51aa7c786ad43cfd396"
+      }
+    },
+    "members": {
+      "README.md": "f46a3a03098e400a4cc8cbffafb48c8ac6dc9e9a9736e140a39845a052eda3b5",
+      "result.json": "74f71a062bbbfd613657361c8fc0ecfe82f99f539171f900929cb22540a2f9d6",
+      "verify.py": "d141a5da7cb238d96fa3a2fca2353c985522334600022ca872a5cdd4b1acc943"
+    },
+    "source_manifest_sha256": "2e09a4bc47dc30f4576ce3ea11a353fe6a5883903096886551a1e3783033d7ea"
+  },
+  "parent-extraction-exact": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization",
+          "remove redundant terminal blank lines for staged diff hygiene"
+        ],
+        "original_sha256": "d995416127d1b8750ea59501505ddd12465af399b3e99cf4bf71a817c84a44ad",
+        "sha256": "11d56eceba32fdaa2b28fc6f74e31ad9fbce3a4e3b350f17c77317b70f5b4207"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "310c133bf3a3d23a15b72dec75441af0052a21464d17605089cff66e58dcedc9",
+        "sha256": "ca259b06525e31c17fb2fea2f69240aa2e19db80094635398b203409e42b4890"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization",
+          "remove redundant terminal blank lines for staged diff hygiene"
+        ],
+        "original_sha256": "b8c1180173a2ba7d129c84b3ea7ba18a4460b1a922e6fe81b6eb3c44fdaca252",
+        "sha256": "dae8c63abe3d6044bc5a2e3f035d6137aaf6c95daf241b3fe8019fe7b9d5f277"
+      }
+    },
+    "members": {
+      "README.md": "d995416127d1b8750ea59501505ddd12465af399b3e99cf4bf71a817c84a44ad",
+      "result.json": "310c133bf3a3d23a15b72dec75441af0052a21464d17605089cff66e58dcedc9",
+      "verify.py": "b8c1180173a2ba7d129c84b3ea7ba18a4460b1a922e6fe81b6eb3c44fdaca252"
+    },
+    "source_manifest_sha256": "4f98631e7ef20a6396990eb422a9d55ad7d7aec86385cc03e67c6483e3f22248"
+  },
+  "prelim-square-dual-gowers": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "26977f1ee78af3d601908af8e6130e32188ec120ae182ae3caff08af0a0df7fe",
+        "sha256": "bb50d8b3da5cda6b97118e0c4c571c057a47cf962a060f85ad71e8d870c40b07"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "b5b51f8a6460842a6e57517e8a20ba9af2b0bf90fa7699a530147dd478a5275e",
+        "sha256": "619a902490234be91c232d77ab1261d56a5ff273584346f1ef369f19c2abcb06"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "851d628e42cf4dc32af323f537853d263e9d608d5d30368f2e568d3c96d7c2e9",
+        "sha256": "e1b25a98ad944c05af5d35d358bfe7383e962f22474de4ea2049357d8db1b305"
+      }
+    },
+    "members": {
+      "README.md": "26977f1ee78af3d601908af8e6130e32188ec120ae182ae3caff08af0a0df7fe",
+      "result.json": "b5b51f8a6460842a6e57517e8a20ba9af2b0bf90fa7699a530147dd478a5275e",
+      "verify.py": "851d628e42cf4dc32af323f537853d263e9d608d5d30368f2e568d3c96d7c2e9"
+    },
+    "source_manifest_sha256": "20e8c334e53c070775d5fce51fcde1a28f5bf8fce2d941f7d9b175f74971951f"
+  },
+  "rankcut-transaction-outer": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "9630936976d9bb1fd9b74a4da69cad4d74b41a9b946444d32e1922a829a971f5",
+        "sha256": "a06b03680dd7765117dbe98dc46ab95d3f9ea4a23af5baae815cb41a454bb922"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "3ae0474707a061ad5788418396a7148a7d9e30cd3587f1cf2face4c3a7cde6cd",
+        "sha256": "d63b399112cd8a9c7f1250344a88f55fc90bf287f86a65d3c4eb35fd64137476"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "ded5faff8b69f952d2d9caf11e075b839def7e39fb9c298e576ed4ad0d54dcc9",
+        "sha256": "0a73f8e06cbc59edb86be84aa4e08c89a603bb8b58d8d34a12f9cdeabb889d77"
+      }
+    },
+    "members": {
+      "README.md": "9630936976d9bb1fd9b74a4da69cad4d74b41a9b946444d32e1922a829a971f5",
+      "result.json": "3ae0474707a061ad5788418396a7148a7d9e30cd3587f1cf2face4c3a7cde6cd",
+      "verify.py": "ded5faff8b69f952d2d9caf11e075b839def7e39fb9c298e576ed4ad0d54dcc9"
+    },
+    "source_manifest_sha256": "4991f4e64c14cd6b0bbbe001d89edd9ca89af4f6cae0d52afbaaf2a681545a1d"
+  },
+  "rational-quotient-metric": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "independently reviewed row-rank correction"
+        ],
+        "original_sha256": "cb661d5b21fdb75fb1381a9a0a954558fa559bd76283234bf073a39d5e39850b",
+        "sha256": "0d2265c7b0d939f9c4de972e62bc92e86761bd419f61dae100e4787623707081"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "abb0b96fd83b3929d518cbe5398b228e9071cd5488c8992aaeaaa4ea6540a11e",
+        "sha256": "2a168ee84f22003f4efd01c9d21aebab482430cff9a1e1346b2e8bfcafe22d97"
+      },
+      "verify.py": {
+        "changes": [
+          "replace private source checkout path with explicit environment variable"
+        ],
+        "original_sha256": "6c6ddd22725a7c6aef7741e6c075daa3dd6af9c53f4e6aa08c169bec4cd3b477",
+        "sha256": "97baadaef9a770ac0db574d9f409484ffe7a87b854ca02767cf4e6246f2b61a2"
+      }
+    },
+    "members": {
+      "README.md": "cb661d5b21fdb75fb1381a9a0a954558fa559bd76283234bf073a39d5e39850b",
+      "result.json": "abb0b96fd83b3929d518cbe5398b228e9071cd5488c8992aaeaaa4ea6540a11e",
+      "verify.py": "6c6ddd22725a7c6aef7741e6c075daa3dd6af9c53f4e6aa08c169bec4cd3b477"
+    },
+    "source_manifest_sha256": "e67f752836c8337c1de867de70c0230cf091edc7d6c891ce1b20639f5aa91ed7"
+  },
+  "rational-quotient-metric-independent-review": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "5fc301c3e2a9c422d602e9ccf3bbb9a2ec5d5d516790c5af650071802e465b72",
+        "sha256": "b7569d69411b95a50c70c2616e494368089b0620cce7afb0c2c79b3a8d46ef76"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "211625a63627bf743351c25f106fb228f10b6fefe77c865b9f1a0546497ffc63",
+        "sha256": "35567b3b4fb56792b23ad4e2515d04f5cbac2dcd0d950611365c6a781218da90"
+      }
+    },
+    "members": {
+      "README.md": "5fc301c3e2a9c422d602e9ccf3bbb9a2ec5d5d516790c5af650071802e465b72",
+      "result.json": "211625a63627bf743351c25f106fb228f10b6fefe77c865b9f1a0546497ffc63",
+      "verify.py": "076dd20c100b43812500d4b0bda8d379f8591d1051c53aa23ae2641a70ddddc1"
+    },
+    "source_manifest_sha256": "b6123997d0ae2b4a95225f48c847004003383ba893b5b9ac5a43e29abed28a21"
+  },
+  "relative-freeze-layer-exact": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "0244e3789c908a8734786895943869a873c3c4a1a28cd42fbebb7ad13845380e",
+        "sha256": "c530169a9937db4f6754b5eeb6eec6091290ae6df608fae46690aa37c15f1c54"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "35b4ed08434085cf2f8bf905085f260fb3f405ad2874f16e00f5814240738861",
+        "sha256": "716558f9da1658c58630234c1923c365e5a075f6f5ef63638fb19959fe031cf5"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "30acd13ed7a5e031202ab0d7b6af0520974f67916643600d715a6006a6f818d7",
+        "sha256": "a671215f75782f54d20faf613719eff2f9f0968cf736b98d0c4b3b4278f12909"
+      }
+    },
+    "members": {
+      "README.md": "0244e3789c908a8734786895943869a873c3c4a1a28cd42fbebb7ad13845380e",
+      "result.json": "35b4ed08434085cf2f8bf905085f260fb3f405ad2874f16e00f5814240738861",
+      "verify.py": "30acd13ed7a5e031202ab0d7b6af0520974f67916643600d715a6006a6f818d7"
+    },
+    "source_manifest_sha256": "58945d44db70bf1843527c9d5520398d012bf54e78d35ea8d6727fcf97c8ca97"
+  },
+  "sampler-product-cover-law": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "758bb9fa775ad306e64a6993bd6b77444e9968b7d88f424b02acb7e6f74eed83",
+        "sha256": "237a491dfb13bdfeffe409182694268a1af0bfe2a5138a6abf275de402be597b"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "c2d1be8099101af678db2cd6d47818d879cf9fd991cd3deda2e1b84f2f75f4f9",
+        "sha256": "fbaedcc9bd5343dd75cbaa6ddf6d675c5ac694082e10701f89ea14149714b8e2"
+      }
+    },
+    "members": {
+      "README.md": "758bb9fa775ad306e64a6993bd6b77444e9968b7d88f424b02acb7e6f74eed83",
+      "result.json": "c2d1be8099101af678db2cd6d47818d879cf9fd991cd3deda2e1b84f2f75f4f9",
+      "verify.py": "5cbf66f38cd2141773c1ed139fe5c8dbc7c03921f9554928bbc33e8776ba0835"
+    },
+    "source_manifest_sha256": "70b02ab38a12648c359cbcfefb82e5668bef216930b5e5c41e1e2b634a7d0098"
+  },
+  "scalar-comparison-forward": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "f29152d0f2f62e29ed98f5e47e5639ec6c29228a22f42bbf198a9760c6d03e87",
+        "sha256": "69556373b3a98ac65b03158ce64e3928ad8cbfc310c4a08a1ad1f9464fae139e"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "730a309a64aa29a68c1ec555b141048779b8143124623ca02c58b7e74dd40867",
+        "sha256": "510195c75db2a82a79cee16cec1849265a72067ecb4b8f958ec01c0f8803d41e"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization",
+          "remove redundant terminal blank lines for staged diff hygiene"
+        ],
+        "original_sha256": "0b69983e50dcae99d2737149267986fd19f1e852bd586dbe9c573a0baaf71237",
+        "sha256": "075076b2a2c4ba409181a66bfeeaa2b48a20f1a253f9e127ec1f817464b3afb0"
+      }
+    },
+    "members": {
+      "README.md": "f29152d0f2f62e29ed98f5e47e5639ec6c29228a22f42bbf198a9760c6d03e87",
+      "result.json": "730a309a64aa29a68c1ec555b141048779b8143124623ca02c58b7e74dd40867",
+      "verify.py": "0b69983e50dcae99d2737149267986fd19f1e852bd586dbe9c573a0baaf71237"
+    },
+    "source_manifest_sha256": "1a5581f59409f322ba36bc8a2221fb90dbe395c8ac3d4e0623fd3e58bce94599"
+  },
+  "scalar-stepdrop-direct": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "60bf82e03307f454b9df64700053bdf9e93174848006e4c4a00b8d9256c75073",
+        "sha256": "c166d0b24a3a4191b9b5ff32e37c85d8bb9b20380457fe5157ed11e6afb4b367"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "78dc2e5a85552b57b487986acad22631e9e4cfdf474bdb1ad5441db28c12d426",
+        "sha256": "340dfaf321e68557bf7490d8d6a7ad35554b2e62d54e61519a1ccc1aa6bf950f"
+      },
+      "verify.py": {
+        "changes": [
+          "replace private source checkout path with explicit environment variable"
+        ],
+        "original_sha256": "cfdac56d2c04efbe45452c3830f89033e345338af11fdaacc48c93befe9942b9",
+        "sha256": "56ee5accba44a7da03cc162a84819748963544fa07d2db60a3c8325911653bd3"
+      }
+    },
+    "members": {
+      "README.md": "60bf82e03307f454b9df64700053bdf9e93174848006e4c4a00b8d9256c75073",
+      "result.json": "78dc2e5a85552b57b487986acad22631e9e4cfdf474bdb1ad5441db28c12d426",
+      "verify.py": "cfdac56d2c04efbe45452c3830f89033e345338af11fdaacc48c93befe9942b9"
+    },
+    "source_manifest_sha256": "81f7b9f789bee9c29908340c2790e605aa0bd00d255fef70e52e79be5edfb11f"
+  },
+  "shift-degree-one-reconstruction": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "bd47070fa5ee2b2b53fc3c4a7bb73431ffa5427c9e7de7b1259b7339fa6d0ed7",
+        "sha256": "1db0d960435dc3ee29518f4aee3a6a3b9f1523a234e07b984b326076d7561590"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "c8b56cb06755f96d27121a2189b4e5f9405ca532d57115a2d4d6b5d45c71a5de",
+        "sha256": "e372d6c3d8f9bd854a9a91c6d36415ffc762a001a287cb4a746ae941d2f5022c"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization",
+          "remove redundant terminal blank lines for staged diff hygiene"
+        ],
+        "original_sha256": "fdcf9c40749aa275f4d15cec7589351c965a83a9866ac5da43c9237cc326cd23",
+        "sha256": "21e96a00c612e5572075ceb0374c7403200cfa9708ff4148d5ceb2ae04ad8eee"
+      }
+    },
+    "members": {
+      "README.md": "bd47070fa5ee2b2b53fc3c4a7bb73431ffa5427c9e7de7b1259b7339fa6d0ed7",
+      "result.json": "c8b56cb06755f96d27121a2189b4e5f9405ca532d57115a2d4d6b5d45c71a5de",
+      "verify.py": "fdcf9c40749aa275f4d15cec7589351c965a83a9866ac5da43c9237cc326cd23"
+    },
+    "source_manifest_sha256": "c29cc65db52dbd98eab2c6b68e2e22f744458a026a6da867496420b11f804d7f"
+  },
+  "shift-higher-fixedlists": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "03805391092bf871dd4c54250624bac631a6f82b4985664a767ef28345e2a1da",
+        "sha256": "2677f8434b7331ca01f000d276f1815e3a28a724449088f4dd96b404c7f272a4"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "ac1580296a5d07af3c5fed7e43b3f143348c70349d3896f86c6fad9e0f906afb",
+        "sha256": "0fdfa66d1814cdf82edec527bbe80338758f5ea1710a8ae08c71abc3c4e9b01b"
+      },
+      "verify.py": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "5837233d4da8ae5ee63ba1a9a718d60507a4918c499e2e1cbdc7244a30ecde81",
+        "sha256": "67658a3ebb362c273eed3be295172acea2e4d4db304e5de39dcf30ba8144359d"
+      }
+    },
+    "members": {
+      "README.md": "03805391092bf871dd4c54250624bac631a6f82b4985664a767ef28345e2a1da",
+      "result.json": "ac1580296a5d07af3c5fed7e43b3f143348c70349d3896f86c6fad9e0f906afb",
+      "verify.py": "5837233d4da8ae5ee63ba1a9a718d60507a4918c499e2e1cbdc7244a30ecde81"
+    },
+    "source_manifest_sha256": "7e2fb055d8f64e1d1518d7c69c380d9b89303397481c738c23fd0d23f8994a2a"
+  },
+  "strong-contract-frontier": {
+    "included": {
+      "LeanTargets.lean.txt": {
+        "changes": [
+          "UTF-8 LF normalization",
+          "rename draft to .lean.txt so not counted as verified Lean source"
+        ],
+        "original_name": "LeanTargets.lean",
+        "original_sha256": "b159805fcd0f5779740dc98217c88c2a6550246ba12deba96dfa505ecfe6b043",
+        "sha256": "0a79597118e1a2bb5e690529403c20f8809e25047566481dc67ccbf5526cfda3"
+      },
+      "PDF-QA.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "f53b37f40c7d368c78797cea6b787c0233612f1454b3d70c29d7624090eaf3d6",
+        "sha256": "cf52567831ae42565a3b3f7b1011b0992d441b001c6f7c781509167e76c29d49"
+      },
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "067957e916750fdb2b1ae7565173c30b2ef8df86ddba68b0619cda43c8f72f43",
+        "sha256": "f8158f513931397907484f67c41c78ceffe8b2056cae696918a43a6339a516b3"
+      },
+      "Strong-Contract-Frontier.pdf": {
+        "changes": [],
+        "original_sha256": "69f35ce0249a47f37563ebe487abbf8f20586c97baebcf30c6ecadf6ec1bd58b",
+        "sha256": "69f35ce0249a47f37563ebe487abbf8f20586c97baebcf30c6ecadf6ec1bd58b"
+      },
+      "Strong-Contract-Frontier.tex": {
+        "changes": [
+          "UTF-8 LF normalization",
+          "remove redundant terminal blank lines for staged diff hygiene"
+        ],
+        "original_sha256": "03a98b424ea13fa57cbc6479eeada4ae3304a5954b834b6c9e92706e5797bcd4",
+        "sha256": "38bb37451571fe7f9272bb2e0632aa4b3bd0abeabfd51a4c5d31dc37193a66d4"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "3508d463b2e3f4ef40a489ee63d1f3400e1c795cb2caa0d1e2e3142e65f5c0b3",
+        "sha256": "ccd25451aed68a33023f810426b88927831d2ccc53ec9c71118088f11bbfbef1"
+      }
+    },
+    "members": {
+      "LeanTargets.lean": "b159805fcd0f5779740dc98217c88c2a6550246ba12deba96dfa505ecfe6b043",
+      "PDF-QA.json": "f53b37f40c7d368c78797cea6b787c0233612f1454b3d70c29d7624090eaf3d6",
+      "README.md": "067957e916750fdb2b1ae7565173c30b2ef8df86ddba68b0619cda43c8f72f43",
+      "Strong-Contract-Frontier.pdf": "69f35ce0249a47f37563ebe487abbf8f20586c97baebcf30c6ecadf6ec1bd58b",
+      "Strong-Contract-Frontier.tex": "03a98b424ea13fa57cbc6479eeada4ae3304a5954b834b6c9e92706e5797bcd4",
+      "build.log": "159ffa6267055f1b08fd9aaac953ab0db7cb6d514b1cd4c836656a63e7cf18f9",
+      "result.json": "3508d463b2e3f4ef40a489ee63d1f3400e1c795cb2caa0d1e2e3142e65f5c0b3",
+      "verify.py": "47853d7aa06263f681530ef0d6e2cebe5c8818d575e179e99d29d33baf83c453"
+    },
+    "source_manifest_sha256": "dc01f01a99d0bd3c98f5c04f61258c324422c2eeccb4ba4f91de573333dee492"
+  },
+  "strong-manuscript-crosswalk": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "0cfabd13fab602a2bf31d2f33867ef2e4ca002fdb5eab0c7e474e469ba42c550",
+        "sha256": "acf97ae23d8c2b2c2aa3098371d5f7a822cf55d3ad84d614b31a2dc59d7647cb"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "0125b969beac2774548b5332b68613350fd54a5e68d4735598717438a09f2c80",
+        "sha256": "14edd70ddf430ee81aa97f13c90879b5cee5e5960762897d8e5da3e9de5f80ff"
+      }
+    },
+    "members": {
+      "README.md": "0cfabd13fab602a2bf31d2f33867ef2e4ca002fdb5eab0c7e474e469ba42c550",
+      "result.json": "0125b969beac2774548b5332b68613350fd54a5e68d4735598717438a09f2c80",
+      "verify.py": "3fedf08106c2068381042505309719d135384345bcf7adc08402a38255cf009c"
+    },
+    "source_manifest_sha256": "de039d53d220b7aeee428f52c4d81fa2f3012c4fc9ee0dfc2485c4cfbf27a5b2"
+  },
+  "strong-manuscript-crosswalk-addendum": {
+    "included": {
+      "README.md": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "cbaedca986abe2a65ed9ef0d8b8e7b6dac773785e8867bcb4ded9595a7c7cef5",
+        "sha256": "f2dc4bf6e0aad5ff019f8eafeb669e6d3a783ef3df41d9e10070acbe0da7ace6"
+      },
+      "result.json": {
+        "changes": [
+          "UTF-8 LF normalization"
+        ],
+        "original_sha256": "5ea14f0f16b1e2ea2561e974d23b1cb4d2f6f58cdb644fc2980b30ce2996f257",
+        "sha256": "8ac2b3496c62f9a2a25a8939424c2ff9c3c74157ced0ea1adf38ec646696777e"
+      }
+    },
+    "members": {
+      "README.md": "cbaedca986abe2a65ed9ef0d8b8e7b6dac773785e8867bcb4ded9595a7c7cef5",
+      "result.json": "5ea14f0f16b1e2ea2561e974d23b1cb4d2f6f58cdb644fc2980b30ce2996f257",
+      "verify.py": "16d4e029263f95acae04060a1b39321f955df0fa8a7daac42e7f0930bae7f586"
+    },
+    "source_manifest_sha256": "cb0816fbc810a574028f775fe9f9c3cc42c0d62f9a5c24865804a623c166b4e7"
+  }
+}

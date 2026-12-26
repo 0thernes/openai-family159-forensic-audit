@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": {
+    "residue": 6615,
+    "transport": 78125,
+    "cover": 243,
+    "dimension": 112,
+    "width": 112,
+    "horizon": 84
+  },
+  "negative_controls": 1
+}

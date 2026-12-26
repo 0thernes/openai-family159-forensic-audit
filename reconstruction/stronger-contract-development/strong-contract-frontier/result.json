@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source_objects": {
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/00-introduction.tex": {
+      "sha256": "20254cf37d610fb72ee665eba6b82b8e182817796915b1a2d117f3ea622da5bd",
+      "git_blob": "f68b7a6a7c0e0a9a864de51b12aa8d952d05104b",
+      "bytes": 16672
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/01-setup.tex": {
+      "sha256": "21779431ceb2f34f1dbf591eb5d5b439cbcb331f764a80116df253f66a0f6dde",
+      "git_blob": "9d6af736019f72b0504b97381a9037450e53b5b0",
+      "bytes": 18626
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/sections/08-iteration.tex": {
+      "sha256": "5d87d44a617bf5c7d527fab108cfbeb788cf4d3cee8c971360fbf07fddea3623",
+      "git_blob": "80e5e9e979e8ead009a575db351e38776b81adcd",
+      "bytes": 22115
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/02-symbols.tex": {
+      "sha256": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2",
+      "git_blob": "b0ea107a7cd6a88f173fde51296a0da61323f626",
+      "bytes": 54299
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/03-shift.tex": {
+      "sha256": "abd728db0b1a07e808eb53cf8c11c427070c7de53ad5bc248aa6eb47655c6294",
+      "git_blob": "cf323f16b8c15b541fc5636854d1368b79bfa885",
+      "bytes": 55727
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/05-sampling.tex": {
+      "sha256": "575de9cd0731a37e3a4f048f25ebc2037028b9f431761bb7280d79c77372c9f9",
+      "git_blob": "349ce4df8f73ef04e8ea500733e77416df897231",
+      "bytes": 50738
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/05-constrained.tex": {
+      "sha256": "7431c3d4e8dd159e23749986ba08fde834dd1517604230f4108a6761c967f870",
+      "git_blob": "fe92f7a4d7314aa72a89c2df67fcb805828333e5",
+      "bytes": 41599
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-normalized-cube.tex": {
+      "sha256": "1be796bc33d47a0d1be506a43e7d20447d7c026ec5d06d04e787d7dc948cdb5f",
+      "git_blob": "6857985cae7fa0859a2148bfb1e30d5c9d793aa7",
+      "bytes": 4694
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/06-transfer.tex": {
+      "sha256": "80204e0d8b6fa5354b820ab51a6724936c02e2a2fff40891256122f3588c41a5",
+      "git_blob": "bf4341fc5a6d74a7d92b0b5feb92b7024aa78082",
+      "bytes": 52909
+    },
+    "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/07-lifting.tex": {
+      "sha256": "17ae6215031100dff4831cca4bcf179be5801eb490cf5eb7f24bd3a9f2c0b2a4",
+      "git_blob": "481d05ad8a9f7d255c59d6125e1ba4b758295556",
+      "bytes": 70743
+    },
+    "lean/OAI/Combinatorics/Progressions/Model.lean": {
+      "sha256": "35a9de981b6ca7c218f86848167e3c369d37474653f966a2c716bf822ff2101e",
+      "git_blob": "156947ed5e96871e0d5eb7eba8293971cffc0d16",
+      "bytes": 1073
+    },
+    "lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean": {
+      "sha256": "db1b84d9dfc899abaf754be06c83fe99bc999d29556b6d3ef431b3607c89d603",
+      "git_blob": "ca90287d54ff26e7a16e531b342974726f369327",
+      "bytes": 1743
+    }
+  },
+  "receipt_manifests": {
+    "strong-manuscript-crosswalk": {
+      "manifest_sha256": "de039d53d220b7aeee428f52c4d81fa2f3012c4fc9ee0dfc2485c4cfbf27a5b2",
+      "members": 3
+    },
+    "strong-manuscript-crosswalk-addendum": {
+      "manifest_sha256": "cb0816fbc810a574028f775fe9f9c3cc42c0d62f9a5c24865804a623c166b4e7",
+      "members": 3
+    },
+    "bohr-regularity-exact12": {
+      "manifest_sha256": "e617ea7a453782b5dc932f452ce5b9b05dbaede414e75c95abfddc4c63b53322",
+      "members": 3
+    },
+    "active-extraction-forward-outer-independent-review": {
+      "manifest_sha256": "b5dc6828bb830fe414f82d4397c3696814b54f457ced0ca1d196899a65d8c107",
+      "members": 3
+    },
+    "foundational-addendum-independent-review": {
+      "manifest_sha256": "1067a3990344647df892e2335a21bd4aa24386e63b861a9edcb1106876d5d3b2",
+      "members": 3
+    }
+  },
+  "integer_envelope_inequalities": 2304,
+  "pdf_bbox_pages": 8,
+  "lean_status": "definitions only; not elaborated",
+  "scope": "arithmetic controls and immutable object integrity; not proof of analytic contracts"
+}

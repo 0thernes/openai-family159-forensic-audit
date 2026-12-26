@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "checks": {
+    "anchor": 729,
+    "partition": 72,
+    "left": 6561,
+    "normal": 3645,
+    "derivative": 27
+  },
+  "negative_controls": 1
+}

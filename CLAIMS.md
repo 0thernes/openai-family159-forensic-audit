@@ -23,3 +23,17 @@ The package makes no independent claim to solve Erdős #3 or #142.
 
 See [ERRATA.md](ERRATA.md) for the dated source, build-status and attribution
 crosswalk. Original research and formalization are by OpenAI.
+
+
+## Development evidence: quantitative contract coverage
+
+| ID | Evidence | Boundary |
+|---|---|---|
+| C8.1 | Explicit single-log target, threshold equivalence, fixed-horizon triangular resource adapter and source contract ordering. | Proposed Lean statement definitions are unelaborated; no complete new stronger theorem. |
+| C8.2 | Elementary common-width Bohr regularity constant 12, exact reviewed proof; rational quotient separation and controlled pivots under stated structural assumptions. | The latter uses standard Lie/BCH/dexp and rational lattice facts, not an integrated nonabelian proof; empty annihilator only for full row rank. |
+| C8.3 | Explicit Fourier approximation and rank-removal estimates; scalar anisotropic step-drop application proved directly. | General nilpotent step-drop and jointly uniform normalized chart/physical comparison are distinct remaining inputs. |
+| C8.4 | Reviewed actual source-specific foundational, active/extraction and outer reconstruction paths, plus manifest-bound exact finite controls. | Conditional coverage of source contracts, not proof of every prerequisite or independently kernel-verified stronger theorem; no new #142 or 4c result. |
+
+See the [development evidence](reconstruction/stronger-contract-development/README.md). Original source and external established inputs are credited there.
+
+C8.5: [Reviewed square uniformity](reconstruction/general-stepdrop-square-development/README.md) improves the conditional general nonabelian C1 structural and fixed-resource interfaces, relying on the listed external and lower-level hypotheses. It does not establish the joint integrated quantitative theorem or new Lean. Exact arithmetic 3128 controls are supporting checks only.

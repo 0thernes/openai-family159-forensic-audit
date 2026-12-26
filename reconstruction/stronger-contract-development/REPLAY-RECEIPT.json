@@ -1,0 +1,23 @@
+{
+  "exact_replay": {
+    "absolute-count-patch": "exact JSON matched original receipt",
+    "active-marked-return": "exact JSON matched original receipt",
+    "bohr-regularity-exact12": "exact JSON matched original receipt",
+    "conditioned-transfer-assembly": "exact JSON matched original receipt",
+    "constrained-chart-modular": "exact JSON matched original receipt",
+    "foundational-scalar-transfer": "exact JSON matched original receipt",
+    "fourier-removal-explicit": "exact JSON matched original receipt",
+    "parent-extraction-exact": "exact JSON matched original receipt",
+    "prelim-square-dual-gowers": "exact JSON matched original receipt",
+    "rankcut-transaction-outer": "exact JSON matched original receipt",
+    "rational-quotient-metric": "exact JSON matched original receipt",
+    "relative-freeze-layer-exact": "exact JSON matched original receipt",
+    "scalar-comparison-forward": "exact JSON matched original receipt",
+    "scalar-stepdrop-direct": "exact JSON matched original receipt",
+    "shift-degree-one-reconstruction": "exact JSON matched original receipt",
+    "shift-higher-fixedlists": "exact JSON matched original receipt"
+  },
+  "scope": "finite controls and pinned source objects, no full analytic proof or new Lean",
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "status": "PASS"
+}

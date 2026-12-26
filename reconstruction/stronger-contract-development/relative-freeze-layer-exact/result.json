@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "clear": 6160,
+    "unique": 252,
+    "potential": 2000,
+    "discount": 22,
+    "rank": 550
+  }
+}

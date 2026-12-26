@@ -1,0 +1,11 @@
+{
+  "members": 3,
+  "original_checks": {
+    "accum": 1024,
+    "overlap": 1509,
+    "regular_constants": 117,
+    "surplus": 1024
+  },
+  "primary_manifest": "e617ea7a453782b5dc932f452ce5b9b05dbaede414e75c95abfddc4c63b53322",
+  "source_blob": "cf323f16b8c15b541fc5636854d1368b79bfa885"
+}

@@ -1,0 +1,76 @@
+{
+  "members": 3,
+  "primary_manifest": "3e62f1573ef96ffce9b7d1f7113bb420f3d640f9edaa35cadc9acdffc8fc61c5",
+  "replay": {
+    "checks": {
+      "adjoint_bound": 500,
+      "cube_count": 28,
+      "grid_basis": 500,
+      "horizontal_residual": 500,
+      "overlap": 100,
+      "separation": 500,
+      "square_lattice": 500,
+      "square_quotient": 500
+    },
+    "manifest_bindings": {
+      "bohr-regularity-exact12": {
+        "manifest_sha256": "e617ea7a453782b5dc932f452ce5b9b05dbaede414e75c95abfddc4c63b53322",
+        "members": 3
+      },
+      "fourier-removal-explicit": {
+        "manifest_sha256": "ef3e5d5e59f86c6d710b7172496f9f2a1d4f687055dc515969387a30883ecc0d",
+        "members": 3
+      },
+      "prelim-square-dual-gowers": {
+        "manifest_sha256": "20e8c334e53c070775d5fce51fcde1a28f5bf8fce2d941f7d9b175f74971951f",
+        "members": 3
+      },
+      "rational-quotient-metric": {
+        "manifest_sha256": "e67f752836c8337c1de867de70c0230cf091edc7d6c891ce1b20639f5aa91ed7",
+        "members": 3
+      },
+      "scalar-stepdrop-direct": {
+        "manifest_sha256": "81f7b9f789bee9c29908340c2790e605aa0bd00d255fef70e52e79be5edfb11f",
+        "members": 3
+      },
+      "stepdrop-candidate-sampler-independent-review": {
+        "manifest_sha256": "e55aab48883512e28540fc3e6b7bc3f37de04275042788a0e5adddbd36ed8753",
+        "members": 3
+      },
+      "stepdrop-induction": {
+        "manifest_sha256": "4a787dd3e796e24b4e035888a68e6e38bf57f4c72a07ab4da079eb869f4ab20a",
+        "members": 3
+      },
+      "stepdrop-lattice-extraction": {
+        "manifest_sha256": "3ed184f4d5d990688d8201f95b71e34ea1ebf6dda5c60a842bcaa65f7375658f",
+        "members": 3
+      },
+      "strong-contract-frontier": {
+        "manifest_sha256": "dc01f01a99d0bd3c98f5c04f61258c324422c2eeccb4ba4f91de573333dee492",
+        "members": 8
+      },
+      "strong-manuscript-crosswalk": {
+        "manifest_sha256": "de039d53d220b7aeee428f52c4d81fa2f3012c4fc9ee0dfc2485c4cfbf27a5b2",
+        "members": 3
+      },
+      "strong-manuscript-crosswalk-addendum": {
+        "manifest_sha256": "cb0816fbc810a574028f775fe9f9c3cc42c0d62f9a5c24865804a623c166b4e7",
+        "members": 3
+      }
+    },
+    "scope": "finite structural checks plus exact source/evidence integrity; not general nilgroup or single-log kernel theorem",
+    "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "source_objects": {
+      "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/02-symbols.tex": {
+        "git_blob": "b0ea107a7cd6a88f173fde51296a0da61323f626",
+        "sha256": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2"
+      },
+      "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/05-constrained.tex": {
+        "git_blob": "fe92f7a4d7314aa72a89c2df67fcb805828333e5",
+        "sha256": "7431c3d4e8dd159e23749986ba08fde834dd1517604230f4108a6761c967f870"
+      }
+    },
+    "status": "PASS",
+    "total": 3128
+  }
+}

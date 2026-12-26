@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "chart": 377,
+    "tag": 3900,
+    "sublevel": 1465,
+    "witness": 2208,
+    "residue": 686
+  }
+}

@@ -1,0 +1,161 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{contract}[theorem]{Contract}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\E}{\mathbb E}\newcommand{\Pp}{\mathcal P}\newcommand{\Bb}{\mathcal B}
+\newcommand{\wt}{\mathrm{wt}}\newcommand{\src}[1]{\nolinkurl{#1}}
+\setlength{\emergencystretch}{4em}
+\sloppy
+\title{Family 159: Exact Single-Log Target and Quantitative Contract Frontier}
+\author{Private independent reconstruction audit}
+\date{26 December 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We state the stronger manuscript target, distinguish it from the actual named Lean density theorem, index precise analytic interfaces, and prove the finite-horizon implication with explicit exponent bookkeeping. We also independently prove the exact Bohr regularity constant 12 required by the cited almost-periodicity theorem. This report is a Lean-ready mathematical specification, not a successful Lean elaboration, a new unconditional proof of the manuscript, or an assertion of priority. Original source is OpenAI, immutable commit \texttt{3344da59991ed94f9ba711217b29c1d760badfa6}; linked independent packet proofs and reviews are separate evidence.
+\end{abstract}
+\section{Exact theorem targets and scope}
+For $k,N\in\mathbb N$ let $[N]=\{1,\dots,N\}$ and let $r_k(N)$ be the largest cardinality of a subset of $[N]$ containing no $a,a+d,\dots,a+(k-1)d$ with integer $d>0$. The manuscript's \src{ap:main} is
+\begin{equation}\label{eq:strong}
+\forall k\ge3\ \exists C_k,c_k,\epsilon_k>0\ \forall N\ge2:\quad
+r_k(N)\le C_k N\exp[-c_k(\log N)^{\epsilon_k}].
+\end{equation}
+The exact named Lean definition \src{OAI.Erdos3.QuantitativeDensityBound} at \src{Model.lean}, and thus \src{manuscriptQuantitativeDensityTheorem} at \src{Results/Conclusions.lean}, is instead
+\begin{equation}\label{eq:weak}
+\forall k\ge3\ \exists C,c,\eta>0\ \forall N\ge3:\quad
+r_k(N)\le C N\exp[-c(\log\log N)^{1+\eta}].
+\end{equation}
+The source also names \src{manuscriptReciprocalProgressionTheorem}: any positive-integer set with non-summable reciprocal terms contains APs of every finite length. The selected Family159 comparator concerns that implication. Do not substitute \eqref{eq:weak} for \eqref{eq:strong}: for fixed $\epsilon,\eta>0$, $(\log\log N)^{1+\eta}/(\log N)^\epsilon\to0$. The source archive, proof-module replay, independent analytic reconstruction and end-to-end new formal theorem are four separate evidence tiers.
+\begin{lemma}[Exact density-threshold equivalence]\label{lem:invert}
+Suppose $A\ge1$, $K>0$ and every AP-free set of density $\alpha>0$ satisfies $\log N<K(2+\log(1/\alpha))^A$. Then \eqref{eq:strong} holds with $C=e^2$, $c=K^{-1/A}$ and $\epsilon=1/A$. Conversely, assume \eqref{eq:strong} with fixed $C,c,\epsilon$. Put $L=\max(1,\log(2\max(1,C)))$ and choose integer
+\[
+A\ge\max\{1,\lceil1/\epsilon\rceil,\lceil(L/c)^{1/\epsilon}\rceil\}.
+\]
+Then any set of density at least $\alpha\in(0,1]$ contains a proper $k$-AP if $\log N\ge A(2+\log(1/\alpha))^A$.
+\end{lemma}
+\begin{proof}
+For positive $\alpha=r_k(N)/N$ rearrange to $\log(1/\alpha)>K^{-1/A}(\log N)^{1/A}-2$. Zero density is immediate. In reverse, $\log(2\max(1,C)/\alpha)\le L(2+\log(1/\alpha))$, and the chosen $A$ gives $(\log N)^\epsilon\ge \log(2\max(1,C)/\alpha)/c$. Then $r_k(N)\le\alpha N/2<\alpha N$. This includes equality in the density hypothesis.
+\end{proof}
+The companion \src{LeanTargets.lean} introduces new target definitions using the actual pinned \src{extremalNumber}; its elaboration is not claimed and it contains no proof placeholder. Existing theorem names are not changed.
+\section{Uniform budgets and exact external inputs}
+\begin{definition}[Budget convention]
+For fixed degree $s$ and other fixed parameters, a polynomial logarithmic bound means $\exp((2+p)^C)$ on size or inverse size, with $C$ chosen before input coefficient magnitudes, rational subspace heights (except where explicitly charged), side lengths, and actual test choices. Structural dimensions and variable counts are bounded by $(2+p)^C$, not exponentially. Each use specifies what $p$ contains. Constants $C$ below are existential but uniform over the declared input data; no unpublished numerical value is invented.
+\end{definition}
+\begin{contract}[Interval inverse theorem, LSS v3, Theorem 1.2]\label{ct:inverse}
+For each fixed $s\ge1$ there is $C_s$ such that for every interval $I=[N]$, every complex $f$ with $|f|\le1$ and every $0<\delta\le1$ with $\|f\|_{U^{s+1}(I)}\ge\delta$, a degree-$s$ nilsequence correlates with $f$ by at least $\exp[-C_s(1+\log(1/\delta))^{C_s}]$. Dimension and logarithmic structural/lattice/Lipschitz complexity are at most $C_s(1+\log(1/\delta))^{C_s}$. The norm is the normalized zero-extension interval norm; convert from cited chain metric to right-invariant metric, and divide correlator by $\max(1,\|F\|_\infty)$ for cap one. Imported from Leng, Sah and Sawhney, arXiv:2402.17994v3; not re-proved here.
+\end{contract}
+\begin{contract}[Schoen--Sisask Theorem 5.4]\label{ct:ap}
+Let $G$ be finite abelian; $B$ a regular Bohr set of rank $D\ge1$ and radius $w$; $A,M,L,S\subseteq G$ nonempty with $S\subseteq B$, $|A+S|\le K|A|$, $|S|/|B|\ge\sigma>0$ and $\beta=|M|/|L|\le1$. For $0<\varepsilon\le1$ there exists a regular sub-Bohr set $B'\subseteq B$ of rank at most $D+d'$ and radius at least $c w\sqrt\beta/(D^2\max(1,d'))$, where
+\[
+d'\le C\varepsilon^{-2}\log^2(2/(\varepsilon\beta))\log(2/\beta)\log(2K)+C\log(1/\sigma).
+\]
+For every $t\in B'$ the unnormalized counting convolution of $1_A,1_M,1_L$ changes in supremum norm by at most $\varepsilon |A||M|$. Here $c,C>0$ universal. Source uses weaker radius factor with $\varepsilon$; this theorem implies it. External citation DOI 10.1017/fms.2016.2, Definition 4.3 and Theorem 5.4. Exact regularity proved in Section~\ref{sec:bohr}.
+\end{contract}
+Remaining imported mathematical infrastructure: finite-group Gowers--Cauchy--Schwarz and triangle/derivative identities; finite-dimensional real convex separation and McShane extension; linear coarea; Bertrand's prime theorem ($n>1\Rightarrow\exists$ prime $n<q<2n$); rational nilpotent Lie group/BCH and Mal'cev lattice calculus in fixed step with explicit rational coordinates and grid bounds $l\Z^d\subset\log\Gamma\subset l^{-1}\Z^d$. Green--Tao, \emph{The quantitative behaviour of polynomial orbits on nilmanifolds}, Appendix A, Proposition 7.2 and Lemma 7.4, give background; actual parameter counting and square normalization reconstructed in prelim packet. None is an assumed theorem about the stronger density rate. No assertion these are all formalized under original Lean source hypotheses.
+\section{Lean-ready internal signatures}\label{sec:contracts}
+These signatures specify what must be formalized or independently reviewed. `Derived' means derived under listed upstream premises, not a newly compiled declaration. Parameter ordering is part of each signature.
+\subsection*{C1. Step drop and actual rational transport}
+\textbf{Source:} \src{prelim:step-drop}, \src{prelim:lattice}, \src{prelim:symbol-splitting}. For fixed $s$, all $p\ge2$, boxes $\prod[0,T_i-1]$ with $n\le p$ and $T_i\ge\Bb(p)$, degree-$s$ niltest complexity p, vertical top frequency $\eta$ height$\le e^p$, and mean modulus$\ge e^{-p}$: exact graded symbol $X=E P R$, E slow ($t^\alpha$ coefficient$\le\Bb(p)T^{-\alpha}$), R rational common denominator$\le\Bb(p)$, P valued in rational graded Lie subalgebra height$\le\Bb(p)$ annihilated by $\eta$ on top. Numerators of R and orbit coefficients unrestricted; simultaneous intersection solved jointly per grade.
+Precise lattice sub-contract: $n,m\le\Pp(p)$, $0\le a\le m$, $l,R,\delta^{-1}\le\Bb(p)$; M lower unitriangular with first $a\times a$ block I, no size bound on M,Y; $D_T=\operatorname{diag}(T_i)$, L first a diagonal entries 1, others$\ge\min_iT_i$. If lattice $(D_T^{-1}h,L(Yh-Mr))$, $h\in\Z^n,r\in l^{-1}\Z^m$, has$\ge\delta\prod T_i$ points of norm$\le R$ with distinct h, obtain rational horizontal K and lifts $S=M\mathcal R$, horizontal identity on K, LS bounded, $\mathcal R$ denominator-controlled; recover each $Ye_i=s_i+Mr_i+S(k_i)$ with explicit bounds from the reconstruction: put $d_*=n+m$, $C_*=\delta^{-1}[(d_*+2)R]^{d_*}$, and require $T_*>\max((3R)^{n-1}/\delta,C_*l^m)$; for $k=\dim K$, $\|LS\|\le C_*l^k$, $\|Ls_i\|\le C_*l^k/T_i$, and the $r_i$ have common denominator $\le lC_*l^k$. The pivot basis of K has height controlled by ratios of minors of absolute value $\le C_*$ and denominators dividing $l^k$. Exact derivative conjugation before reduction modulo V (independent review correction). Evidence: lattice-extraction, stepdrop-induction, prelim-square-dual-gowers and independent review.
+\subsection*{C2. Shift comparison and absolute patch}
+\textbf{Source:} \src{shift:required}, \src{counting:grids}, \src{counting:positive}, \src{counting:absolute}, \src{counting:conversion}.
+For fixed $d\ge1,0<\varepsilon<1$, choose C; for every $p\ge2$, odd $N\ge\exp(P)$, $P=(2+p)^C$, and $0\le f,g,J\le e^p$, if $\E(f-g)T\le e^{-P}$ for ALL cap-one positive degree-d tests complexity$\le P$, there exists E of size$\le e^{-p}N$ depending only on f,g,J such that for EVERY $h\notin E$ and EVERY degree-$(d-1)$ test complexity$\le p$,
+\[
+\E_n[f-(1+\varepsilon)g](n)J(n+h)T'(n)\le e^{-p}.
+\]
+The quantifier $\exists E$ precedes $\forall T'$. Positive counting for cyclic modulus coprime $(k-1)!$ controls every subset of AP factors with cap $e^p$, near-one means and upper comparisons; weighted no-wrap test of CRT prime box contradiction gives score$\ge\exp[-(2+p)^C]$ against $(1+\xi)\alpha$ at fixed $k,n_0$ and rank/Lip complexity polynomial-log. Exact conversion one slot per Lie coordinate plus CRT representative slot. Internal score exponent before external side cutoff. Evidence: degree-one and higher-shift packets, absolute-count-patch. Depends C1 and Contracts 2.1--2.2.
+\subsection*{C3. Foundational scalar transfer and stable marginals}
+\textbf{Source:} \src{sampling:scalar-transfer}, \src{sampling:stability}, \src{sampling:prime-contraction}, \src{sampling:approx-low-levels}.
+For fixed degree, $\ell\ge2,\varepsilon>0$ choose C before $p,n,H,L$; $n\le p$, $e^{-p}\le\lambda\le2$, $0\le f\le1$, fixed $g\in[0,1]$ niltest complexity$\le p$. If every root slice of log cost$\le(2+p)^C$ satisfies $\E_Bfg\le\lambda\E_Bg+e^{-(2+p)^C}$, then with $L\ge\Bb(p)$ and $\min H_i\ge\Bb(p)L^{\ell+1}$, independent product law $x,V$ scales $H_i,H_i/L$, and fixed uniform parameter box t sides$\ge Le^{-2p}$ inside $[-e^pL,e^pL]^\ell$ with prescribed residues mod $D\le e^p$,
+\[
+\Pr_{x,V}\{\E_t(fg-(1+\varepsilon)\lambda g)(x+Vt)>e^{-p}\}\le e^{-p}.
+\]
+Outer domination $e^p$ allowed by early budget increase; no post-selection parameter reweighting. Stability leaf property for each set of $\le r_0$ unfixed whole prime-power coordinates and each assignment: conditional mean g differs by$\le\delta$, depth$\le\Pp$ in $\log\delta^{-1},r_0,\max\log q_l,\log\#l,$ structural and mandatory count; no orbit coefficients. Exact prime contraction norm $\le l^{-\ell/2}$ off constants. Approximate-product marginals only through order $r(q+1)$, conditioned on reference atom mass; tensor estimates match source $R^{2k}$ for $R=8(1+K)(p_1+2)$, q even $p_1\le q\le p_1+2$, pointwise weighted marginals$\le K^{|J|}$ and error$\eta\le\frac12(2^{r+1}(2+N)^r(2+M))^{-q}$. No global residue law claimed. Evidence: foundational-scalar-transfer; C1 and rational metric.
+
+\subsection*{C4. One ensemble, coefficient removal and modular bounds}
+\textbf{Source:} \src{sampling:rank}, \src{sampling:constrained}, \src{sampling:analytic-removal}, \src{sampling:finite-residues}, \src{cube:comparison}, \src{cube:modular-decay}, \src{cube:modular-exceptions}.
+Fix $s,n,d_h$ before any accuracy: polynomial structural number of columns and dedicated/kernel blocks fixed. For each prescribed finite set of pre complexity/caps/slice bounds/inverse errors, choose $\sigma$ then A then R then parent sides. Actual spaces select $A\le L\le A^{C_s(1+\sum d_h)}$; rank/side cutoffs uniform across range, without W height. Rank means every row $a\in\Z^{d_h}$ norm$\le R$ nonzero on $W_h$ has top $aC_h$ NOT sum of real slow coefficients$\le R/H^\nu$ and rational coefficients common denominator$\le R$. One tilted actual affine map law yields exact fully slow polynomial lifts and integer complement, center-uniform $Z=1+o(1)$, mixed-center forward and high-rank non-site removal with arbitrary bounded site insertions. For Boolean-cube sites with independent formal differences, remove all coefficient modes not factoring through REAL evaluations (torus cover via evaluation denominators separately). Each requested joint residue vector at individual modulus M approximates abstract coefficient-chart/deck law times unweighted spatial residues in TV at prescribed accuracy. Not joint TV over product of all primes or arbitrary conditional law.
+
+For fixed output tags $H_h$ top degree h, output dimension m, tested $p^a$ and primitive rows, good-depth probability of linear coefficient after $h-1$ differences zero mod $p^a$ is $\le p^{-Ca}$. Bad-depth maxima $b_p$, stride D, $D_0=\prod p^{b_p}$. Set $\gamma_s=(2^s s!)^{-1}$, $P=C\gamma_s/2^s$, $K_s=4s/\gamma_s$. Character order q Fourier bound $(D_0D)^{PK_s}q^{-P}$, tail $\le (D_0D)^{PK_s}T^{-(P-m-1)}/(P-m-1)$ for $P>m+1$; uncharged prime sup deviation$\le2p^{-2}$ if $P\ge m+2$. Model designated disjoint monomial count $J\ge\lceil2(C+m+10)/2^{1-s}\rceil$, deterministic small-power product $B_s$, exceptional-product event$\Pr(D_0>B_sR_{\rm exc})\le2/(9R_{\rm exc}^9)$ plus actual individual-witness errors. Choose $R_{\rm exc}$ BEFORE prime cutoff Q, use moduli$\le\max(Q,R_{\rm exc}^2)$ and at most $Q+R_{\rm exc}^2$ tests. All counts structural. Evidence: sampler-product-cover-law, constrained-chart-modular, cube-comparison-actual; C1.
+
+\subsection*{C5. Cube detector, positive transfer and relative absolute rule}
+\textbf{Source:} \src{cube:product-block}, \src{cube:fiber}, \src{cube:kernel-covers}, \src{cube:image-perturbation}, \src{cube:pathwise-detection}, \src{cube:separation}, \src{cube:conditioned-transfer}, \src{lifting:relative-theorem}, \src{ap:absolute}.
+At fixed cube order q, slices and accuracy pre, actual averaged cube functional for arbitrary vertex insertions $|P_\omega|\le1$ approximated by finite mixture of ambient cube products of site twists, uniform log coefficient mass/count/complexity. Parameter-independent structural blocks fixed before errors. Integer-image index/mask retained; real perturbation joint TV after determinant sublevels, not marginal-only. Supremum over locally varying slices/tests inside ORIGINAL expectation. Detector at degree r yields ambient atom degree r from local $U^{r+1}$ and finite inverse theorem; approximation coefficient mass and term count independent $|U|$. Clipping needs one tail bound chosen after cap and detector threshold, before ensemble.
+
+Fixed positive patch rank $d_*$, $f\in[0,1],\lambda\in[0,1]$, pre-positive fraction $\tau$ of original paths with local score$\ge\rho$ on one permitted slice: ambient slice positive score against $(1-\varepsilon)\lambda$ at new rank$\le d_*+\sum_h\dim W_h$, final complexity may charge late L,R, subspace basis heights. Individual-order weights and full-depth prime pruning, exact lift $\beta_h=B_h Mk_h+\beta_{h,0}$. All three properties same chosen ensemble, 14 budget stages. Relative theorem processes lowest weight through decreases in distinct weights, rank$\le d_0+d$ and fixed discounted target. For fixed k and each $p\ge2$, dimension arbitrary $n>0$, side log cutoff polynomial $(p+n)$, mean$\ge a\ge e^{-p}$, progression-free, returns fresh rank$\le(2+p)^{C_k}$ independent of n and quantitative score against $(1+\xi_k)a$, or impossibility. Evidence: conditioned-transfer-assembly, relative-freeze-layer-exact, absolute-count-patch; C2--C4. No numeric $\xi_k$ asserted beyond fixed positive.
+\subsection*{C6. Main normalized chart and triangular rank preparation}
+\textbf{Source:} \src{ap:path:chart}, \src{ap:path:ensemble}, \src{ap:path:comparison}, \src{ap:major:backward}, \src{ap:major:transaction}, \src{ap:major:preparation}.
+Cell data: integer blocks $b_h$ weight h, spatial weight1, triangular $C_h$ weighted degree $\le h$, small $0<w_h\le1/32$, bounded centers, $Q_h=\log(2/w_h)$. Certificate $\E f B^- > a\E B^+$, strict/enlarged radii $w_h,(1+\gamma)w_h$, unique exact integer tuple. Warm at j: p, structural/dimension forecasts, gaps, recorded data strictly above j, not $Q_i$, $i\le j$. Cold-pre can use $Q_j$, not late rank/side/space height. Chart width $v/w_j$ warm, projected grid $k_i=\max(1,\lceil K_i v\rceil)$, $m_j=v^{\dim W}\prod_i k_i/\operatorname{covol}(W\cap\Z^d)$, so $\exp[-\Pp(d)]v^d\le m_j\le\exp[\Pp(d)]v^{\dim W}$. Relative chart map/caps height independent, feasible ball mass comparable normalized $m_j$. Actual inactive extra coefficient-one integer column length$\asymp k_i$ (old sampler lacks it); moderate pure-free perturbations all nonconstant monomials for flags; $T_\ell=O(L^j)$. Warm cube output at $q\le j$ carries $m_j^{-1}$ per vertex and normalized twists; cold/late only transferring error. Stopped tree rank-stop failure at h $>\kappa_h$ implies selected row at h with exact root slow/rational identity on $\R^n\times\oplus_{i<h}K_i$, normalized deviation scales $w_i\epsilon_i$ warm relative log at i, coefficients/denominators controlled from higher h input. Exact tuple transport $b_h^{old}=b_h^{new}+b_{in}+I$; own width loss only dimension/gap, below costs higher data, above unchanged. Retest actual tree after every cut; stacked row heights no same-level recursion. Evidence: major-denominator/real-recovery, rankcut-transaction-outer, constrained-chart-modular, relative-pathwise-detection; C1,C4,C5.
+\subsection*{C7. Main scalar score and exact active/passive return}
+\textbf{Source:} \src{ap:scalar:flags}, \src{ap:scalar:forward}, \src{ap:scalar:measure}, \src{ap:scalar:comparison}, \src{ap:passive:replacement}, \src{ap:active:replacement}, \src{ap:macro:extraction}.
+Actual stopped tree, feasible center volumes $e_j$ fixed before prefix, stopped paths zero; rank stops cost $o(a\prod_{i\ge j}e_i)$, output discards $o(a\prod_{i>j}e_i)$; normalized strict/enlarged mass recurrence, terminal E mean$\ge(1-\eta)a$, productivity$\ge\eta a$, no inverse initial surplus. Selected planes over prime powers, free-variable matrices V exact formal $b(x+V(s,h),r+h)=b(x,r)+s$, J coefficient constraints, full Jacobian rank J, selection invariant every basepoint; Hensel lift counts $p^{v_f\ell-J}$ per digit, flags product upper$\le1+\eta$, lower$\ge1-\eta$ on no-bad. Truncated flags squarefree witnesses $Q_d$ retaining full tested depths, incidence cancellation on individual $Q_d$ Haar cover; no full-M law.
+
+Passive j>s ordinary degree$\le s$ map single ambient replacement BOTH signed fields, warm score/subslices, warm retained modulus after proportional pruning. Active $j\le s$: original full-mass score$\ge\delta$ on each productive modular-good path, original slice/flag; strong marking $\pi g_\psi(v,z)=P_Y(X_\psi(v,z);z)$ formal. For every $0<\eta<\delta/2$, one stochastic polynomial $g^\sharp(X,\theta,\widetilde t)$, exact marking, score$\ge\delta-\eta$ under actual $\mathcal K$; each expected payoff separately invariant under parallel residue representatives on exact-inactive locus. Individual polynomial need not periodic. Path loss/auxiliary costs cold allowed, original slice and warm score unchanged. Actual $\mathcal K$ normalized real and residue labels separate, one actual inactive integer, exact inactive site eq, multiplier $m^{-1}\prod_{i\in I}k_i M^{m_b}$.
+
+Extraction: selected-plane weight target $\lambda'=(1-\eta)\lambda/(1+\eta)$; exact coefficient-one inactive solve $r_i=z_i(X)-z_i(0)-\sum\prod t$. Real pivots with spare independent smoothing caps; fixed inactive chart mass$\le B m/\prod k_i$ cancels prefactor. Active finite-ring origin $a=x-V(B,r)$, nonnegative origin mass $M^{-v_f+m_b-v_f\ell+J}$, total$\le1+O(c_*)$ independent B,r. Choose integer reps $x=a+V(b(X),r(X))$ BEFORE freezing random constants. Real labels remain independent. Remaining measure $\mu$ site-independent total$\le B$ warm; frozen full-site score$\ge c\delta m/(2B)$, own cold log $m^{-1}$ allowed. Localize normalized $u/H,y/v$ with radius $r'=v\ell_{cell}$, warm log inverse $\ell_{cell}$, exact integer small axes/congruences, normalized center volume no $v^d$; exact old determining arguments restored. Relative width log$\log(w_j/r')$ warm, output score cold becomes warm next lower ancestor. Fixed absolute weight inflation only positive-gap monomials. Evidence: scalar-comparison-forward, passive-return-exact, active-marked-return, parent-extraction-exact/review; C4--C6.
+\subsection*{C8. Triangular increment and outer finite horizon}
+\textbf{Source:} \src{ap:increment}, \src{ap:iteration:dimensions}, \src{ap:iteration:widths}, \src{ap:iteration:closure}.
+For fixed k choose $D,\xi>0,C$ and polynomials $P_i,P'_i$ BEFORE all rounds and data. Every progression-free certificate at $a\ge e^{-p}$ with sufficiently large parent log sides (polynomial in p, dimensions, all $Q_i$) either impossible or exact reindexed slice certificate at $(1+\xi)a$. Fresh absolute slots$\le(2+p)^C$; $d_i'-d_i\le(2+p)^C+P_i(p,d_{>i})$; $Q_i'-Q_i\le P'_i(p,d_*,Q_{>i})$. Neither own $Q_i$ nor lower Q appear in added width loss. Root log costs may use all. Fixed gain and polynomial exponents independent rounds. Evidence: rankcut-transaction-outer, crosswalk; conditional C1--C7. Actual strong rate interface, not generic density increment.
+\section{Explicit polynomial envelope and all-$N$ implication}
+The following finite bookkeeping lemma isolates the dependence needed to obtain \eqref{eq:strong} rather than \eqref{eq:weak}.
+\begin{lemma}[Triangular finite-horizon majorant]\label{lem:env}
+Let $D,C,t,F,u$ be fixed positive integers, $B\ge4$, $T\le B^t$. Suppose nonnegative arrays $d_i(n),Q_i(n)$, $1\le i\le D$, $0\le n\le T$, satisfy $d_i(0)=0$, $Q_i(0)\le B^u$, and
+\begin{align*}
+d_i(n+1)&\le d_i(n)+(B+\sum_{h>i}d_h(n))^C,\\
+Q_i(n+1)&\le Q_i(n)+(B+B^F+\sum_{h>i}Q_h(n))^C.
+\end{align*}
+Choose integer $D_0\ge1$ with $D+2\le B^{D_0}$ for all $B\ge4$ (e.g. $D_0=D+2$). Define downward exponents
+\begin{align*}
+b_D&=t+C, & b_i&=t+C(\max(1,b_{i+1})+D_0),\\
+v_D&=1+\max(u,t+C(\max(1,F)+D_0)),\\
+v_i&=1+\max(u,t+C(\max(1,F,v_{i+1})+D_0)).
+\end{align*}
+Then $d_i(n)\le B^{b_i}$, $Q_i(n)\le B^{v_i}$ for all $n\le T$. If the dimension forecast is any fixed polynomial in $B,d_i$, then an exponent F depending only on these fixed data exists with forecast$\le B^F$.
+\end{lemma}
+\begin{proof}
+Downward induction. At top sum empty for dimension, so $d_D(n)\le TB^C$. For lower i, all above bounded by $B^{b_{i+1}}$ (exponents nondecreasing downward), hence $B+\sum_{h>i}d_h\le(D+1)B^{\max(1,b_{i+1})}\le B^{D_0+\max(1,b_{i+1})}$. Sum at most T increments. Width recurrence similarly, with $B+B^F+\sum_{h>i}Q_h\le B^{D_0+\max(1,F,v_{i+1})}$. Initial term$\le B^u$ plus sum$\le B^{t+C(\cdots)}$, and $x+y\le2\max(x,y)\le B\max(x,y)$ gives stated $v_i$; top same with empty higher sum. Fixed polynomial with nonnegative coefficients in bounded powers has fixed power majorant. No recursion in n in exponent.
+\end{proof}
+Main C8 polynomials majorized by displayed forms after fixed enlargement of $C,F,t,u$ (coefficient constants absorbed, structural forecast chosen after dimension envelope). Root costs and required remaining sides similarly bounded by $B^A$ for fixed A; total log loss T rounds$\le B^{A+t}$ plus side cutoff/rounding absorbed by $B^{A+t+2}$. Unlike recurrence $Q_i(n+1)\le2Q_i(n)+\dots$, triangular dependence prevents exponential-in-p width.
+
+Assume C8 with gain $\xi>0$. Start density $\alpha>0$ on interval, no slots and target $a_0=\alpha/2$. Set $p=C_0(2+\log(1/\alpha))$, $C_0$ fixed sufficiently large, and
+\[
+T=\left\lceil\frac{\log(2/\alpha)}{\log(1+\xi)}\right\rceil+1=O_\xi(p).
+\]
+All temporary thresholds at least fixed multiple of $a_0$ satisfy$\ge e^{-p}$ by choosing $C_0$ large. Lemma plus C8 yields log initial side polynomial p sufficient for T rounds. If no impossibility, $a_T\ge(1+\xi)^T\alpha/2>1$ contradicts pointwise $fB^-\le B^+$. Thus threshold conditional C8, and Lemma~\ref{lem:invert} gives \eqref{eq:strong}. Dyadic summation $\sum_{a\in A}1/a\le1+\sum_{m\ge1}C\exp[-c(m\log2)^\epsilon]<\infty$ for AP-free A gives reciprocal implication. No numeric optimized $C,c,\epsilon$ follows until all input constants fixed; exact dependence and existence is the theorem.
+\section{Discharged primitive: exact Bohr regularity 12}\label{sec:bohr}
+\begin{theorem}[Elementary regular dilate and volume]
+For finite abelian G, D characters ($D\ge1$) and $0<w\le1$, define $B(r)=\{x:|\chi(x)-1|\le r\ \forall \chi\}$. Then for some $r\in[w/2,w]$ and every $|t|\le1/(12D)$,
+\[
+1-12D|t|\le |B((1+t)r)|/|B(r)|\le1+12D|t|.
+\]
+For $0<r\le2$ absolute volume$\ge(r/10)^D|G|$, and for $0<\rho\le1$, $|B(\rho r)|\ge(\rho/5)^D|B(r)|$. At regular r and $z\in B(\rho r)$ with $\rho\le1/(12D)$, unnormalized $L^1$ distance between uniform B(r) and its translate by z is at most $24D\rho$. This is precisely regularity required by Contract 2.2.
+\end{theorem}
+\begin{proof}
+Partition each circle angle into $\lceil2\pi/r\rceil$ intervals of length at most r, take largest joint fiber and subtract fixed member; character chord distance at most angle difference. Gives absolute bound. On B(r), each principal angle lies in interval length $4\arcsin(r/2)\le\pi r$. Partition into $\lceil\pi/\rho\rceil$ intervals of length at most $\rho r$; same injection yields relative bound, and for $\rho=121/288$ bound$\ge10^{-D}$ since $\pi<4$.
+
+For monotone finite step right-continuous f on [a,b] let positive jump masses be $m_i$ at $z_i$. Given slope $\lambda>0$, define forward bad set where some $y>x$ has $f(y)-f(x)>\lambda(y-x)$. Surplus
+\[
+R(x)=\max\left(0,\max_{z_i>x}\left[\sum_{x<z_j\le z_i}m_j-\lambda(z_i-x)\right]\right)
+\]
+positive exactly there off atoms. Between atoms R grows at slope $\lambda$ when positive, otherwise zero; at each atom, moving right decreases R by mass (maximum may stop at that atom or continue later). $R(b)=0$, $R(a)\ge0$; sum across pieces gives $\lambda|E_+|\le\sum m_i$. Reflect for backward excess (atom locations harmless measure-zero). Total bad measure$\le2\sum m_i/\lambda$. Finite sorted recurrence, no maximal function theorem.
+
+Set $c=\log(12/11)$, $a=-\log2-c$, $b=c$, $f(x)=\log |B(w e^x)|$. Radius ratio $e^{a-b}=121/288$, max$\le12/11<2$, so variation$\le D\log10$. Take slope $7D$: total bad measure$\le2\log10/7<\log2$ since $100<128$. Some $x\in[-\log2,0]$ lies outside both bad sets and atoms. Put $r=w e^x$. For $|t|\le1/(12D)$, $x+\log(1+t)\in[a,b]$. If $t\ge0$, ratio$\le(1+t)^{7D}\le e^{7Dt}\le1+12D t$ by convexity on $0\le12Dt\le1$ and $7/12<\log2$. Lower ratio$\ge1$. If $t<0$, ratio$\ge(1-|t|)^{7D}\ge1-7D|t|\ge1-12D|t|$, upper ratio$\le1$. Exact regularity. Finally $B((1-\rho)r)\subset B(r)\cap(B(r)+z)$ by triangle; translation distance equals $2(1-|\text{intersection}|/|B|)\le24D\rho$. For shift distribution average bound. Also $|B(r)+B(\rho r)|\le|B((1+\rho)r)|\le2|B(r)|$.
+\end{proof}
+Full proof and finite audit in \src{bohr-regularity-exact12}. Removes previously imported Bohr regularity/volume/translation primitive from C2's degree-one proof; actual full shift still depends on separate quantitative Schoen--Sisask theorem and reconstructed weighted local moment argument. Does not prove external theorem itself.
+\section{Formalization frontier and evidence gates}
+\begin{enumerate}
+\item New target definitions only: preserve original source and existing double-log theorem; create separate strong single-log statement and threshold. Validate elaboration with actual pinned toolchain before calling it compiled.
+\item Formalize finite/real arithmetic first: Bohr regularity recurrence, prime contraction, Hensel plane normalization, signed surplus factors, triangular envelope (Lemma~\ref{lem:env}) and inversion (Lemma~\ref{lem:invert}). Concrete Lean-friendly contracts and independent finite controls, not proof of C1--C8.
+\item Next prove full analytic quantitative interfaces with their uniform quantifier order: high-rank site removal, normalized cube and sparse detection, active marked stochastic return, warm/cold width extraction. Existing named Lean route is not stronger statement; do not import multiplicative log-length reset in place of C8.
+\item Independent written packets cover principal source-specific routes with standard external assumptions and finite controls. Reviewers have checked earlier parts conditionally; review of newly reconstructed foundational packets and this packet, plus coherent integration audit, pending. Exact dependencies and all coefficient/height/late-scale boundaries must be formally discharged. This report labels proof graph and concrete contracts, not kernel theorem.
+\end{enumerate}
+\begin{thebibliography}{9}
+\bibitem{LSS} J. Leng, A. Sah and M. Sawhney, arXiv:2402.17994v3, Theorem 1.2 and Lemma B.5. \url{https://arxiv.org/abs/2402.17994v3}.
+\bibitem{SS} T. Schoen and O. Sisask, \emph{Roth's theorem for four variables and additive structures in sums of sparse sets}, Forum Math. Sigma 4 (2016), e5, Definition 4.3, Theorem 5.4. \url{https://doi.org/10.1017/fms.2016.2}.
+\bibitem{GT} B. Green and T. Tao, \emph{The quantitative behaviour of polynomial orbits on nilmanifolds}, Ann. of Math. 175 (2012), 465--540, Appendix A, Proposition 7.2 and Lemma 7.4.
+\bibitem{OAI} OpenAI, Family 159 manuscript and Lean source, immutable Git tree at \texttt{3344da59991ed94f9ba711217b29c1d760badfa6}. Source locator and hashes in prior crosswalk manifests; this private audit is not original source publication or certified proof of stronger rate.
+\end{thebibliography}
+\end{document}

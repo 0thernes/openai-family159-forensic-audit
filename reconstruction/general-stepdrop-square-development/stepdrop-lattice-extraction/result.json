@@ -1,0 +1,14 @@
+{
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "source_object": {
+    "path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/02-symbols.tex",
+    "git_blob": "b0ea107a7cd6a88f173fde51296a0da61323f626",
+    "sha256": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2"
+  },
+  "pivot_determinant_checks": 60,
+  "basis_denominator_checks": 60,
+  "gram_identity_checks": 30,
+  "bounded_lattice_witness_checks": 1452,
+  "status": "PASS",
+  "scope": "Independent lattice lemma proof and finite exact controls, not full step-drop."
+}

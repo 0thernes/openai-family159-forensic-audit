@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "checks": {
+    "moment": 1458,
+    "positivity": 108,
+    "drc": 729,
+    "peel": 33,
+    "jensen": 11,
+    "round": 27
+  }
+}

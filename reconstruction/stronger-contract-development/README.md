@@ -1,0 +1,26 @@
+# Family 159 development addendum: stronger quantitative contracts
+
+**Development evidence, not a new release or complete proof of the stronger manuscript theorem.**
+
+Original mathematical and formal sources are OpenAI's September 23, 2026 manuscript and accompanying source at [immutable revision 3344da59991ed94f9ba711217b29c1d760badfa6](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6), with attribution and exact source-object pins in the retained result files. This independent companion belongs to the existing Family 159 audit; it does not reassign authorship of the original result.
+
+## Three distinct statements
+
+1. The external reciprocal-sum implication selected by the Family159 comparator is not a quantitative-bound verification.
+2. The named upstream quantitative Lean theorem uses the weaker double-log rate, with positive constants for each fixed progression length.
+3. The stronger manuscript's single-log quantitative rate requires a separately proved and compiled theorem. The [contract report](strong-contract-frontier/Strong-Contract-Frontier.pdf) and [statement draft](strong-contract-frontier/LeanTargets.lean.txt) give its exact target; the latter is only proposed definitions, unelaborated, not verified Lean code.
+
+## Reviewed mathematical sub-results and interfaces
+
+- [Strong contract and finite horizon](strong-contract-frontier/README.md): equivalent density threshold and triangular recurrence, C1–C8 exact dependency ordering. The 8-page report's arithmetic controls are not a verification of the full analytic chain.
+- [Bohr regularity](bohr-regularity-exact12/README.md), [independent review](bohr-regularity-exact12-independent-review/README.md): elementary proof of uniform common-width finite-group regular dilate constant 12 for rank D>=1, initial width 0<w<=1; for z in B(eta r), L1 probability translation <=24D eta under the stated small-width restriction. This discharges the elementary primitive; Schoen–Sisask quantitative almost-periodicity remains an imported theorem.
+- [Rational quotient metric](rational-quotient-metric/README.md), [independent review](rational-quotient-metric-independent-review/README.md): explicit bounded rational pivots, right-invariant metric separations, finite lattice/quotient refinements under standard nilpotent Lie/BCH/dexp structure. The public copy explicitly corrects the original wording: an empty annihilator requires **full ROW rank**, not merely full column rank; rectangular examples are in the review. The general joint nonabelian structural uniformity remains a proof premise.
+- [Fourier removal](fourier-removal-explicit/README.md) and [scalar B0](scalar-stepdrop-direct/README.md), [independent review](fourier-removal-scalar-stepdrop-independent-review/README.md): explicit Jackson kernel, anisotropic stride/frequency/rank bookkeeping and a direct scalar quantitative step-drop proof. This gives the scalar application to source analytic removal, not the general nilpotent step-drop theorem or all conditioned real/coarea comparison.
+- [Foundational source crosswalk](strong-manuscript-crosswalk-addendum/README.md), [review](foundational-addendum-independent-review/README.md): seven reconstructed actual source-specific paths, with explicit lower-level assumptions, ordered sampling, finite residual and normalized cube laws. [Strong manuscript crosswalk](strong-manuscript-crosswalk/README.md) and [active/extraction review](active-extraction-forward-outer-independent-review/README.md) map the other key source routes. The linked individual analytical notes are source-specific proof arguments under their recorded hypotheses.
+- The remaining independent gate is the joint quantitative nonabelian structural and uniformity premise, including actual rational controlled lattice/quotient geometry across variable dimensions, general nilpotent step-drop/detection, simultaneous chart/tilt/normalized coarea and physical product-block law, and absence of same-level cutoff feedback. External LSS inverse and Schoen–Sisask are explicit cited inputs. No integrated stronger single-log theorem, new 4c bound, new Lean declaration or new external verification has been obtained here.
+
+## Provenance and replay
+
+SOURCE-PROVENANCE.json records the immutable original packet manifest digests, original member digests, exact transformed copies, and transformations (UTF-8/LF, one mathematical wording correction, explicit checkout parameter, and a renamed unelaborated statement definition). Original review notes and result JSON remain evidence snapshots, not current independent theorem certificates. No upstream manuscript or private raw source is copied. No raw build logs, executable artifacts or private paths are included. Prior aggregate and reviewer scripts using immutable private package locations are not copied; their original source hashes and recorded review results are preserved.
+
+Run `python -B verify.py` for byte verification and portable exact finite arithmetic. Optional `python -B verify.py --upstream /path/to/openai/math` verifies the pinned Git blobs and three additional source-linked exact arithmetic replays. Neither run builds Lean or proves the complete manuscript.

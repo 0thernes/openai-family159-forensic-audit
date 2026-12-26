@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "prime": 18,
+    "anova": 14336,
+    "marginal": 768,
+    "conditional": 4,
+    "transport": 7203
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": {
+    "slot": 18225,
+    "prune": 216,
+    "telescope": 729,
+    "budget": 18
+  }
+}

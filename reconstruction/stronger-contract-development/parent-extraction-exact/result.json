@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": {
+    "discount": 306,
+    "sections": 61775,
+    "normalization": 7,
+    "inactive": 14641,
+    "chart": 1152,
+    "weights": 3240,
+    "freeze": 966
+  },
+  "negative_controls": 1
+}

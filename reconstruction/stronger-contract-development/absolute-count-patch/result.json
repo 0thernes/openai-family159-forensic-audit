@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "telescope": 512,
+    "kernel": 112,
+    "deficit": 99,
+    "crt": 82809,
+    "gap": 38
+  }
+}

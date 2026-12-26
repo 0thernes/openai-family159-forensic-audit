@@ -1,0 +1,22 @@
+{
+  "independent_rectangular_pivots": 12400,
+  "members": 3,
+  "original": {
+    "checks": {
+      "grid": 500,
+      "negative": 1,
+      "pivot": 1000,
+      "representative": 1500,
+      "section": 500,
+      "separation": 500
+    },
+    "git_blob": "b0ea107a7cd6a88f173fde51296a0da61323f626",
+    "pin": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "scope": "exact rational and Heisenberg examples, no proof of general Lie structural facts or Lean",
+    "source_path": "preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/build/foundations/02-symbols.tex",
+    "source_sha256": "42a6508084a8288d38ae52268f32c7afad583db98ff1fb5dc8469cd18fd9a0e2",
+    "status": "PASS",
+    "total": 4001
+  },
+  "primary_manifest": "e67f752836c8337c1de867de70c0230cf091edc7d6c891ce1b20639f5aa91ed7"
+}

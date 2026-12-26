@@ -54,3 +54,12 @@ The comparison checks the nine excerpts and the complete files they came from, t
 ## Historical material
 
 The [report](OPENAI_FAMILY159_AUDIT.md), [paper](paper/main.pdf), [TeX](paper/main.tex), [submission bundle](dist/arxiv_submission.tar.gz), [original scanner](audit_family159.py) and [receipt](audit_results.json) preserve the [original release tree](https://github.com/0thernes/openai-family159-forensic-audit/tree/999d7cacdd06f273f1a35ceeb26d5d72b969e52f). Read claims about exclusivity or a unique root cause subject to the [documented limitations](LIMITATIONS.md). The scanner requires three external working directories and overwrites the receipt when run directly.
+
+
+## Stronger manuscript quantitative contract development
+
+The [development addendum](reconstruction/stronger-contract-development/README.md) gives the separate single-log target, independent Bohr regularity constant 12, explicit rational-quotient metric estimates, Fourier rank-removal bookkeeping and direct scalar step-drop under the stated hypotheses, plus a reviewed source-to-contract map. It contains 27 original packet manifest records and reproducible finite arithmetic controls, not a new complete density proof or independent Lean verification of the stronger manuscript rate. The named upstream quantitative density theorem and reciprocal-sum comparator retain their distinct statements. General nonabelian structural uniformity and joint quantitative instantiation remain proof premises. The original released companions and metadata remain unchanged.
+
+Run `python -B reconstruction/stronger-contract-development/verify.py` for the development evidence checks.
+
+A separate [reviewed square/step-drop uniformity development](reconstruction/general-stepdrop-square-development/README.md) strengthens the conditional general structural setup with actual square lattices, quotient metric, character and fixed-degree resource estimates. This narrows the general uniformity gap but is not a completed independent C1-C8 integration.

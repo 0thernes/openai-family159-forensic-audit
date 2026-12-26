@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "counts": {
+    "marking": 729,
+    "ordered_kernel": 19683,
+    "reset": 19683,
+    "bracket_degree": 245,
+    "period": 8575
+  },
+  "negative_controls": 2
+}
