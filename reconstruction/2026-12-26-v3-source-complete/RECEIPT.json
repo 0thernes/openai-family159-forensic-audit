@@ -1,0 +1,20 @@
+{
+  "archive": "Family159-OpenAI-Source-3344da59.zip",
+  "archive_bytes": 16431662,
+  "archive_manifest_sha256": "0bb1e6f2277cc880bb9e51cf969e341f11f2953a841d18376ecd83a3130eb9f0",
+  "archive_sha256": "788a575bc068daa1e7bbe5370f5e4336b1e0c35dba5f0ee01dbcf1bdb8221340",
+  "exact_upstream_members": 4810,
+  "lean_source_bytes": 58000646,
+  "lean_source_modules": 4775,
+  "license_scan_files_with_lines": 1,
+  "license_scan_lines": 4,
+  "license_scan_unique_lines": [
+    "VectorPolynomial I ℝ (J ⊕ K → ℝ) := map copyLeft p + map copyRight q",
+    "cases j <;> simp [copiedLayerPolynomial, copyLeft, copyRight]",
+    "def copyRight {J K : Type*} : (K → ℝ) →ₗ[ℝ] (J ⊕ K → ℝ) where"
+  ],
+  "manuscript_members": 30,
+  "members": 4821,
+  "source_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "status": "source replay archive verified; build not performed by packaging"
+}

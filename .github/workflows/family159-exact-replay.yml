@@ -1,0 +1,133 @@
+# Manual dispatch only. Reviewed exact source bundle is the default.
+name: Family159 exact upstream Conclusions replay
+on:
+  workflow_dispatch:
+    inputs:
+      archive_path:
+        description: Repository-relative path to the reviewed source ZIP
+        required: true
+        default: reconstruction/2026-12-26-v3-source-complete/Family159-OpenAI-Source-3344da59.zip
+      archive_sha256:
+        description: Reviewed ZIP SHA256 (64 hex digits)
+        required: true
+        default: '788a575bc068daa1e7bbe5370f5e4336b1e0c35dba5f0ee01dbcf1bdb8221340'
+      mathlib_cache:
+        description: Fetch pinned Mathlib binary cache (not a fresh proof of dependencies)
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: family159-upstream-conclusions-replay
+  cancel-in-progress: false
+jobs:
+  conclusions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      LEAN_NUM_THREADS: '2'
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify and extract source archive
+        env:
+          INPUT_ARCHIVE: ${{ inputs.archive_path }}
+          EXPECTED_HASH: ${{ inputs.archive_sha256 }}
+        run: |
+          set -euo pipefail
+          mkdir -p replay-logs
+          python3 - <<'PY' 2>&1 | tee replay-logs/source.log
+          import hashlib, os, pathlib, re, zipfile, stat
+          root=pathlib.Path.cwd().resolve()
+          rel=pathlib.Path(os.environ["INPUT_ARCHIVE"])
+          assert not rel.is_absolute()
+          archive=(root/rel).resolve()
+          assert archive.is_relative_to(root) and archive.is_file()
+          expected=os.environ["EXPECTED_HASH"].lower()
+          assert re.fullmatch(r"[0-9a-f]{64}",expected)
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()==expected
+          dest=root/"family159-replay"
+          dest.mkdir(exist_ok=False)
+          with zipfile.ZipFile(archive) as z:
+              names=set()
+              for i in z.infolist():
+                  name=i.filename
+                  assert name not in names and not pathlib.PurePosixPath(name).is_absolute()
+                  assert ".." not in pathlib.PurePosixPath(name).parts
+                  assert not stat.S_ISLNK(i.external_attr >> 16)
+                  assert (dest/name).resolve().is_relative_to(dest)
+                  names.add(name)
+              assert z.testzip() is None
+              z.extractall(dest)
+          PY
+          python3 family159-replay/verify.py 2>&1 | tee -a replay-logs/source.log
+          printf 'PASS\n' > replay-logs/source.status
+      - name: Install exact Lean toolchain
+        run: |
+          set -euo pipefail
+          sudo apt-get update 2>&1 | tee replay-logs/install.log
+          sudo apt-get install -y elan 2>&1 | tee -a replay-logs/install.log
+          timeout --kill-after=30s 15m elan toolchain install leanprover/lean4:v4.34.1 2>&1 | tee -a replay-logs/install.log
+          cd family159-replay/lean
+          lean --version | tee -a ../../replay-logs/install.log
+          lake --version | tee -a ../../replay-logs/install.log
+          lean --version | grep -Fq '4.34.1'
+          df -h | tee ../../replay-logs/resources.log
+          free -h | tee -a ../../replay-logs/resources.log
+          printf 'PASS\n' > ../../replay-logs/install.status
+      - name: Optional pinned Mathlib cache
+        if: inputs.mathlib_cache
+        run: |
+          set -uo pipefail
+          cd family159-replay/lean
+          timeout --kill-after=30s 20m lake exe cache get 2>&1 | tee ../../replay-logs/cache.log
+          rc=${PIPESTATUS[0]}
+          printf '%s\n' "$rc" > ../../replay-logs/cache.status
+          # A cache miss is not a proof failure; proceed with locked sources.
+          exit 0
+      - name: Build exact proof module and print named axioms
+        run: |
+          set -euo pipefail
+          cd family159-replay/lean
+          set +e
+          timeout --kill-after=60s 240m lake build +OAI.Combinatorics.Progressions.Results.Conclusions:olean 2>&1 | tee ../../replay-logs/conclusions-build.log
+          rc=${PIPESTATUS[0]}
+          printf '%s\n' "$rc" > ../../replay-logs/conclusions-build.status
+          if [ "$rc" != 0 ]; then exit "$rc"; fi
+          timeout --kill-after=30s 15m lake env lean AuditConclusions.lean 2>&1 | tee ../../replay-logs/axioms.log
+          rc=${PIPESTATUS[0]}
+          printf '%s\n' "$rc" > ../../replay-logs/axioms.status
+          exit "$rc"
+      - name: Optional fresh kernel checker
+        run: |
+          set -euo pipefail
+          cd family159-replay/lean
+          if lake env sh -c 'command -v leanchecker' > ../../replay-logs/checker-path.log 2>&1; then
+            set +e
+            timeout --kill-after=30s 30m lake env leanchecker --fresh OAI.Combinatorics.Progressions.Results.Conclusions 2>&1 | tee ../../replay-logs/fresh-checker.log
+            rc=${PIPESTATUS[0]}
+            printf '%s\n' "$rc" > ../../replay-logs/fresh-checker.status
+            exit "$rc"
+          else
+            printf 'NOT_AVAILABLE\n' > ../../replay-logs/fresh-checker.status
+          fi
+      - name: Record scope and outcome
+        if: always()
+        run: |
+          mkdir -p replay-logs
+          {
+            echo 'Scope: immutable upstream Conclusions only; no Main, comparator challenge, manuscript rate equivalence or new independent proof claimed.'
+            for f in replay-logs/*.status; do if [ -f "$f" ]; then printf '%s: ' "$f"; cat "$f"; fi; done
+          } | tee replay-logs/summary.txt
+      - name: Upload replay statuses and logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: family159-exact-conclusions-replay
+          path: replay-logs/
+          if-no-files-found: warn
+          retention-days: 14

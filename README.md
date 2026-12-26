@@ -10,6 +10,8 @@ The [versioned reconstruction companion](reconstruction/2026-12-26-v1/README.md)
 
 The [v2 recurrence companion](reconstruction/2026-12-26-v2/README.md) adds a scoped sharp independent-linear reset obstruction, matching power-scale construction, conditional iteration-potential analysis, a three-page proof appendix, and an independently replayed finite audit with tightened maximum assertions. It does not refute the manuscript or establish a stronger unconditional density theorem.
 
+The [v3 source-complete upstream projection](reconstruction/2026-12-26-v3-source-complete/README.md) supplies all 4,775 exact public Lean closure modules and all 30 manuscript objects in a reproducible 16.4 MB ZIP, with original OpenAI attribution and Apache-2.0 licenses. It includes a portable manual-dispatch Conclusions replay workflow, not an assertion of a completed replay or a stronger theorem.
+
 ## What Family 159 selects
 
 For fixed $k\ge3$, write $r_k(N)$ for the largest size of a subset of $\{1,\dots,N\}$ containing no $k$-term arithmetic progression of positive common difference. The receipt distinguishes three statements.

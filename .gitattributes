@@ -2,3 +2,4 @@
 *.pdf -text
 *.png -text
 *.gz -text
+*.zip binary
